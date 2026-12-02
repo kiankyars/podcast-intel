@@ -482,3 +482,13 @@ GPUs, accelerators, memory, networking, foundries, semiconductor equipment, and 
 ## 2026-11-24 - [Responding to objections to recursive self-improvement](https://www.dwarkesh.com/p/rsiobjections)
 
 - **Patel’s forecast for an automated lab still depends on how much more information it can extract per GPU experiment.** [00:57:27; 00:57:53; 00:58:03; 00:58:56; 01:00:16] He suggests three to six years of algorithmic progress per calendar year in his scenario. Faster researchers could scrutinize loss spikes and design better follow-up runs while experiments continue to take real time. The forecast depends on returns to that extra analysis. He also accepts that slowing compute growth could slow progress if research automation arrives late.
+
+<!-- episode:f3e116a1dd3888f0a657 -->
+## 2026-12-01 - [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero)
+
+- **DeepMind says advance visibility into TPU generations lets its model teams plan architecture and deployment work earlier.** [00:22:46; 00:22:56; 00:23:06; 00:23:20] The guest contrasts knowing the next in house chip design with waiting for an outside chip release. The Gemma team also coordinates with Pixel and Android on battery efficiency. These are design advantages claimed by the speaker without disclosed cost or throughput comparisons.
+
+<!-- episode:48add11cfa37fadad5ab -->
+## 2026-12-01 - [Los Angeles Has Fallen, Agentic Commerce Debate, Meta Muse Charm | Ben Lamm, Brett Thomas, Noah Schochet, E Chi, John Gedmark, Oscar Küntzel, Matt Garman](https://share.transistor.fm/s/9bf3428a)
+
+- **AWS says Trainium 3 SR is designed to pair with Trainium 3 and handle the memory heavy decode stage of inference.** [02:15:52; 02:16:04; 02:17:12; 02:17:18] Matt Garman explains the trade off between prefill compute and decode memory bandwidth. AWS designed a companion chip to run close to Trainium 3 in its data centers. He reports much faster token streaming for an AWS model in preview, but the spoken unit alternates between tokens per second and per minute, so the episode does not establish a precise throughput figure.

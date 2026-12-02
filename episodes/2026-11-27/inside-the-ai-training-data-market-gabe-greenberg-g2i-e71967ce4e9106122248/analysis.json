@@ -1,0 +1,42 @@
+{
+  "changed_views": [],
+  "entities": [
+    "G2i",
+    "Gabe Greenberg",
+    "frontier AI labs"
+  ],
+  "follow_ups": [
+    "Check whether G2i reaches its stated $100 million annual revenue and how much is recurring.",
+    "Measure task acceptance, revision cycles and lab retention by customer."
+  ],
+  "relevance_score": 4,
+  "signals": [
+    {
+      "category": "companies_capital_allocation",
+      "claim": "G2i\u2019s CEO says revenue rose from about $15 million last year to a projected $100 million this year without venture funding.",
+      "confidence": "medium",
+      "evidence": "Greenberg calls the company profitable and says its present buyers are frontier labs, roughly five or six customers. He expects possible further growth, but provides no audited statements, revenue recognition details or customer concentration schedule.",
+      "kind": "observation",
+      "timestamp": "00:01:17; 00:01:30; 00:01:42"
+    },
+    {
+      "category": "frontier_labs_models",
+      "claim": "G2i trains experienced engineers to make reinforcement learning tasks a few steps beyond current model ability.",
+      "confidence": "medium",
+      "evidence": "Greenberg says tasks that are too easy add little training value, while tasks that are too hard function as evaluations. He names verifiers, task design and seed data as separate parts of an environment and says production engineering instincts can conflict with training needs.",
+      "kind": "observation",
+      "timestamp": "00:06:50; 00:07:00; 00:07:24; 00:07:29; 00:07:47"
+    },
+    {
+      "category": "applications_business_models",
+      "claim": "Greenberg says labs increasingly seek iterative data partners instead of buying only ready made data.",
+      "confidence": "medium",
+      "evidence": "He attributes the change to harder benchmarks and the need to revise instructions against research gaps. He also says labs will pay for quality over a modest price cut, while sourcing long horizon tasks on short notice remains difficult. This is a vendor account, with no disclosed customer procurement data.",
+      "kind": "observation",
+      "timestamp": "00:02:19; 00:02:34; 00:15:12; 00:23:28; 00:23:36"
+    }
+  ],
+  "skip_reason": "",
+  "summary": "G2i CEO Gabe Greenberg describes the market for human generated training tasks, the company\u2019s projected revenue growth, and why labs seek iterative data partnerships as post training tasks become more specialized.",
+  "why_it_matters": "G2i\u2019s account suggests the leading labs are buying expert labor and task design as a recurring input to model training. Its customer base is concentrated, and the reported growth is a management estimate."
+}

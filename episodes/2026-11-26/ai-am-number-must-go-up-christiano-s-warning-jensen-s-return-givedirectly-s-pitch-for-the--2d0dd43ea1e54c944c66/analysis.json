@@ -1,0 +1,15 @@
+{
+  "changed_views": [],
+  "entities": [
+    "The Cognitive Revolution",
+    "GiveDirectly",
+    "Nick Allardice",
+    "Paul Christiano"
+  ],
+  "follow_ups": [],
+  "relevance_score": 2,
+  "signals": [],
+  "skip_reason": "Mostly secondhand news, opinion and charity discussion. The original GiveDirectly interview adds limited AI specific operating evidence.",
+  "summary": "This AI:AM episode is mainly a narrated recap of AI policy worries, market commentary and a GiveDirectly appeal. GiveDirectly CEO Nick Allardice explains its cash transfer model, but the AI implications are largely the hosts\u2019 speculation.",
+  "why_it_matters": "The episode provides a perspective on distribution of potential AI gains but little original technical or company operating evidence for the podcast intelligence digest."
+}

@@ -856,3 +856,18 @@ Company strategy, unit economics, incentives, compensation, financing, and inves
 ## 2026-11-24 - [The Boomer Put, Stripe @ $200B, Microsoft Code Red | John Tesh, Jason Buechel, Brian Halligan, Owen Rapaport & John Harris](https://share.transistor.fm/s/a149a9dd)
 
 - **Erebor’s financing for Harbinger bridges the period between paying component suppliers and collecting on delivered FedEx trucks.** [01:18:57; 01:19:09; 01:21:47; 01:22:31] Harris describes purchases ahead of an approximately 14-month delivery window. Rapaport says underwriting rests on both FedEx’s ability to pay and Harbinger’s ability to deliver. The truck order was valued above $300 million. Harbinger announced more than $100 million in combined financing from Erebor and Pinegrove, a separate figure from the customer order. [Harbinger announcement](https://www.prnewswire.com/news-releases/harbinger-secures-more-than-100-million-in-debt-financing-from-erebor-bank-and-pinegrove-venture-partners-to-support-production-ramp-and-future-growth-302948754.html)
+
+<!-- episode:d7f61c553d5f70fa844b -->
+## 2026-12-01 - [Ep. 045 - AI Labs Are Selling the Cure (Cybersecurity) | Evan Cloutier, Sam Harshe, Jordan Nanos](https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/Ep--045---AI-Labs-Are-Selling-the-Cure-Cybersecurity--Evan-Cloutier--Sam-Harshe--Jordan-Nanos-e3tatj4)
+
+- **SemiAnalysis forecasts more than $50 billion of annual AI lab cyber defense revenue in 2027.** [42:29; 42:39; 42:45; 43:17; 43:45; 44:53] The hosts cite conversations indicating multiple eight and nine figure enterprise deals, while saying they do not know the contracts details. They expect distinct revenue beyond existing coding tool spend and speculate that some deals may use large flat fees. The episode gives no verified signed deal count or revenue base for the forecast.
+
+<!-- episode:e71967ce4e9106122248 -->
+## 2026-11-27 - [Inside the AI Training Data Market — Gabe Greenberg, G2i](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_the_ai_training_data_market_gabe_greenberg_g2i)
+
+- **G2i’s CEO says revenue rose from about $15 million last year to a projected $100 million this year without venture funding.** [00:01:17; 00:01:30; 00:01:42] Greenberg calls the company profitable and says its present buyers are frontier labs, roughly five or six customers. He expects possible further growth, but provides no audited statements, revenue recognition details or customer concentration schedule.
+
+<!-- episode:6323ae6578162fa45329 -->
+## 2026-11-28 - [1M+ Projects a Week, $600M ARR: Lovable CTO Fabian Hedin on Empowering Everyone to Shape the World](https://www.cognitiverevolution.ai/1m-projects-a-week-600m-arr-lovable-cto-fabian-hedin-on-empowering-everyone-to-shape-the-world/)
+
+- **Lovable’s CTO reports about $600 million in annual recurring revenue, 800,000 paying customers and roughly 400 employees.** [05:19; 05:54; 06:23] Hedin says users have created over 70 million projects, adding around 1.2 million weekly, and those projects receive more than one billion visits per month. He calls the ARR number the latest public figure. The interview gives no customer cohort, churn, margin or audited revenue details.

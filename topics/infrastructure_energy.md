@@ -341,3 +341,8 @@ Data centers, power, cooling, networking, capital expenditure, and physical cons
 ## 2026-11-23 - [Huang Returns, Ferrari 296 CS Stuns, GTA 6 Breaks Sales Records | Julia Black, Bill Gross, Jay Jandrain, Lincoln Murr, Thijs Simonian, Elliott Potter](https://share.transistor.fm/s/ca7b9f75)
 
 - **Linq is planning regional infrastructure expansion to cut latency for voice agents.** [01:56:16; 01:56:41; 01:56:57; 01:57:02; 01:57:11; 01:57:15; 01:57:26] Potter says Linq owns and operates hardware, started in Alabama and has about 90% of its customers on the West Coast. Its new wideband calling codec expands the audio frequencies available to an agent. Bringing infrastructure closer to customers addresses a different part of the conversation experience, the delay on each turn. The interview gives no before-and-after latency measurements. Linq also [announced a $90 million Series B](https://linqapp.com/blog/linq-raises-90m-welcomes-ben-horowitz-to-the-board).
+
+<!-- episode:f7f7896ea873473345ff -->
+## 2026-11-26 - [How Clay Builds GTM Agents — Jeff Barg, Head of AI](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_clay_builds_gtm_agents_jeff_barg_head_of_ai)
+
+- **Clay’s table based agent workload can launch tens of thousands of concurrent research jobs and hit inference limits abruptly.** [00:46:03; 00:46:25; 00:46:41; 00:46:48; 00:46:56; 00:47:12] Barg offers a 50,000 company enrichment table as an example. The team invested in tracing, throttling, pause and resume behavior, and customer fairness when large jobs arrive. He says Clay did not have a universal second inference provider ready as a fallback at interview time.

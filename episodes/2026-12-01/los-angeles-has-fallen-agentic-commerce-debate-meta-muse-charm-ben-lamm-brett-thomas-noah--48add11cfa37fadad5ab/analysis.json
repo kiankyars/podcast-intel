@@ -1,0 +1,47 @@
+{
+  "changed_views": [
+    "The AWS design treats prefill and decode as different hardware workloads within one serving system."
+  ],
+  "entities": [
+    "AWS",
+    "Matt Garman",
+    "Trainium 3",
+    "Trainium 3 SR",
+    "Continuum",
+    "Noah Schochet"
+  ],
+  "follow_ups": [
+    "Look for independent Trainium 3 SR throughput, price and model compatibility tests.",
+    "Track construction robot utilization and contract gross margin alongside the reported fleet size."
+  ],
+  "relevance_score": 4,
+  "signals": [
+    {
+      "category": "applications_business_models",
+      "claim": "A construction robotics founder reports about 80 deployed robots on three continents and roughly 18 contracts completed or underway.",
+      "confidence": "medium",
+      "evidence": "The speaker describes operating as an earthworks subcontractor with about 180 employees and says one remote pilot can direct two to five machines depending on task. He also says a person watches each robot and intervenes when it stops at an edge case. His revenue trajectory is a forecast, and the episode offers no independently verified machine utilization or project margin.",
+      "kind": "observation",
+      "timestamp": "01:12:34; 01:13:53; 01:14:07; 01:14:46"
+    },
+    {
+      "category": "semiconductors_compute",
+      "claim": "AWS says Trainium 3 SR is designed to pair with Trainium 3 and handle the memory heavy decode stage of inference.",
+      "confidence": "medium",
+      "evidence": "Matt Garman explains the trade off between prefill compute and decode memory bandwidth. AWS designed a companion chip to run close to Trainium 3 in its data centers. He reports much faster token streaming for an AWS model in preview, but the spoken unit alternates between tokens per second and per minute, so the episode does not establish a precise throughput figure.",
+      "kind": "observation",
+      "timestamp": "02:15:52; 02:16:04; 02:17:12; 02:17:18"
+    },
+    {
+      "category": "agents_developer_tools",
+      "claim": "AWS is pushing customers toward software that agents can inspect, patch, test and deploy.",
+      "confidence": "medium",
+      "evidence": "Garman describes a local security service, Continuum, that suggests fixes and a longer term workflow in which agents apply changes with application context. He explicitly says many customers are not yet ready for fully automated patch deployment. The interview supplies no measured reduction in vulnerability exposure or remediation time.",
+      "kind": "forecast",
+      "timestamp": "02:12:00; 02:13:00; 02:14:00"
+    }
+  ],
+  "skip_reason": "",
+  "summary": "TBPN\u2019s interviews include field construction automation and AWS infrastructure strategy. A construction company founder reports its robot fleet and human oversight model. AWS chief executive Matt Garman explains a separate chip for the decode stage of inference and describes security services intended to make software easier for agents to maintain.",
+  "why_it_matters": "The company examples connect AI claims to deployment constraints. Construction robots still need a human supervisor, while AWS is redesigning inference hardware around distinct compute and memory demands."
+}

@@ -1,0 +1,76 @@
+{
+  "audio_url": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/225548309/dc87929fba18aa633872ebd6fd0aa58a.mp3",
+  "description_html": "<p><strong>Simon Willison</strong>\u2019s first visit to the podcast was a crowd favorite, and now he\u2019s back for round two! Simon has been a professional software engineer for 27 years, and he says the job has changed more in the past year than in the rest of his career combined. We talk about what it actually feels like to be a working engineer today.</p><p></p><p><strong>We discuss:</strong></p><p>1. His predictions for 2027, and how last year\u2019s predictions held up</p><p>2. AI mania: the can\u2019t-put-the-AI-down state he says he\u2019s in right now</p><p>3. \u201cDeep blue\u201d: the existential angst hitting engineers and mathematicians</p><p>4. How AI cracked game development, and the one-line prompt for vibe coding your first game</p><p>5. Why Simon now thinks prompt injection may be solved, which he\u2019d thought was impossible</p><p>6. Why every engineer now needs a marketing co-founder</p><p>\u2014</p><p><strong>Brought to you by:</strong></p><p><a target=\"_blank\" href=\"https://workos.com/lenny\"><strong>WorkOS</strong></a>\u2014Make your app enterprise-ready, with SSO, SCIM, RBAC, and more</p><p><a target=\"_blank\" href=\"https://getdx.com/?utm_source=lenny&#38;utm_medium=sponsorship&#38;utm_campaign=q42026\"><strong>DX</strong></a>\u2014Engineering intelligence for the AI era</p><p>\u2014</p><p><strong>Where to find Simon Willison:</strong></p><p>\u2022 X: <a target=\"_blank\" href=\"https://x.com/simonw\">https://x.com/simonw</a></p><p>\u2022 LinkedIn: <a target=\"_blank\" href=\"https://www.linkedin.com/in/simonwillison\">https://www.linkedin.com/in/simonwillison</a></p><p>\u2022 Substack: <a target=\"_blank\" href=\"https://simonw.substack.com\">https://simonw.substack.com</a></p><p>\u2022 Website: <a target=\"_blank\" href=\"https://simonwillison.net\">https://simonwillison.net</a></p><p>\u2014</p><p><strong>Where to find Lenny:</strong></p><p>\u2022 Newsletter: <a target=\"_blank\" href=\"https://www.lennysnewsletter.com\">https://www.lennysnewsletter.com</a></p><p>\u2022 X: <a target=\"_blank\" href=\"https://twitter.com/lennysan\">https://twitter.com/lennysan</a></p><p>\u2022 LinkedIn: <a target=\"_blank\" href=\"https://www.linkedin.com/in/lennyrachitsky/\">https://www.linkedin.com/in/lennyrachitsky/</a></p><p>\u2014</p><p><strong>In this episode, we cover:</strong></p><p>(00:00) Teaser</p><p>(01:13) Welcome back: the 50x productivity claim</p><p>(03:31) Will we still need engineers?</p><p>(07:06) AI mania</p><p>(09:40) What Claude Fable 5.2 unlocked</p><p>(10:56) Anthropic vs. OpenAI, and AI-built games that are fun</p><p>(13:33) 3D modeling, robotics, and world models</p><p>(15:05) The games inflection point</p><p>(17:06) The beep-in-a-box project</p><p>(19:54) The harder the problem, the better</p><p>(22:24) How to vibe code your first game</p><p>(27:49) Retention, competition, and the lost moat</p><p>(34:07) \u201cDeep blue\u201d and intellectual exhaustion</p><p>(36:56) Managing agents like a team lead</p><p>(40:05) Deep blue beyond software: careers and math</p><p>(44:17) The cybersecurity avalanche</p><p>(52:44) Prompt injection may be solved</p><p>(57:43) Predictions for 2027</p><p>(01:00:59) Recursive self-improvement</p><p>(01:04:24) Will things be OK?</p><p>(01:06:32) Grading last year\u2019s predictions</p><p>(01:11:18) A plug for Python</p><p>\u2014</p><p><strong>References: </strong><a target=\"_blank\" href=\"https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do\">https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do</a></p><p>\u2014</p><p>Production and marketing by <a target=\"_blank\" href=\"https://penname.co/\">https://penname.co/</a>. For inquiries about sponsoring the podcast, email <a target=\"_blank\" href=\"mailto:podcast@lennyrachitsky.com\">podcast@lennyrachitsky.com</a>.</p><p>\u2014</p><p><em>Lenny may be an investor in the companies discussed.</em></p> <br/><br/>To hear more, visit <a href=\"https://www.lennysnewsletter.com?utm_medium=podcast&#38;utm_campaign=show-notes-no-free-preview-language\">www.lennysnewsletter.com</a>",
+  "description_text": "Simon Willison \u2019s first visit to the podcast was a crowd favorite, and now he\u2019s back for round two! Simon has been a professional software engineer for 27 years, and he says the job has changed more in the past year than in the rest of his career combined. We talk about what it actually feels like to be a working engineer today.\n\nWe discuss:\n\n1. His predictions for 2027, and how last year\u2019s predictions held up\n\n2. AI mania: the can\u2019t-put-the-AI-down state he says he\u2019s in right now\n\n3. \u201cDeep blue\u201d: the existential angst hitting engineers and mathematicians\n\n4. How AI cracked game development, and the one-line prompt for vibe coding your first game\n\n5. Why Simon now thinks prompt injection may be solved, which he\u2019d thought was impossible\n\n6. Why every engineer now needs a marketing co-founder\n\n\u2014\n\nBrought to you by:\n\nWorkOS \u2014Make your app enterprise-ready, with SSO, SCIM, RBAC, and more\n\nDX \u2014Engineering intelligence for the AI era\n\n\u2014\n\nWhere to find Simon Willison:\n\n\u2022 X: https://x.com/simonw\n\n\u2022 LinkedIn: https://www.linkedin.com/in/simonwillison\n\n\u2022 Substack: https://simonw.substack.com\n\n\u2022 Website: https://simonwillison.net\n\n\u2014\n\nWhere to find Lenny:\n\n\u2022 Newsletter: https://www.lennysnewsletter.com\n\n\u2022 X: https://twitter.com/lennysan\n\n\u2022 LinkedIn: https://www.linkedin.com/in/lennyrachitsky/\n\n\u2014\n\nIn this episode, we cover:\n\n(00:00) Teaser\n\n(01:13) Welcome back: the 50x productivity claim\n\n(03:31) Will we still need engineers?\n\n(07:06) AI mania\n\n(09:40) What Claude Fable 5.2 unlocked\n\n(10:56) Anthropic vs. OpenAI, and AI-built games that are fun\n\n(13:33) 3D modeling, robotics, and world models\n\n(15:05) The games inflection point\n\n(17:06) The beep-in-a-box project\n\n(19:54) The harder the problem, the better\n\n(22:24) How to vibe code your first game\n\n(27:49) Retention, competition, and the lost moat\n\n(34:07) \u201cDeep blue\u201d and intellectual exhaustion\n\n(36:56) Managing agents like a team lead\n\n(40:05) Deep blue beyond software: careers and math\n\n(44:17) The cybersecurity avalanche\n\n(52:44) Prompt injection may be solved\n\n(57:43) Predictions for 2027\n\n(01:00:59) Recursive self-improvement\n\n(01:04:24) Will things be OK?\n\n(01:06:32) Grading last year\u2019s predictions\n\n(01:11:18) A plug for Python\n\n\u2014\n\nReferences: https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do\n\n\u2014\n\nProduction and marketing by https://penname.co/ . For inquiries about sponsoring the podcast, email podcast@lennyrachitsky.com .\n\n\u2014\n\nLenny may be an investor in the companies discussed.\n\nTo hear more, visit www.lennysnewsletter.com",
+  "duration_seconds": 4433,
+  "feed_id": "lennys-podcast",
+  "feed_name": "Lenny's Podcast",
+  "feed_priority": 5,
+  "id": "55b909d4cfedbd84260f",
+  "link": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+  "published": "2026-11-29T13:31:32+00:00",
+  "title": "Coding is solved\u2014now what do we do? | Simon Willison",
+  "transcript_source": "publisher_transcript",
+  "transcript_source_url": "https://api.substack.com/feed/podcast/transcript/225548309/f8aed5140c5e67cbc40e935f57df7c59.vtt",
+  "transcript_urls": [
+    {
+      "rel": "",
+      "type": "text/vtt",
+      "url": "https://api.substack.com/feed/podcast/transcript/225548309/f8aed5140c5e67cbc40e935f57df7c59.vtt"
+    }
+  ],
+  "web_links": [
+    {
+      "text": "WorkOS",
+      "url": "https://workos.com/lenny"
+    },
+    {
+      "text": "DX",
+      "url": "https://getdx.com/?utm_source=lenny&utm_medium=sponsorship&utm_campaign=q42026"
+    },
+    {
+      "text": "https://x.com/simonw",
+      "url": "https://x.com/simonw"
+    },
+    {
+      "text": "https://www.linkedin.com/in/simonwillison",
+      "url": "https://www.linkedin.com/in/simonwillison"
+    },
+    {
+      "text": "https://simonw.substack.com",
+      "url": "https://simonw.substack.com"
+    },
+    {
+      "text": "https://simonwillison.net",
+      "url": "https://simonwillison.net"
+    },
+    {
+      "text": "https://www.lennysnewsletter.com",
+      "url": "https://www.lennysnewsletter.com"
+    },
+    {
+      "text": "https://twitter.com/lennysan",
+      "url": "https://twitter.com/lennysan"
+    },
+    {
+      "text": "https://www.linkedin.com/in/lennyrachitsky/",
+      "url": "https://www.linkedin.com/in/lennyrachitsky/"
+    },
+    {
+      "text": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+      "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do"
+    },
+    {
+      "text": "https://penname.co/",
+      "url": "https://penname.co/"
+    },
+    {
+      "text": "podcast@lennyrachitsky.com",
+      "url": "mailto:podcast@lennyrachitsky.com"
+    },
+    {
+      "text": "www.lennysnewsletter.com",
+      "url": "https://www.lennysnewsletter.com?utm_medium=podcast&utm_campaign=show-notes-no-free-preview-language"
+    }
+  ]
+}

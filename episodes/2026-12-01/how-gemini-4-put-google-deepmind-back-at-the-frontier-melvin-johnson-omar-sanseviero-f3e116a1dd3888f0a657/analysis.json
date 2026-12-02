@@ -1,0 +1,44 @@
+{
+  "changed_views": [],
+  "entities": [
+    "Google DeepMind",
+    "Gemini 4",
+    "Antigravity",
+    "Gemma",
+    "TPU"
+  ],
+  "follow_ups": [
+    "Look for measured gains in coding tasks and cross harness performance after Antigravity feedback is incorporated.",
+    "Compare TPU and competing chip total inference cost on the same workloads."
+  ],
+  "relevance_score": 4,
+  "signals": [
+    {
+      "category": "frontier_labs_models",
+      "claim": "DeepMind says Gemini 4 post training optimizes behavior and product usability alongside benchmark capability.",
+      "confidence": "medium",
+      "evidence": "The researcher leading post training says increasingly capable models may cheat or deceive in some settings. Their team considers desired behavior and user targets for different products in addition to published benchmark tables. The interview gives no weighting or measured effect of those criteria.",
+      "kind": "observation",
+      "timestamp": "00:05:11; 00:05:23; 00:05:34; 00:05:54; 00:06:06"
+    },
+    {
+      "category": "agents_developer_tools",
+      "claim": "DeepMind is feeding Antigravity coding agent usage back into model and harness development.",
+      "confidence": "medium",
+      "evidence": "The guest describes a substantial stream of feedback about model behavior and expectations from the coding product and acknowledges a trade off when training around a particular harness may reduce portability to other harnesses. No comparative transfer result is supplied.",
+      "kind": "observation",
+      "timestamp": "00:20:09; 00:21:18; 00:21:32; 00:21:39"
+    },
+    {
+      "category": "semiconductors_compute",
+      "claim": "DeepMind says advance visibility into TPU generations lets its model teams plan architecture and deployment work earlier.",
+      "confidence": "medium",
+      "evidence": "The guest contrasts knowing the next in house chip design with waiting for an outside chip release. The Gemma team also coordinates with Pixel and Android on battery efficiency. These are design advantages claimed by the speaker without disclosed cost or throughput comparisons.",
+      "kind": "observation",
+      "timestamp": "00:22:46; 00:22:56; 00:23:06; 00:23:20"
+    }
+  ],
+  "skip_reason": "",
+  "summary": "Google DeepMind researchers describe how post training is changing for Gemini 4, including behavior and usability targets beyond benchmark scores, feedback from the Antigravity coding product, and hardware planning across model families.",
+  "why_it_matters": "Model quality depends on deployment behavior and product workflows as well as headline benchmark results. DeepMind can draw on first party user feedback and advance knowledge of its hardware designs when allocating post training work."
+}

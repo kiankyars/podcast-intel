@@ -994,3 +994,34 @@ AI products, adoption, pricing, distribution, labor effects, and application-lay
 
 - **Linq sees a checkout advantage for agents offered by businesses that already hold a customer's address, preferences and payment method.** [01:59:40; 01:59:59; 02:01:09; 02:01:27; 02:01:30; 02:01:56] Potter names DoorDash as a customer and contrasts its stored information with the onboarding a general-purpose agent faces on a first purchase. He says a conversation carried over Linq can capture a user's request and identifies reliable verification that a human approved a particular charge as an open problem.
 - **Supertake's AI can propose a portfolio for a thesis even when the available instruments offer a poor way to express it.** [01:38:03; 01:39:21; 01:40:54; 01:41:20; 01:41:42; 01:41:54; 01:42:35] Murr describes connecting brokerage accounts and building a portfolio conversationally. His US soccer example illustrates the limitation. A media-rights holder can make most of its money elsewhere, so its shares can rise even if soccer viewership falls. Supertake lacked short positions at interview time. Murr presents contracts tied to a specific sport's viewership as a possible future solution and says the business model is still undecided.
+
+<!-- episode:e2b7bcbd5f88ca1f4bc2 -->
+## 2026-11-30 - [🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research)
+
+- **Jain says improved automated tracing could reduce a mouse connectome proofreading estimate from about $8 billion to roughly $80 million.** [00:43:06; 00:43:21; 00:43:30; 00:43:40] He attributes the older estimate to a Wellcome Trust study of human correction time. His team’s Pathfinder method reportedly reduces reconstruction errors by roughly two orders of magnitude. The new dollar figure scales that earlier estimate and is not a completed project budget.
+- **The zebrafish project pairs whole brain wiring with neural activity and observed behavior to test circuit models.** [00:57:22; 00:57:34; 00:58:00; 00:58:41; 00:59:12; 00:59:53] Jain says researchers can first benchmark predictions of future neural activity from the previous ten seconds, then ask whether wiring improves the prediction or supports biologically useful interventions. Perturbation tests would use corresponding circuits in other fish, since imaging destroyed the original specimen.
+
+<!-- episode:e71967ce4e9106122248 -->
+## 2026-11-27 - [Inside the AI Training Data Market — Gabe Greenberg, G2i](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_the_ai_training_data_market_gabe_greenberg_g2i)
+
+- **Greenberg says labs increasingly seek iterative data partners instead of buying only ready made data.** [00:02:19; 00:02:34; 00:15:12; 00:23:28; 00:23:36] He attributes the change to harder benchmarks and the need to revise instructions against research gaps. He also says labs will pay for quality over a modest price cut, while sourcing long horizon tasks on short notice remains difficult. This is a vendor account, with no disclosed customer procurement data.
+
+<!-- episode:f7f7896ea873473345ff -->
+## 2026-11-26 - [How Clay Builds GTM Agents — Jeff Barg, Head of AI](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_clay_builds_gtm_agents_jeff_barg_head_of_ai)
+
+- **Barg estimates that a narrow qualification pass across Clay’s 40 million company records could cost about $1,500 in model inference.** [00:31:18; 00:31:25; 00:31:37; 00:31:47; 00:31:58] He describes a thought experiment using about 1,500 input tokens per company and a quoted $42 per billion token price for a decision model. His stated $1,500 total is arithmetically inconsistent with applying both figures across 40 million companies, which would imply about $2,520 before other costs. He says Clay has not used that model in production. Data preparation, enrichment, validation and outbound work are outside the estimate.
+
+<!-- episode:48add11cfa37fadad5ab -->
+## 2026-12-01 - [Los Angeles Has Fallen, Agentic Commerce Debate, Meta Muse Charm | Ben Lamm, Brett Thomas, Noah Schochet, E Chi, John Gedmark, Oscar Küntzel, Matt Garman](https://share.transistor.fm/s/9bf3428a)
+
+- **A construction robotics founder reports about 80 deployed robots on three continents and roughly 18 contracts completed or underway.** [01:12:34; 01:13:53; 01:14:07; 01:14:46] The speaker describes operating as an earthworks subcontractor with about 180 employees and says one remote pilot can direct two to five machines depending on task. He also says a person watches each robot and intervenes when it stops at an edge case. His revenue trajectory is a forecast, and the episode offers no independently verified machine utilization or project margin.
+
+<!-- episode:55b909d4cfedbd84260f -->
+## 2026-11-29 - [Coding is solved—now what do we do? | Simon Willison](https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do)
+
+- **Willison says an overnight agent run rebalanced a game after roughly 1,000 simulated battles.** [00:12:10; 00:12:27; 00:12:30; 00:32:45] He describes giving an agent a broad instruction to make his strategy game more fun. It changed unit prices, objectives and feedback effects after playtesting. Willison judged the result more entertaining, but there was no blinded user study or wider retention measure.
+
+<!-- episode:6323ae6578162fa45329 -->
+## 2026-11-28 - [1M+ Projects a Week, $600M ARR: Lovable CTO Fabian Hedin on Empowering Everyone to Shape the World](https://www.cognitiverevolution.ai/1m-projects-a-week-600m-arr-lovable-cto-fabian-hedin-on-empowering-everyone-to-shape-the-world/)
+
+- **Lovable’s enterprise work includes mapping generated apps to existing data permissions and audit systems.** [16:53; 20:46] Hedin says a large company may enable many employees to create applications, making permissions and data exposure a central IT concern. The team works with customers to connect applications to existing controls. This is a described deployment approach, without a count of active enterprise accounts.

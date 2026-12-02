@@ -589,3 +589,19 @@ Export controls, national competition, regulation, defense, safety, and security
 
 - **Buchanan and Collins say months of diplomacy yielded a narrow US–China commitment on human control over the decision to use nuclear weapons.** [41:53; 43:59; 59:35; 1:00:07] Both advisers participated in the May 2024 Geneva talks. Buchanan recalls disagreement over shared AI risks and over whether chip sales should precede further talks. Collins describes the work needed to agree on precise language by November. The Chinese government's account of the Lima meeting confirms the narrow scope of the public commitment. Their description of bargaining positions is retrospective. [Lima readout](https://www.mfa.gov.cn/eng/xw/fyrbt/202411/t20241117_11527715.html)
 - **Buchanan proposes tying further frontier development to safety and security thresholds because compute can accumulate during a fixed pause.** [54:06; 1:09:04; 1:14:54; 1:16:22; 1:16:57] A calendar-based restart could put a much larger pool of hardware behind the next capability jump. Buchanan proposes predeployment testing by government or independent auditors and embedded evaluators during development. Collins says formal disclosures and direct conversations gave officials visibility into lab progress. Neither guest specifies a quantitative threshold or an agreed verification protocol.
+
+<!-- episode:aeab8af2213dad78bf02 -->
+## 2026-11-27 - [AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil](https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil)
+
+- **Kokotajlo proposes restricting AI research and development to roughly 5–10% of a lab’s compute as one pacing option.** [00:13:50; 00:13:57; 00:14:12; 00:14:36] He suggests this might slow progress by a factor of two or three while keeping development visible. Erdil questions the durability of unilateral restraint and whether international coordination is feasible. The percentages and slowdown are a proposal, with no implementation or measured effect.
+
+<!-- episode:d7f61c553d5f70fa844b -->
+## 2026-12-01 - [Ep. 045 - AI Labs Are Selling the Cure (Cybersecurity) | Evan Cloutier, Sam Harshe, Jordan Nanos](https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/Ep--045---AI-Labs-Are-Selling-the-Cure-Cybersecurity--Evan-Cloutier--Sam-Harshe--Jordan-Nanos-e3tatj4)
+
+- **SemiAnalysis estimates roughly $12,000 of GPU rental cost for the visible actions in an OpenAI agent swarm security test.** [16:31; 16:56; 17:07; 17:28] The hosts say their median estimate models only activity publicly visible inside Hugging Face infrastructure. It excludes preparatory activity, failed runs and evaluation work. Their cost assumes three year GPU rental terms, so it is not the total cost of creating or operating the capability.
+- **The hosts identify downstream providers and mismanaged credentials as practical paths into AI infrastructure.** [16:01; 23:17; 23:21; 26:21; 27:00] Their examples include a credential used in a Hugging Face security incident and an overprovisioned key in a cloud deployment chain. They argue that a customer may be several providers removed from the system handling its prompts or keys. These are their accounts of disclosed incidents, not a measured incident rate.
+
+<!-- episode:6323ae6578162fa45329 -->
+## 2026-11-28 - [1M+ Projects a Week, $600M ARR: Lovable CTO Fabian Hedin on Empowering Everyone to Shape the World](https://www.cognitiverevolution.ai/1m-projects-a-week-600m-arr-lovable-cto-fabian-hedin-on-empowering-everyone-to-shape-the-world/)
+
+- **Lovable says it formally checks whether generated database rules permit unintended data access.** [37:15; 37:45] Hedin describes a scanner that tests access properties and feeds a discovered rule flaw back to the coding agent for repair. He scopes the example to database security rules and says the check runs iteratively. It does not establish formal verification of an entire generated application.

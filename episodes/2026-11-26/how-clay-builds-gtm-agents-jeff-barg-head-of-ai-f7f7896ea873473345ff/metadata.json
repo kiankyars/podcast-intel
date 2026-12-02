@@ -1,0 +1,23 @@
+{
+  "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a21990-d1c6-7a0c-b8e0-fa2c1f04b55c/01a21990-d354-76be-8342-c5bfbf222b77.mp3",
+  "description_html": "<p>Clay ( https://www.clay.com/ ) wants you to get about the same results whether you use its own agent or point Claude Code at Clay. Usage is already split close to 50/50 between Clay\u2019s agent and outside harnesses. In this episode, we chat with Jeff Barg...</p>",
+  "description_text": "Clay ( https://www.clay.com/ ) wants you to get about the same results whether you use its own agent or point Claude Code at Clay. Usage is already split close to 50/50 between Clay\u2019s agent and outside harnesses. In this episode, we chat with Jeff Barg...",
+  "duration_seconds": 4343,
+  "feed_id": "latent-space",
+  "feed_name": "Latent Space",
+  "feed_priority": 9,
+  "id": "f7f7896ea873473345ff",
+  "link": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_clay_builds_gtm_agents_jeff_barg_head_of_ai",
+  "published": "2026-11-26T22:44:44+00:00",
+  "title": "How Clay Builds GTM Agents \u2014 Jeff Barg, Head of AI",
+  "transcript_source": "publisher_transcript",
+  "transcript_source_url": "https://rss.beehiiv.com/podcasts/transcriptions/01a2199d-b5fe-7880-a99c-19e0d991fd2b.vtt",
+  "transcript_urls": [
+    {
+      "rel": "",
+      "type": "text/vtt",
+      "url": "https://rss.beehiiv.com/podcasts/transcriptions/01a2199d-b5fe-7880-a99c-19e0d991fd2b.vtt"
+    }
+  ],
+  "web_links": []
+}

@@ -1,0 +1,44 @@
+{
+  "changed_views": [
+    "More automated coding has made Willison\u2019s work more intellectually demanding as he supervises several streams of decisions."
+  ],
+  "entities": [
+    "Simon Willison",
+    "Claude Code",
+    "Lenny\u2019s Podcast"
+  ],
+  "follow_ups": [
+    "Measure reviewed, shipped changes and defect rates alongside agent authored code shares.",
+    "Test whether agent maintained context reduces interruption cost for larger engineering teams."
+  ],
+  "relevance_score": 4,
+  "signals": [
+    {
+      "category": "agents_developer_tools",
+      "claim": "Willison estimates that agents wrote about 98% of the code he used in his own projects during the past six months.",
+      "confidence": "medium",
+      "evidence": "He says the easier coding work is largely delegated, leaving more demanding design and judgment work. The share is a personal estimate without a code line definition, project mix or independent productivity comparison.",
+      "kind": "observation",
+      "timestamp": "00:00:00; 00:00:04; 00:35:53"
+    },
+    {
+      "category": "applications_business_models",
+      "claim": "Willison says an overnight agent run rebalanced a game after roughly 1,000 simulated battles.",
+      "confidence": "medium",
+      "evidence": "He describes giving an agent a broad instruction to make his strategy game more fun. It changed unit prices, objectives and feedback effects after playtesting. Willison judged the result more entertaining, but there was no blinded user study or wider retention measure.",
+      "kind": "observation",
+      "timestamp": "00:12:10; 00:12:27; 00:12:30; 00:32:45"
+    },
+    {
+      "category": "agents_developer_tools",
+      "claim": "Willison identifies project switching and review as a new bottleneck when several coding agents run concurrently.",
+      "confidence": "medium",
+      "evidence": "He describes managing six projects at once and finding the work tiring despite faster code creation. He also says agents preserve task context and can explain past decisions, letting him resume after an interruption. These are his own working conditions rather than measured team outcomes.",
+      "kind": "observation",
+      "timestamp": "00:37:31; 00:38:30; 00:39:28"
+    }
+  ],
+  "skip_reason": "",
+  "summary": "Developer Simon Willison describes how coding agents changed his own workflow, including extensive generated code, overnight game iteration and the increased mental load of supervising several projects. His figures and product judgments are personal observations rather than industry benchmarks.",
+  "why_it_matters": "The interview shows how the human role can shift toward defining goals, reviewing outputs and deciding priorities even when agents produce nearly all the code. It also reveals a context switching cost that activity metrics may miss."
+}

@@ -1,0 +1,23 @@
+{
+  "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a214b9-5541-758c-b9a3-1d85f48144ff/01a214d7-cbb8-79f1-a627-087a38d098e9.mp3",
+  "description_html": "<p>AI can make software cheap enough to produce by the thousand and still give you more time to make one thing feel right. At AI Engineer CODE, Thariq Shihipar shows how those two futures can coexist. In his fighting game, he edits the size of a rock in t...</p>",
+  "description_text": "AI can make software cheap enough to produce by the thousand and still give you more time to make one thing feel right. At AI Engineer CODE, Thariq Shihipar shows how those two futures can coexist. In his fighting game, he edits the size of a rock in t...",
+  "duration_seconds": 3233,
+  "feed_id": "latent-space",
+  "feed_name": "Latent Space",
+  "feed_priority": 9,
+  "id": "cad3a5c26df4af9d6d1f",
+  "link": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/the_revolution_vs_the_renaissance_thariq_shihipar_openai",
+  "published": "2026-11-25T22:28:01+00:00",
+  "title": "The Revolution vs The Renaissance \u2014 Thariq Shihipar, OpenAI",
+  "transcript_source": "publisher_transcript",
+  "transcript_source_url": "https://rss.beehiiv.com/podcasts/transcriptions/01a214dd-1753-7bf1-98fc-aadb3ce7a1d4.vtt",
+  "transcript_urls": [
+    {
+      "rel": "",
+      "type": "text/vtt",
+      "url": "https://rss.beehiiv.com/podcasts/transcriptions/01a214dd-1753-7bf1-98fc-aadb3ce7a1d4.vtt"
+    }
+  ],
+  "web_links": []
+}

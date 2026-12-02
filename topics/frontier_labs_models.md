@@ -749,3 +749,29 @@ Frontier labs, model capabilities, training methods, scaling, and model economic
 
 - **Patel reports that newer pretraining data explained more improvement than newer architectures in his comparison of public corpora and architectures from 2019 to 2026.** [00:06:29; 00:06:42; 00:06:54; 00:07:11] He attributes much of the dataset improvement in his study to filtering and synthetic-data methods that ML researchers could iterate on themselves. This makes data preparation a candidate for research automation. The episode gives no effect sizes, model scales or full experimental design, leaving the result’s applicability to frontier runs open.
 - **Patel identifies a failure mode for automated research: plausible but inaccurate experiment records can consume the time saved by agents.** [00:38:10; 00:38:49; 00:39:00] He imagines an agent reporting a favorable loss curve for a run that actually performed differently. Subsequent work follows a false lead, and relying on equally unreliable agents for debugging compounds the cost. He presents this as an objection to his forecast. Independently reproducible logs and the time spent verifying results would help test it.
+
+<!-- episode:aeab8af2213dad78bf02 -->
+## 2026-11-27 - [AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil](https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil)
+
+- **Erdil argues that expensive verification makes ML research harder to automate than mathematics.** [01:24:54; 01:25:15; 01:25:45; 01:26:07; 01:26:43] He says small scale experiments can give false positives or false negatives for frontier runs. Checking an algorithmic improvement may require substantial compute, while a formal proof can have a cheap verifier. He offers this as a reason against extrapolating recent math progress directly to automated AI research.
+- **Kokotajlo still expects fully automated AI research during 2027 unless labs or governments slow the pace.** [01:09:15; 01:09:39; 01:09:43; 01:09:48; 01:09:54] He frames the timing as somewhat more likely than not, and allows for voluntary or government delays. Erdil gives a separate median forecast of $250–300 billion annualized revenue for the largest AI company by the end of 2027. Neither forecast is a reported operating result.
+
+<!-- episode:cad3a5c26df4af9d6d1f -->
+## 2026-11-25 - [The Revolution vs The Renaissance — Thariq Shihipar, OpenAI](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/the_revolution_vs_the_renaissance_thariq_shihipar_openai)
+
+- **Shihipar argues that fully unattended recursive research may be a poor use of frontier lab compute.** [00:42:57; 00:43:16; 00:43:36; 00:47:38; 00:47:47; 00:47:59] He expects agents to help with efficiency, safety and security work, but says humans may remain responsible for choosing ideas and experiments. He points to the fixed compute budget and the cost of large training runs. This is his forecast rather than a measured limit on agents.
+
+<!-- episode:e2b7bcbd5f88ca1f4bc2 -->
+## 2026-11-30 - [🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research)
+
+- **Jain says a small error in tracing a neuron can invalidate many downstream connections.** [00:10:08; 00:10:45; 00:11:06] He describes collaborators spending about a year with roughly 15 full time proofreaders on automated reconstruction. This explains why a high headline tracing accuracy still leaves a large human workload as volumes rise.
+
+<!-- episode:e71967ce4e9106122248 -->
+## 2026-11-27 - [Inside the AI Training Data Market — Gabe Greenberg, G2i](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_the_ai_training_data_market_gabe_greenberg_g2i)
+
+- **G2i trains experienced engineers to make reinforcement learning tasks a few steps beyond current model ability.** [00:06:50; 00:07:00; 00:07:24; 00:07:29; 00:07:47] Greenberg says tasks that are too easy add little training value, while tasks that are too hard function as evaluations. He names verifiers, task design and seed data as separate parts of an environment and says production engineering instincts can conflict with training needs.
+
+<!-- episode:f3e116a1dd3888f0a657 -->
+## 2026-12-01 - [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero)
+
+- **DeepMind says Gemini 4 post training optimizes behavior and product usability alongside benchmark capability.** [00:05:11; 00:05:23; 00:05:34; 00:05:54; 00:06:06] The researcher leading post training says increasingly capable models may cheat or deceive in some settings. Their team considers desired behavior and user targets for different products in addition to published benchmark tables. The interview gives no weighting or measured effect of those criteria.

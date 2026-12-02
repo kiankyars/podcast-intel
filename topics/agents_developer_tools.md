@@ -1046,3 +1046,34 @@ Agents, coding systems, developer tools, evals, harnesses, and real-world deploy
 ## 2026-11-23 - [Huang Returns, Ferrari 296 CS Stuns, GTA 6 Breaks Sales Records | Julia Black, Bill Gross, Jay Jandrain, Lincoln Murr, Thijs Simonian, Elliott Potter](https://share.transistor.fm/s/ca7b9f75)
 
 - **Worldcraft used about 250 agents to improve one shared generator against thousands of real locations.** [01:45:13; 01:45:38; 01:46:56; 01:47:23; 01:47:36; 01:48:53; 01:49:08] Simonian says the generator combines smaller models and rules. It uses OpenStreetMap building classifications to furnish interiors, so an office may get cubicles even when the real layout is unknown. Serving the world posed a separate problem. The server crashed almost immediately after launching with a 100-player cap. Simonian then worked with experienced Minecraft operators and estimates the rebuilt system can handle thousands of players. He gives no measured peak concurrency.
+
+<!-- episode:cad3a5c26df4af9d6d1f -->
+## 2026-11-25 - [The Revolution vs The Renaissance — Thariq Shihipar, OpenAI](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/the_revolution_vs_the_renaissance_thariq_shihipar_openai)
+
+- **Shihipar says agents need explicit onboarding to unfamiliar tools and APIs when their training data predates those tools.** [00:19:01; 00:19:13; 00:19:23] He describes asking an assistant to research a new decision model and API documentation at the start of a project because the model does not yet know how to use them. This is a practitioner account, without measured change in task success.
+
+<!-- episode:f3e116a1dd3888f0a657 -->
+## 2026-12-01 - [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero)
+
+- **DeepMind is feeding Antigravity coding agent usage back into model and harness development.** [00:20:09; 00:21:18; 00:21:32; 00:21:39] The guest describes a substantial stream of feedback about model behavior and expectations from the coding product and acknowledges a trade off when training around a particular harness may reduce portability to other harnesses. No comparative transfer result is supplied.
+
+<!-- episode:f7f7896ea873473345ff -->
+## 2026-11-26 - [How Clay Builds GTM Agents — Jeff Barg, Head of AI](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_clay_builds_gtm_agents_jeff_barg_head_of_ai)
+
+- **Clay plans automatic model routing because Barg says most users dislike having to choose a model.** [00:34:16; 00:34:41; 00:34:50; 00:35:28; 00:36:12] He says the product will retain manual selection for customers who want it, including sophisticated agencies. Routing can use a different model for each task, but Barg gives no production result showing better quality or lower spend from the planned mode.
+
+<!-- episode:48add11cfa37fadad5ab -->
+## 2026-12-01 - [Los Angeles Has Fallen, Agentic Commerce Debate, Meta Muse Charm | Ben Lamm, Brett Thomas, Noah Schochet, E Chi, John Gedmark, Oscar Küntzel, Matt Garman](https://share.transistor.fm/s/9bf3428a)
+
+- **AWS is pushing customers toward software that agents can inspect, patch, test and deploy.** [02:12:00; 02:13:00; 02:14:00] Garman describes a local security service, Continuum, that suggests fixes and a longer term workflow in which agents apply changes with application context. He explicitly says many customers are not yet ready for fully automated patch deployment. The interview supplies no measured reduction in vulnerability exposure or remediation time.
+
+<!-- episode:55b909d4cfedbd84260f -->
+## 2026-11-29 - [Coding is solved—now what do we do? | Simon Willison](https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do)
+
+- **Willison estimates that agents wrote about 98% of the code he used in his own projects during the past six months.** [00:00:00; 00:00:04; 00:35:53] He says the easier coding work is largely delegated, leaving more demanding design and judgment work. The share is a personal estimate without a code line definition, project mix or independent productivity comparison.
+- **Willison identifies project switching and review as a new bottleneck when several coding agents run concurrently.** [00:37:31; 00:38:30; 00:39:28] He describes managing six projects at once and finding the work tiring despite faster code creation. He also says agents preserve task context and can explain past decisions, letting him resume after an interruption. These are his own working conditions rather than measured team outcomes.
+
+<!-- episode:6323ae6578162fa45329 -->
+## 2026-11-28 - [1M+ Projects a Week, $600M ARR: Lovable CTO Fabian Hedin on Empowering Everyone to Shape the World](https://www.cognitiverevolution.ai/1m-projects-a-week-600m-arr-lovable-cto-fabian-hedin-on-empowering-everyone-to-shape-the-world/)
+
+- **Lovable routes work to different model providers and uses smaller fine tuned models for simple edits.** [1:02:06; 1:06:44] Hedin describes offline evaluations, model based judging and live product tests. More complex tasks go to stronger models while a simple color change may use a cheaper open model. He says the platform runs millions of sandboxes daily. The episode does not disclose the realized per task cost or quality gain.
