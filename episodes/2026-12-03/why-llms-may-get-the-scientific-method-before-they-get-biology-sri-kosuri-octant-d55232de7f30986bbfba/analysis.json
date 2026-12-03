@@ -1,0 +1,82 @@
+{
+  "changed_views": [
+    "In AI-driven drug discovery, experimental cycle time and comparability may matter more than owning a new model architecture.",
+    "Blinded safety-model competitions have not yet established an AlphaFold-like leader, according to the competition organizer."
+  ],
+  "entities": [
+    "Sri Kosuri",
+    "Octant Bio",
+    "Open ADMET",
+    "Ginkgo Bioworks",
+    "OpenAI",
+    "Anthropic",
+    "Vertex Pharmaceuticals"
+  ],
+  "follow_ups": [
+    "Check Open ADMET's final held-out leaderboard when the current competition closes and compare entrants against baseline methods.",
+    "Track whether Octant validates agent-selected experiments against human drug hunters and reports prospective drug-program outcomes.",
+    "Seek independent confirmation of Octant's reported assay throughput and rhodopsin-program progress."
+  ],
+  "relevance_score": 4,
+  "signals": [
+    {
+      "category": "applications_business_models",
+      "claim": "Kosuri says Octant's defensible asset is the integrated experimental process rather than proprietary frontier-model algorithms.",
+      "confidence": "high",
+      "evidence": "He says Octant trains available models on its own data and concentrates resources on experimental design, chemistry, biology, and throughput because newer algorithms can be adopted later.",
+      "kind": "observation",
+      "timestamp": "00:07:21"
+    },
+    {
+      "category": "companies_capital_allocation",
+      "claim": "Kosuri argues that a biotech platform needs a repeatable process advantage and a defensible drug business to become a lasting company.",
+      "confidence": "high",
+      "evidence": "He describes drug discovery tools as hard to sell, large pharma as advantaged in clinical development and distribution, and Octant's linked assay, chemistry, and commercial choices as costly to reproduce together.",
+      "kind": "inference",
+      "timestamp": "00:55:40"
+    },
+    {
+      "category": "applications_business_models",
+      "claim": "Kosuri says Octant made about 250,000 rhodopsin-program analogs in a year and can now run roughly 10,000 to 20,000 experiments per week on a program with two or three operators.",
+      "confidence": "high",
+      "evidence": "He reports five thousand analogs per week during the rhodopsin hit-to-lead campaign and describes iterative, automated chemistry and cell assays supporting current small teams.",
+      "kind": "observation",
+      "timestamp": "01:04:29"
+    },
+    {
+      "category": "agents_developer_tools",
+      "claim": "Kosuri says Octant is moving from software that recommends compounds and assays toward agents that make drug-program decisions, but that the decision layer is unproven.",
+      "confidence": "high",
+      "evidence": "He separates a program record and execution layer from the harder choice of which experiment to run, plans comparison against human drug hunters, and says current general-purpose tools do not yet make those decisions well for Octant.",
+      "kind": "observation",
+      "timestamp": "01:07:16"
+    },
+    {
+      "category": "agents_developer_tools",
+      "claim": "Kosuri believes Octant's fast physical experiment loop could provide more useful training feedback for scientific agents than sparse demonstration projects.",
+      "confidence": "medium",
+      "evidence": "He contrasts a four-cycle OpenAI and Ginkgo project with an estimated 500 Octant platform cycles over a similar period, while acknowledging that the agent approach still needs testing.",
+      "kind": "inference",
+      "timestamp": "01:09:49"
+    },
+    {
+      "category": "frontier_labs_models",
+      "claim": "Kosuri says early Open ADMET blinded competitions have not shown a clearly differentiated small-molecule safety model.",
+      "confidence": "high",
+      "evidence": "He describes held-out leaderboards, reports roughly 400 groups in the first competition and more than 300 in the ongoing second one, and says observed performance differences so far are small.",
+      "kind": "observation",
+      "timestamp": "01:18:41"
+    },
+    {
+      "category": "frontier_labs_models",
+      "claim": "Kosuri argues that AI may improve the scientific method sooner than it can simulate biology well enough to choose the right disease model.",
+      "confidence": "medium",
+      "evidence": "He says cell-level predictions can be accurate yet fail to capture disease effects that emerge at organ, body, or environmental levels.",
+      "kind": "inference",
+      "timestamp": "00:11:26"
+    }
+  ],
+  "skip_reason": "",
+  "summary": "Octant CEO Sri Kosuri describes a high-throughput small-molecule discovery platform built around cell-based multiplexed assays and iterative chemistry. He gives concrete throughput for its rhodopsin program, explains a planned agentic drug-hunting loop, and reports early results from Open ADMET's blinded model competitions. These are first-party claims, not independently audited results.",
+  "why_it_matters": "The episode offers a specific alternative to the foundation-model-first biotech thesis: control the experimental loop, gather comparable data quickly, and use AI to choose experiments. It also suggests that current small-molecule safety models have yet to show a clear breakthrough under blinded evaluation."
+}

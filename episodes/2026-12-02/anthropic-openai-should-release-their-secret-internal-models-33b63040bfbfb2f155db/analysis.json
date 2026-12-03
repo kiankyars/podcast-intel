@@ -1,0 +1,61 @@
+{
+  "changed_views": [
+    "A pause on internal model use could produce different safety and competitive outcomes depending on whether the waiting model is publicly accessible."
+  ],
+  "entities": [
+    "Dwarkesh Patel",
+    "Anthropic",
+    "OpenAI",
+    "Dario Amodei"
+  ],
+  "follow_ups": [
+    "Verify the source and terms of Anthropic's claimed 14-day waiting period before treating it as a current company commitment.",
+    "Watch whether any lab or lawmaker proposes linking successor training to external deployment."
+  ],
+  "relevance_score": 3,
+  "signals": [
+    {
+      "category": "policy_geopolitics_security",
+      "claim": "Dwarkesh proposes that a model be available to external users for at least 90 days before a lab can use it to build a successor.",
+      "confidence": "high",
+      "evidence": "He adds external deployment to a proposed 60-to-90-day pause on using a newly trained model for recursive self-improvement.",
+      "kind": "opinion",
+      "timestamp": "00:00:10"
+    },
+    {
+      "category": "companies_capital_allocation",
+      "claim": "Dwarkesh expects the gap between labs' internal and public models to widen if model-driven R&D accelerates.",
+      "confidence": "medium",
+      "evidence": "He argues that external releases require extra safety, product, cloud, legal, and general-use work, while the value of using the best model internally grows with the race to develop its successor.",
+      "kind": "forecast",
+      "timestamp": "00:04:03"
+    },
+    {
+      "category": "policy_geopolitics_security",
+      "claim": "Dwarkesh argues that broad deployment supplies alignment evidence that lab evaluations alone may miss.",
+      "confidence": "medium",
+      "evidence": "He says varied real-world use can expose reward seeking or dishonesty before the model is entrusted with building a successor; his example of an internal Anthropic model is explicitly hypothetical.",
+      "kind": "opinion",
+      "timestamp": "00:07:52"
+    },
+    {
+      "category": "applications_business_models",
+      "claim": "Dwarkesh argues that releasing leading models during a paced transition could let several providers compete on automated labor and prevent one lab from dominating downstream businesses.",
+      "confidence": "medium",
+      "evidence": "He contrasts a single integrated AI firm with utility-like model providers whose competition passes more surplus to customers and other firms.",
+      "kind": "inference",
+      "timestamp": "00:18:45"
+    },
+    {
+      "category": "policy_geopolitics_security",
+      "claim": "Dwarkesh urges labs to start their voluntary model-use waiting periods only after external release.",
+      "confidence": "medium",
+      "evidence": "He cites Anthropic's claimed 14-day interval and argues that deployment preparation should precede the start of that clock, with OpenAI adopting the same approach.",
+      "kind": "opinion",
+      "timestamp": "00:22:33"
+    }
+  ],
+  "skip_reason": "",
+  "summary": "Dwarkesh argues for tying any pause before a frontier model is used to train its successor to public deployment of that model. This is a policy essay, not first-party evidence about labs' internal systems. Its useful contribution is the proposed linkage between model access, real-world alignment feedback, and competition in an automated economy.",
+  "why_it_matters": "A deployment-conditioned waiting period would change frontier labs' release incentives and the distribution of benefits from their strongest models. The claimed safety and economic effects remain hypotheses, and the episode does not substantiate its assertions about specific internal models."
+}

@@ -1,0 +1,28 @@
+{
+  "audio_url": "https://api.substack.com/feed/podcast/227563037/a15bd71eb890f0948f07c812a593a50e.mp3",
+  "description_html": "<p>Read the essay here: www.dwarkesh.com/no-internal-external-gap (00:00:00) \u2013 Intro</p><p>(00:01:06) \u2013 Too dangerous for the public, too dangerous for RSI</p><p>(00:04:02) \u2013 By default, the gap between the best internal and external models will increase</p><p>(00:06:55) \u2013 The real world is the only alignment eval we have</p><p>(00:11:28) \u2013 The public can't wake up to models it never sees</p><p>(00:14:51) \u2013 Labs should be utilities, not everything companies built on superintelligences no one else has access to</p><p>(00:20:47) \u2013 Guaranteed access to superintelligence lowers the stakes of the race</p><p>(00:22:27) \u2013 Labs can take unilateral actions to close the internal-external gap</p><p>(00:23:45) \u2013 Lawmakers should encourage, not block, deployment</p> <br/><br/>This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit <a href=\"https://www.dwarkesh.com?utm_medium=podcast&#38;utm_campaign=CTA_1\">www.dwarkesh.com</a>",
+  "description_text": "Read the essay here: www.dwarkesh.com/no-internal-external-gap (00:00:00) \u2013 Intro\n\n(00:01:06) \u2013 Too dangerous for the public, too dangerous for RSI\n\n(00:04:02) \u2013 By default, the gap between the best internal and external models will increase\n\n(00:06:55) \u2013 The real world is the only alignment eval we have\n\n(00:11:28) \u2013 The public can't wake up to models it never sees\n\n(00:14:51) \u2013 Labs should be utilities, not everything companies built on superintelligences no one else has access to\n\n(00:20:47) \u2013 Guaranteed access to superintelligence lowers the stakes of the race\n\n(00:22:27) \u2013 Labs can take unilateral actions to close the internal-external gap\n\n(00:23:45) \u2013 Lawmakers should encourage, not block, deployment\n\nThis is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit www.dwarkesh.com",
+  "duration_seconds": 1481,
+  "feed_id": "dwarkesh",
+  "feed_name": "Dwarkesh Podcast",
+  "feed_priority": 10,
+  "id": "33b63040bfbfb2f155db",
+  "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
+  "published": "2026-12-02T19:23:03+00:00",
+  "title": "Anthropic & OpenAI should release their secret internal models",
+  "transcript_source": "publisher_transcript",
+  "transcript_source_url": "https://api.substack.com/feed/podcast/transcript/227563037/b76c451f7b478affa9c16d6cd52a4e92.vtt",
+  "transcript_urls": [
+    {
+      "rel": "",
+      "type": "text/vtt",
+      "url": "https://api.substack.com/feed/podcast/transcript/227563037/b76c451f7b478affa9c16d6cd52a4e92.vtt"
+    }
+  ],
+  "web_links": [
+    {
+      "text": "www.dwarkesh.com",
+      "url": "https://www.dwarkesh.com?utm_medium=podcast&utm_campaign=CTA_1"
+    }
+  ]
+}

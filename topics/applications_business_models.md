@@ -1025,3 +1025,14 @@ AI products, adoption, pricing, distribution, labor effects, and application-lay
 ## 2026-11-28 - [1M+ Projects a Week, $600M ARR: Lovable CTO Fabian Hedin on Empowering Everyone to Shape the World](https://www.cognitiverevolution.ai/1m-projects-a-week-600m-arr-lovable-cto-fabian-hedin-on-empowering-everyone-to-shape-the-world/)
 
 - **Lovable’s enterprise work includes mapping generated apps to existing data permissions and audit systems.** [16:53; 20:46] Hedin says a large company may enable many employees to create applications, making permissions and data exposure a central IT concern. The team works with customers to connect applications to existing controls. This is a described deployment approach, without a count of active enterprise accounts.
+
+<!-- episode:33b63040bfbfb2f155db -->
+## 2026-12-02 - [Anthropic & OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap)
+
+- **Dwarkesh argues that releasing leading models during a paced transition could let several providers compete on automated labor and prevent one lab from dominating downstream businesses.** [00:18:45] He contrasts a single integrated AI firm with utility-like model providers whose competition passes more surplus to customers and other firms.
+
+<!-- episode:d55232de7f30986bbfba -->
+## 2026-12-03 - [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant)
+
+- **Kosuri says Octant's defensible asset is the integrated experimental process rather than proprietary frontier-model algorithms.** [00:07:21] He says Octant trains available models on its own data and concentrates resources on experimental design, chemistry, biology, and throughput because newer algorithms can be adopted later.
+- **Kosuri says Octant made about 250,000 rhodopsin-program analogs in a year and can now run roughly 10,000 to 20,000 experiments per week on a program with two or three operators.** [01:04:29] He reports five thousand analogs per week during the rhodopsin hit-to-lead campaign and describes iterative, automated chemistry and cell assays supporting current small teams.

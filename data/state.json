@@ -408,7 +408,7 @@
     },
     "1236bef178525aa797f2": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-02T06:16:54.775418+00:00"
+      "updated_at": "2026-12-03T07:01:48.394482+00:00"
     },
     "12486a4f4b010f2fd45e": {
       "analysis_path": "episodes/2026-10-22/you-are-the-team-anekha-sokhal-moshi-12486a4f4b010f2fd45e/analysis.json",
@@ -556,7 +556,7 @@
     },
     "17957f26b83b90538284": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-02T06:16:54.773586+00:00"
+      "updated_at": "2026-12-03T07:01:48.392642+00:00"
     },
     "1851d66ec305ecde625f": {
       "analysis_path": "episodes/2026-07-07/jeremy-giffon-the-billion-dollar-pdf-invest-like-the-best-ep-481-1851d66ec305ecde625f/analysis.json",
@@ -1273,7 +1273,7 @@
     },
     "322846c16e21fa1c5b21": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-02T06:16:54.776356+00:00"
+      "updated_at": "2026-12-03T07:01:48.395423+00:00"
     },
     "33269acc76b7f19cdec3": {
       "analysis_path": "episodes/2026-10-14/ep-038-glm-5-3-on-amd-nvidia-and-chinese-chips-from-day-one-inferencex-kimbo-chen-wenyao-g-33269acc76b7f19cdec3/analysis.json",
@@ -1308,6 +1308,23 @@
       "transcript_source": "youtube_captions",
       "transcript_source_url": "https://www.youtube.com/watch?v=r95bEutZUN4",
       "updated_at": "2026-11-07T07:13:38.349781+00:00"
+    },
+    "33b63040bfbfb2f155db": {
+      "analysis_path": "episodes/2026-12-02/anthropic-openai-should-release-their-secret-internal-models-33b63040bfbfb2f155db/analysis.json",
+      "error": "",
+      "feed_id": "dwarkesh",
+      "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "published": "2026-12-02T19:23:03+00:00",
+      "raw_transcript": "episodes/2026-12-02/anthropic-openai-should-release-their-secret-internal-models-33b63040bfbfb2f155db/transcript.txt",
+      "relevance_score": 3,
+      "request_path": "episodes/2026-12-02/anthropic-openai-should-release-their-secret-internal-models-33b63040bfbfb2f155db/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-02/anthropic-openai-should-release-their-secret-internal-models-33b63040bfbfb2f155db/summary.md",
+      "title": "Anthropic & OpenAI should release their secret internal models",
+      "transcript_path": "episodes/2026-12-02/anthropic-openai-should-release-their-secret-internal-models-33b63040bfbfb2f155db/transcript.md",
+      "transcript_source": "publisher_transcript",
+      "transcript_source_url": "https://api.substack.com/feed/podcast/transcript/227563037/b76c451f7b478affa9c16d6cd52a4e92.vtt",
+      "updated_at": "2026-12-03T07:03:46.381683+00:00"
     },
     "3566303c0d6c3fadbbbd": {
       "analysis_path": "episodes/2026-09-12/ai-am-highlights-astra-as-agi-openai-s-pause-mythos-mozilla-human-agency-vs-technocapitali-3566303c0d6c3fadbbbd/analysis.json",
@@ -1460,7 +1477,7 @@
     },
     "3b33243b0fba663dd495": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-02T06:16:54.772687+00:00"
+      "updated_at": "2026-12-03T07:01:48.391746+00:00"
     },
     "3cb0cb256e144a024dd6": {
       "analysis_path": "episodes/2026-07-09/meta-releases-muse-1-1-gpt-5-6-sol-reactions-new-robot-hand-alert-eric-seufert-bernt-b-rni-3cb0cb256e144a024dd6/analysis.json",
@@ -1903,7 +1920,7 @@
     },
     "4f3029d5fef94ec84c1b": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-02T06:16:54.774483+00:00"
+      "updated_at": "2026-12-03T07:01:48.393537+00:00"
     },
     "4fa6ac6f4fe2cd734eaa": {
       "status": "metadata_skipped",
@@ -2201,6 +2218,10 @@
       "transcript_source_url": "https://www.cognitiverevolution.ai/ai-am-highlights-clean-neurons-black-october-the-gpu-credit-crunch-and-buying-the-supply-chain/",
       "updated_at": "2026-10-25T07:06:40.354754+00:00"
     },
+    "5a2aed3a5be333dbdaca": {
+      "status": "metadata_skipped",
+      "updated_at": "2026-12-03T07:01:48.387861+00:00"
+    },
     "5ab5d5451ae57abad1ef": {
       "analysis_path": "episodes/2026-08-10/lindy-teammate-flo-crivello-on-multiplayer-agents-memory-why-he-d-ban-the-chinese-models-h-5ab5d5451ae57abad1ef/analysis.json",
       "error": "",
@@ -2291,7 +2312,7 @@
     },
     "5d90a6f6975766821f05": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-02T06:16:54.770625+00:00"
+      "updated_at": "2026-12-03T07:01:48.389964+00:00"
     },
     "5da7a692d9e16483b618": {
       "analysis_path": "episodes/2026-09-03/model-mayhem-nvidia-x-hugging-face-deal-gpt-6-astra-pablo-torre-mohit-aron-akshay-narisett-5da7a692d9e16483b618/analysis.json",
@@ -2904,7 +2925,7 @@
     },
     "78034b7e5b5ee265b2d1": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-02T06:16:54.771765+00:00"
+      "updated_at": "2026-12-03T07:01:48.390854+00:00"
     },
     "780e4321f53f8b9011ff": {
       "analysis_path": "episodes/2026-07-08/why-ai-infrastructure-must-evolve-for-agent-experience-akshat-bubna-modal-cto-780e4321f53f8b9011ff/analysis.json",
@@ -4404,6 +4425,10 @@
       "status": "metadata_skipped",
       "updated_at": "2026-07-16T07:01:19.068445+00:00"
     },
+    "bfc33c606e49d721bdd3": {
+      "status": "metadata_skipped",
+      "updated_at": "2026-12-03T07:01:48.389034+00:00"
+    },
     "c003c4781f387501e24c": {
       "status": "metadata_skipped",
       "updated_at": "2026-11-12T07:04:09.704835+00:00"
@@ -4967,6 +4992,23 @@
       "status": "metadata_skipped",
       "updated_at": "2026-06-16T16:01:30.586389+00:00"
     },
+    "d55232de7f30986bbfba": {
+      "analysis_path": "episodes/2026-12-03/why-llms-may-get-the-scientific-method-before-they-get-biology-sri-kosuri-octant-d55232de7f30986bbfba/analysis.json",
+      "error": "",
+      "feed_id": "latent-space",
+      "link": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant",
+      "published": "2026-12-03T02:15:24+00:00",
+      "raw_transcript": "episodes/2026-12-03/why-llms-may-get-the-scientific-method-before-they-get-biology-sri-kosuri-octant-d55232de7f30986bbfba/transcript.txt",
+      "relevance_score": 4,
+      "request_path": "episodes/2026-12-03/why-llms-may-get-the-scientific-method-before-they-get-biology-sri-kosuri-octant-d55232de7f30986bbfba/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-03/why-llms-may-get-the-scientific-method-before-they-get-biology-sri-kosuri-octant-d55232de7f30986bbfba/summary.md",
+      "title": "\ud83d\udd2c Why LLMs May Get the Scientific Method Before They Get Biology \u2014 Sri Kosuri, Octant",
+      "transcript_path": "episodes/2026-12-03/why-llms-may-get-the-scientific-method-before-they-get-biology-sri-kosuri-octant-d55232de7f30986bbfba/transcript.md",
+      "transcript_source": "publisher_transcript",
+      "transcript_source_url": "https://rss.beehiiv.com/podcasts/transcriptions/01a239b4-f504-7bed-b848-7b1958000b4a.vtt",
+      "updated_at": "2026-12-03T07:03:46.386192+00:00"
+    },
     "d61e918cb65d3981a721": {
       "analysis_path": "episodes/2026-11-10/the-neuron-basis-goodfire-s-curt-tigges-on-agentic-interp-monosemanticity-reverse-engineer-d61e918cb65d3981a721/analysis.json",
       "error": "",
@@ -5076,7 +5118,7 @@
     },
     "dabfeefbda57eaff57b6": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-02T06:16:54.777255+00:00"
+      "updated_at": "2026-12-03T07:01:48.397932+00:00"
     },
     "dae10283de43e6b7b583": {
       "analysis_path": "episodes/2026-10-22/matthew-prince-on-php2shell-iphone-duo-early-reactions-meta-unveils-new-class-c-stock-matt-dae10283de43e6b7b583/analysis.json",

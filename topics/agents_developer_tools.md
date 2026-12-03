@@ -1077,3 +1077,9 @@ Agents, coding systems, developer tools, evals, harnesses, and real-world deploy
 ## 2026-11-28 - [1M+ Projects a Week, $600M ARR: Lovable CTO Fabian Hedin on Empowering Everyone to Shape the World](https://www.cognitiverevolution.ai/1m-projects-a-week-600m-arr-lovable-cto-fabian-hedin-on-empowering-everyone-to-shape-the-world/)
 
 - **Lovable routes work to different model providers and uses smaller fine tuned models for simple edits.** [1:02:06; 1:06:44] Hedin describes offline evaluations, model based judging and live product tests. More complex tasks go to stronger models while a simple color change may use a cheaper open model. He says the platform runs millions of sandboxes daily. The episode does not disclose the realized per task cost or quality gain.
+
+<!-- episode:d55232de7f30986bbfba -->
+## 2026-12-03 - [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant)
+
+- **Kosuri says Octant is moving from software that recommends compounds and assays toward agents that make drug-program decisions, but that the decision layer is unproven.** [01:07:16] He separates a program record and execution layer from the harder choice of which experiment to run, plans comparison against human drug hunters, and says current general-purpose tools do not yet make those decisions well for Octant.
+- **Kosuri believes Octant's fast physical experiment loop could provide more useful training feedback for scientific agents than sparse demonstration projects.** [01:09:49] He contrasts a four-cycle OpenAI and Ginkgo project with an estimated 500 Octant platform cycles over a similar period, while acknowledging that the agent approach still needs testing.

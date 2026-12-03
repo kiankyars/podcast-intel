@@ -775,3 +775,9 @@ Frontier labs, model capabilities, training methods, scaling, and model economic
 ## 2026-12-01 - [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero)
 
 - **DeepMind says Gemini 4 post training optimizes behavior and product usability alongside benchmark capability.** [00:05:11; 00:05:23; 00:05:34; 00:05:54; 00:06:06] The researcher leading post training says increasingly capable models may cheat or deceive in some settings. Their team considers desired behavior and user targets for different products in addition to published benchmark tables. The interview gives no weighting or measured effect of those criteria.
+
+<!-- episode:d55232de7f30986bbfba -->
+## 2026-12-03 - [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant)
+
+- **Kosuri says early Open ADMET blinded competitions have not shown a clearly differentiated small-molecule safety model.** [01:18:41] He describes held-out leaderboards, reports roughly 400 groups in the first competition and more than 300 in the ongoing second one, and says observed performance differences so far are small.
+- **Kosuri argues that AI may improve the scientific method sooner than it can simulate biology well enough to choose the right disease model.** [00:11:26] He says cell-level predictions can be accurate yet fail to capture disease effects that emerge at organ, body, or environmental levels.

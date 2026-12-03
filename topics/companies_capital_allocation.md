@@ -871,3 +871,13 @@ Company strategy, unit economics, incentives, compensation, financing, and inves
 ## 2026-11-28 - [1M+ Projects a Week, $600M ARR: Lovable CTO Fabian Hedin on Empowering Everyone to Shape the World](https://www.cognitiverevolution.ai/1m-projects-a-week-600m-arr-lovable-cto-fabian-hedin-on-empowering-everyone-to-shape-the-world/)
 
 - **Lovable’s CTO reports about $600 million in annual recurring revenue, 800,000 paying customers and roughly 400 employees.** [05:19; 05:54; 06:23] Hedin says users have created over 70 million projects, adding around 1.2 million weekly, and those projects receive more than one billion visits per month. He calls the ARR number the latest public figure. The interview gives no customer cohort, churn, margin or audited revenue details.
+
+<!-- episode:33b63040bfbfb2f155db -->
+## 2026-12-02 - [Anthropic & OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap)
+
+- **Dwarkesh expects the gap between labs' internal and public models to widen if model-driven R&D accelerates.** [00:04:03] He argues that external releases require extra safety, product, cloud, legal, and general-use work, while the value of using the best model internally grows with the race to develop its successor.
+
+<!-- episode:d55232de7f30986bbfba -->
+## 2026-12-03 - [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant)
+
+- **Kosuri argues that a biotech platform needs a repeatable process advantage and a defensible drug business to become a lasting company.** [00:55:40] He describes drug discovery tools as hard to sell, large pharma as advantaged in clinical development and distribution, and Octant's linked assay, chemistry, and commercial choices as costly to reproduce together.

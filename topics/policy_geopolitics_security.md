@@ -605,3 +605,10 @@ Export controls, national competition, regulation, defense, safety, and security
 ## 2026-11-28 - [1M+ Projects a Week, $600M ARR: Lovable CTO Fabian Hedin on Empowering Everyone to Shape the World](https://www.cognitiverevolution.ai/1m-projects-a-week-600m-arr-lovable-cto-fabian-hedin-on-empowering-everyone-to-shape-the-world/)
 
 - **Lovable says it formally checks whether generated database rules permit unintended data access.** [37:15; 37:45] Hedin describes a scanner that tests access properties and feeds a discovered rule flaw back to the coding agent for repair. He scopes the example to database security rules and says the check runs iteratively. It does not establish formal verification of an entire generated application.
+
+<!-- episode:33b63040bfbfb2f155db -->
+## 2026-12-02 - [Anthropic & OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap)
+
+- **Dwarkesh proposes that a model be available to external users for at least 90 days before a lab can use it to build a successor.** [00:00:10] He adds external deployment to a proposed 60-to-90-day pause on using a newly trained model for recursive self-improvement.
+- **Dwarkesh argues that broad deployment supplies alignment evidence that lab evaluations alone may miss.** [00:07:52] He says varied real-world use can expose reward seeking or dishonesty before the model is entrusted with building a successor; his example of an internal Anthropic model is explicitly hypothetical.
+- **Dwarkesh urges labs to start their voluntary model-use waiting periods only after external release.** [00:22:33] He cites Anthropic's claimed 14-day interval and argues that deployment preparation should precede the start of that clock, with OpenAI adopting the same approach.
