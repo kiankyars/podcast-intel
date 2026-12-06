@@ -1,0 +1,41 @@
+{
+  "changed_views": [
+    "Leaderboard shifts can partly reflect benchmark composition and harness settings, so compare model results on task-specific evaluations."
+  ],
+  "entities": [
+    "Artificial Analysis"
+  ],
+  "follow_ups": [
+    "Review v5 methodology and weights before interpreting changes in model rankings."
+  ],
+  "relevance_score": 4,
+  "signals": [
+    {
+      "category": "frontier_labs_models",
+      "claim": "Artificial Analysis says its v5 intelligence index is intended as a single model-selection metric for builders, not a measure of AGI progress.",
+      "confidence": "high",
+      "evidence": "The founders discuss a heavier agentic benchmark mix and warn against plotting different index versions as one continuous capability series.",
+      "kind": "observation",
+      "timestamp": "01:10:48"
+    },
+    {
+      "category": "frontier_labs_models",
+      "claim": "Artificial Analysis says private tasks and contractual integrity terms are used to reduce benchmark overfitting and leakage.",
+      "confidence": "high",
+      "evidence": "They describe a majority-private index and requiring model providers not to monitor private benchmark traffic.",
+      "kind": "observation",
+      "timestamp": "00:25:06"
+    },
+    {
+      "category": "agents_developer_tools",
+      "claim": "Artificial Analysis reports harness choice can affect cost and speed more than score on some coding evaluations.",
+      "confidence": "high",
+      "evidence": "The team says same-model comparisons across multiple harnesses showed a few points of score variation but larger speed and cost differences.",
+      "kind": "observation",
+      "timestamp": "00:45:28"
+    }
+  ],
+  "skip_reason": "",
+  "summary": "Artificial Analysis founders explain their v5 intelligence index, private benchmark design, harness comparisons, and growing focus on model cost and speed. They stress that the index is a builder's selection tool, not a measure of general intelligence.",
+  "why_it_matters": "The changed benchmark mix can alter perceived model gaps; procurement decisions should account for cost, latency, task fit, and harness effects."
+}

@@ -1,0 +1,23 @@
+{
+  "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a248d3-1efc-74ce-a997-6bbad7e2a971/01a249cb-2464-7519-85e7-c01d2d0abf66.mp3",
+  "description_html": "<p>Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore all 100 papers in our 2026 Paper Index ( https://lspapers.netlify.app/ ...</p>",
+  "description_text": "Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore all 100 papers in our 2026 Paper Index ( https://lspapers.netlify.app/ ...",
+  "duration_seconds": 5371,
+  "feed_id": "latent-space",
+  "feed_name": "Latent Space",
+  "feed_priority": 9,
+  "id": "22337ed75b552b42531b",
+  "link": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv",
+  "published": "2026-12-06T05:37:01+00:00",
+  "title": "Top 100 Papers of 2026 \u2014 NeurIPS 2026 Preview with alphaXiv",
+  "transcript_source": "publisher_transcript",
+  "transcript_source_url": "https://rss.beehiiv.com/podcasts/transcriptions/01a249d9-cfe7-7926-961d-99df9b154fc7.vtt",
+  "transcript_urls": [
+    {
+      "rel": "",
+      "type": "text/vtt",
+      "url": "https://rss.beehiiv.com/podcasts/transcriptions/01a249d9-cfe7-7926-961d-99df9b154fc7.vtt"
+    }
+  ],
+  "web_links": []
+}

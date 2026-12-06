@@ -1036,3 +1036,19 @@ AI products, adoption, pricing, distribution, labor effects, and application-lay
 
 - **Kosuri says Octant's defensible asset is the integrated experimental process rather than proprietary frontier-model algorithms.** [00:07:21] He says Octant trains available models on its own data and concentrates resources on experimental design, chemistry, biology, and throughput because newer algorithms can be adopted later.
 - **Kosuri says Octant made about 250,000 rhodopsin-program analogs in a year and can now run roughly 10,000 to 20,000 experiments per week on a program with two or three operators.** [01:04:29] He reports five thousand analogs per week during the rhodopsin hit-to-lead campaign and describes iterative, automated chemistry and cell assays supporting current small teams.
+
+<!-- episode:92c04acba24d0180547e -->
+## 2026-12-03 - [Why AGI Misses the Real Manufacturing Problem with Lumaril Founders Ben Duffield and Mark Elliot](https://www.youtube.com/watch?v=ml0IsJkoBsw)
+
+- **Lumaril's founders say the company sells incremental plant production rather than software.** [17:03] They describe compensation tied to added output and frame existing underused capacity as the opportunity.
+
+<!-- episode:dd5629adb76976607aa4 -->
+## 2026-12-04 - [Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly)
+
+- **Ode says it selects client work by expected profit-and-loss impact and can charge fees, use outcome pricing, or take equity.** [00:29:10] The speakers say demand exceeds their delivery capacity and describe measuring gains in dollars or churn rather than only software performance.
+- **An Ode speaker argues Anthropic captures only a small share of the value created when customers apply its models to real workflows.** [00:35:24] He frames embedded services as a way to close the gap between model capability and adoption in established businesses.
+
+<!-- episode:fff46f1c75ddf0b70a04 -->
+## 2026-12-04 - [Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi)
+
+- **The team says prolific code generation does not translate directly into shipped features.** [00:49:04] A guest cites 11,000 pull requests in a month, feature flags, internal product testing, and frequent removal of experiments.

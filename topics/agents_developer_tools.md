@@ -1083,3 +1083,24 @@ Agents, coding systems, developer tools, evals, harnesses, and real-world deploy
 
 - **Kosuri says Octant is moving from software that recommends compounds and assays toward agents that make drug-program decisions, but that the decision layer is unproven.** [01:07:16] He separates a program record and execution layer from the harder choice of which experiment to run, plans comparison against human drug hunters, and says current general-purpose tools do not yet make those decisions well for Octant.
 - **Kosuri believes Octant's fast physical experiment loop could provide more useful training feedback for scientific agents than sparse demonstration projects.** [01:09:49] He contrasts a four-cycle OpenAI and Ginkgo project with an estimated 500 Octant platform cycles over a similar period, while acknowledging that the agent approach still needs testing.
+
+<!-- episode:22337ed75b552b42531b -->
+## 2026-12-06 - [Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv)
+
+- **The panel argues that recursive language model harnesses offer a way to scale test-time work by treating context as an external variable and spawning nested agents.** [00:15:37] They describe decomposition and nested subagents, while characterizing the harness as a starting point rather than a proven general solution.
+
+<!-- episode:8a92510d12425be36f21 -->
+## 2026-12-04 - [Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt)
+
+- **Artificial Analysis reports harness choice can affect cost and speed more than score on some coding evaluations.** [00:45:28] The team says same-model comparisons across multiple harnesses showed a few points of score variation but larger speed and cost differences.
+
+<!-- episode:92c04acba24d0180547e -->
+## 2026-12-03 - [Why AGI Misses the Real Manufacturing Problem with Lumaril Founders Ben Duffield and Mark Elliot](https://www.youtube.com/watch?v=ml0IsJkoBsw)
+
+- **The founders argue that experienced plant operators' tacit decisions are the bottleneck for industrial AI deployment.** [08:36] They describe building a learned operator from plant data while noting an impending wave of operator retirements.
+
+<!-- episode:fff46f1c75ddf0b70a04 -->
+## 2026-12-04 - [Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi)
+
+- **A guest says the agent has its own cloud VM with terminal and browser access and can join meetings and Slack workflows.** [00:44:52] They describe the execution environment as central to the product's always-on teammate experience.
+- **A guest says current models struggle to track speaker identity and social context in conversations among people and multiple bots.** [00:33:15] They cite confusion about who is speaking and when a participant's role should affect the agent's response.

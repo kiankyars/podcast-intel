@@ -1,0 +1,34 @@
+{
+  "changed_views": [
+    "Agent harness design and inference optimization remain active areas of practical research."
+  ],
+  "entities": [
+    "Recursive Language Models",
+    "dFlash"
+  ],
+  "follow_ups": [
+    "Read the cited papers before relying on the panel's performance interpretations."
+  ],
+  "relevance_score": 3,
+  "signals": [
+    {
+      "category": "agents_developer_tools",
+      "claim": "The panel argues that recursive language model harnesses offer a way to scale test-time work by treating context as an external variable and spawning nested agents.",
+      "confidence": "medium",
+      "evidence": "They describe decomposition and nested subagents, while characterizing the harness as a starting point rather than a proven general solution.",
+      "kind": "inference",
+      "timestamp": "00:15:37"
+    },
+    {
+      "category": "frontier_labs_models",
+      "claim": "A panelist says diffusion models may be useful as speculative-decoding drafters even when they cannot replace autoregressive generators.",
+      "confidence": "medium",
+      "evidence": "They discuss dFlash and related papers using diffusion to draft tokens, including serving constraints across concurrent requests.",
+      "kind": "inference",
+      "timestamp": "00:43:20"
+    }
+  ],
+  "skip_reason": "",
+  "summary": "A survey of 2026 AI papers. The useful themes are recursive agent harnesses for scaling test-time work and diffusion drafters for speculative decoding; most discussion is interpretation of published work, not new results.",
+  "why_it_matters": "The discussion points to practical inference and agent orchestration research directions, with limited novel first-party evidence."
+}

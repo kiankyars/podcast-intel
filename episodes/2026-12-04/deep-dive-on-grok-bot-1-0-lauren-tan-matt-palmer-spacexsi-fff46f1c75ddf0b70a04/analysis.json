@@ -1,0 +1,42 @@
+{
+  "changed_views": [
+    "Cloud agents need identity handling and product filtering even when code production is abundant."
+  ],
+  "entities": [
+    "Grok Bot",
+    "Cursor"
+  ],
+  "follow_ups": [
+    "Verify the product identity and reported pull-request count against primary company materials."
+  ],
+  "relevance_score": 3,
+  "signals": [
+    {
+      "category": "agents_developer_tools",
+      "claim": "A guest says the agent has its own cloud VM with terminal and browser access and can join meetings and Slack workflows.",
+      "confidence": "high",
+      "evidence": "They describe the execution environment as central to the product's always-on teammate experience.",
+      "kind": "observation",
+      "timestamp": "00:44:52"
+    },
+    {
+      "category": "agents_developer_tools",
+      "claim": "A guest says current models struggle to track speaker identity and social context in conversations among people and multiple bots.",
+      "confidence": "high",
+      "evidence": "They cite confusion about who is speaking and when a participant's role should affect the agent's response.",
+      "kind": "observation",
+      "timestamp": "00:33:15"
+    },
+    {
+      "category": "applications_business_models",
+      "claim": "The team says prolific code generation does not translate directly into shipped features.",
+      "confidence": "medium",
+      "evidence": "A guest cites 11,000 pull requests in a month, feature flags, internal product testing, and frequent removal of experiments.",
+      "kind": "observation",
+      "timestamp": "00:49:04"
+    }
+  ],
+  "skip_reason": "",
+  "summary": "The guests discuss a cloud agent with its own VM, browser, terminal, Slack access, and shared workplace context. They describe multiplayer identity as a current weakness and internal testing as a filter on rapid code output.",
+  "why_it_matters": "The episode gives a product-level view of how always-on agents are built and where collaboration still breaks down."
+}

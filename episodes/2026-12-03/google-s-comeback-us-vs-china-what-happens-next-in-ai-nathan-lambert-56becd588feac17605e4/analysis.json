@@ -1,0 +1,27 @@
+{
+  "changed_views": [
+    "Cyber capability access alone may not predict the pace of harmful incidents."
+  ],
+  "entities": [
+    "Nathan Lambert",
+    "Trillium",
+    "Google"
+  ],
+  "follow_ups": [
+    "Check Lambert's claims about open-model training cost and adoption against primary data."
+  ],
+  "relevance_score": 3,
+  "signals": [
+    {
+      "category": "policy_geopolitics_security",
+      "claim": "Lambert argues that the cyber risk gap between open and closed models is narrower than some policy discussions imply.",
+      "confidence": "medium",
+      "evidence": "He says closed models can also be misused and that attacker organization, know-how, and incentives constrain real-world incidents.",
+      "kind": "inference",
+      "timestamp": "01:00:16"
+    }
+  ],
+  "skip_reason": "",
+  "summary": "Nathan Lambert discusses open-model economics, post-training research, and US-China competition. His most concrete caution is that open and closed models both spread cyber capability while the attack supply chain has other constraints.",
+  "why_it_matters": "This is primarily expert interpretation rather than new first-party lab evidence; it offers a useful frame for evaluating open-model risks."
+}

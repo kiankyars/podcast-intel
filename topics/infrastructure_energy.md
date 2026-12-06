@@ -346,3 +346,8 @@ Data centers, power, cooling, networking, capital expenditure, and physical cons
 ## 2026-11-26 - [How Clay Builds GTM Agents — Jeff Barg, Head of AI](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_clay_builds_gtm_agents_jeff_barg_head_of_ai)
 
 - **Clay’s table based agent workload can launch tens of thousands of concurrent research jobs and hit inference limits abruptly.** [00:46:03; 00:46:25; 00:46:41; 00:46:48; 00:46:56; 00:47:12] Barg offers a 50,000 company enrichment table as an example. The team invested in tracing, throttling, pause and resume behavior, and customer fairness when large jobs arrive. He says Clay did not have a universal second inference provider ready as a fallback at interview time.
+
+<!-- episode:92c04acba24d0180547e -->
+## 2026-12-03 - [Why AGI Misses the Real Manufacturing Problem with Lumaril Founders Ben Duffield and Mark Elliot](https://www.youtube.com/watch?v=ml0IsJkoBsw)
+
+- **A founder says a customer plant previously ran around 70 percent of design capacity and is now pushing about 20 percent more material.** [07:00] He presents the increase as an early operating result from applying the company's system.

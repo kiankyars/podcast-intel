@@ -781,3 +781,14 @@ Frontier labs, model capabilities, training methods, scaling, and model economic
 
 - **Kosuri says early Open ADMET blinded competitions have not shown a clearly differentiated small-molecule safety model.** [01:18:41] He describes held-out leaderboards, reports roughly 400 groups in the first competition and more than 300 in the ongoing second one, and says observed performance differences so far are small.
 - **Kosuri argues that AI may improve the scientific method sooner than it can simulate biology well enough to choose the right disease model.** [00:11:26] He says cell-level predictions can be accurate yet fail to capture disease effects that emerge at organ, body, or environmental levels.
+
+<!-- episode:22337ed75b552b42531b -->
+## 2026-12-06 - [Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv)
+
+- **A panelist says diffusion models may be useful as speculative-decoding drafters even when they cannot replace autoregressive generators.** [00:43:20] They discuss dFlash and related papers using diffusion to draft tokens, including serving constraints across concurrent requests.
+
+<!-- episode:8a92510d12425be36f21 -->
+## 2026-12-04 - [Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt)
+
+- **Artificial Analysis says its v5 intelligence index is intended as a single model-selection metric for builders, not a measure of AGI progress.** [01:10:48] The founders discuss a heavier agentic benchmark mix and warn against plotting different index versions as one continuous capability series.
+- **Artificial Analysis says private tasks and contractual integrity terms are used to reduce benchmark overfitting and leakage.** [00:25:06] They describe a majority-private index and requiring model providers not to monitor private benchmark traffic.

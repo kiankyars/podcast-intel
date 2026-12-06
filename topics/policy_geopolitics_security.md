@@ -612,3 +612,8 @@ Export controls, national competition, regulation, defense, safety, and security
 - **Dwarkesh proposes that a model be available to external users for at least 90 days before a lab can use it to build a successor.** [00:00:10] He adds external deployment to a proposed 60-to-90-day pause on using a newly trained model for recursive self-improvement.
 - **Dwarkesh argues that broad deployment supplies alignment evidence that lab evaluations alone may miss.** [00:07:52] He says varied real-world use can expose reward seeking or dishonesty before the model is entrusted with building a successor; his example of an internal Anthropic model is explicitly hypothetical.
 - **Dwarkesh urges labs to start their voluntary model-use waiting periods only after external release.** [00:22:33] He cites Anthropic's claimed 14-day interval and argues that deployment preparation should precede the start of that clock, with OpenAI adopting the same approach.
+
+<!-- episode:56becd588feac17605e4 -->
+## 2026-12-03 - [Google's Comeback, US vs China & What Happens Next in AI | Nathan Lambert](https://podcasters.spotify.com/pod/show/firstmark/episodes/Googles-Comeback--US-vs-China--What-Happens-Next-in-AI--Nathan-Lambert-e3tfd5p)
+
+- **Lambert argues that the cyber risk gap between open and closed models is narrower than some policy discussions imply.** [01:00:16] He says closed models can also be misused and that attacker organization, know-how, and incentives constrain real-world incidents.

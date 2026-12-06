@@ -881,3 +881,8 @@ Company strategy, unit economics, incentives, compensation, financing, and inves
 ## 2026-12-03 - [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant)
 
 - **Kosuri argues that a biotech platform needs a repeatable process advantage and a defensible drug business to become a lasting company.** [00:55:40] He describes drug discovery tools as hard to sell, large pharma as advantaged in clinical development and distribution, and Octant's linked assay, chemistry, and commercial choices as costly to reproduce together.
+
+<!-- episode:dd5629adb76976607aa4 -->
+## 2026-12-04 - [Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly)
+
+- **Ode's leaders say acquiring or investing more deeply in clients is possible, but underwriting the business adds a separate skill and risk.** [00:30:15] They discuss minority stakes versus outright acquisition and caution that improving a company after purchase is difficult.

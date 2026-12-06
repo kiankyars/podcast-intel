@@ -67,6 +67,10 @@
       "transcript_source_url": "https://share.transistor.fm/s/6f9b7193/transcription.vtt",
       "updated_at": "2026-11-14T07:09:48.855824+00:00"
     },
+    "051899097200feb616a8": {
+      "status": "metadata_skipped",
+      "updated_at": "2026-12-06T06:57:23.074769+00:00"
+    },
     "05c0879840cb181ce270": {
       "error": "SemiAnalysis Weekly / Ep. 032 - 300 Data Center Bans, 3 Projects Delayed: Moratoriums Explained (Datacenter, Energy) | Maya Barkin, Reyk Kn\u00fchtsen, Jordan Nanos: TranscriptUnavailable: no publisher transcript or YouTube captions found",
       "status": "transcript_error",
@@ -408,7 +412,7 @@
     },
     "1236bef178525aa797f2": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-03T07:01:48.394482+00:00"
+      "updated_at": "2026-12-06T06:57:23.084774+00:00"
     },
     "12486a4f4b010f2fd45e": {
       "analysis_path": "episodes/2026-10-22/you-are-the-team-anekha-sokhal-moshi-12486a4f4b010f2fd45e/analysis.json",
@@ -554,9 +558,13 @@
       "transcript_source_url": "https://share.transistor.fm/s/7b97840c/transcription.txt",
       "updated_at": "2026-06-12T16:06:53.023834+00:00"
     },
+    "175281075341808d6b36": {
+      "status": "metadata_skipped",
+      "updated_at": "2026-12-06T06:57:23.073460+00:00"
+    },
     "17957f26b83b90538284": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-03T07:01:48.392642+00:00"
+      "updated_at": "2026-12-06T06:57:23.081870+00:00"
     },
     "1851d66ec305ecde625f": {
       "analysis_path": "episodes/2026-07-07/jeremy-giffon-the-billion-dollar-pdf-invest-like-the-best-ep-481-1851d66ec305ecde625f/analysis.json",
@@ -908,6 +916,23 @@
     "2171d22d662de2032bb4": {
       "status": "metadata_skipped",
       "updated_at": "2026-06-22T15:00:45.146989+00:00"
+    },
+    "22337ed75b552b42531b": {
+      "analysis_path": "episodes/2026-12-06/top-100-papers-of-2026-neurips-2026-preview-with-alphaxiv-22337ed75b552b42531b/analysis.json",
+      "error": "",
+      "feed_id": "latent-space",
+      "link": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv",
+      "published": "2026-12-06T05:37:01+00:00",
+      "raw_transcript": "episodes/2026-12-06/top-100-papers-of-2026-neurips-2026-preview-with-alphaxiv-22337ed75b552b42531b/transcript.txt",
+      "relevance_score": 3,
+      "request_path": "episodes/2026-12-06/top-100-papers-of-2026-neurips-2026-preview-with-alphaxiv-22337ed75b552b42531b/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-06/top-100-papers-of-2026-neurips-2026-preview-with-alphaxiv-22337ed75b552b42531b/summary.md",
+      "title": "Top 100 Papers of 2026 \u2014 NeurIPS 2026 Preview with alphaXiv",
+      "transcript_path": "episodes/2026-12-06/top-100-papers-of-2026-neurips-2026-preview-with-alphaxiv-22337ed75b552b42531b/transcript.md",
+      "transcript_source": "publisher_transcript",
+      "transcript_source_url": "https://rss.beehiiv.com/podcasts/transcriptions/01a249d9-cfe7-7926-961d-99df9b154fc7.vtt",
+      "updated_at": "2026-12-06T06:59:27.309733+00:00"
     },
     "22dc6319531e38669f95": {
       "status": "metadata_skipped",
@@ -1477,7 +1502,7 @@
     },
     "3b33243b0fba663dd495": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-03T07:01:48.391746+00:00"
+      "updated_at": "2026-12-06T06:57:23.080569+00:00"
     },
     "3cb0cb256e144a024dd6": {
       "analysis_path": "episodes/2026-07-09/meta-releases-muse-1-1-gpt-5-6-sol-reactions-new-robot-hand-alert-eric-seufert-bernt-b-rni-3cb0cb256e144a024dd6/analysis.json",
@@ -1920,7 +1945,7 @@
     },
     "4f3029d5fef94ec84c1b": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-03T07:01:48.393537+00:00"
+      "updated_at": "2026-12-06T06:57:23.083579+00:00"
     },
     "4fa6ac6f4fe2cd734eaa": {
       "status": "metadata_skipped",
@@ -2163,6 +2188,23 @@
       "transcript_source_url": "https://share.transistor.fm/s/9e551a21/transcription.txt",
       "updated_at": "2026-08-15T16:12:00.068487+00:00"
     },
+    "56becd588feac17605e4": {
+      "analysis_path": "episodes/2026-12-03/google-s-comeback-us-vs-china-what-happens-next-in-ai-nathan-lambert-56becd588feac17605e4/analysis.json",
+      "error": "",
+      "feed_id": "mad-podcast",
+      "link": "https://podcasters.spotify.com/pod/show/firstmark/episodes/Googles-Comeback--US-vs-China--What-Happens-Next-in-AI--Nathan-Lambert-e3tfd5p",
+      "published": "2026-12-03T12:30:01+00:00",
+      "raw_transcript": "episodes/2026-12-03/google-s-comeback-us-vs-china-what-happens-next-in-ai-nathan-lambert-56becd588feac17605e4/transcript.txt",
+      "relevance_score": 3,
+      "request_path": "episodes/2026-12-03/google-s-comeback-us-vs-china-what-happens-next-in-ai-nathan-lambert-56becd588feac17605e4/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-03/google-s-comeback-us-vs-china-what-happens-next-in-ai-nathan-lambert-56becd588feac17605e4/summary.md",
+      "title": "Google's Comeback, US vs China & What Happens Next in AI | Nathan Lambert",
+      "transcript_path": "episodes/2026-12-03/google-s-comeback-us-vs-china-what-happens-next-in-ai-nathan-lambert-56becd588feac17605e4/transcript.md",
+      "transcript_source": "youtube_captions",
+      "transcript_source_url": "https://www.youtube.com/watch?v=CZufeDYMVvA",
+      "updated_at": "2026-12-06T06:59:27.312128+00:00"
+    },
     "574e5e2140b54af3a13e": {
       "status": "metadata_skipped",
       "updated_at": "2026-08-11T00:26:14.104149+00:00"
@@ -2220,7 +2262,7 @@
     },
     "5a2aed3a5be333dbdaca": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-03T07:01:48.387861+00:00"
+      "updated_at": "2026-12-06T06:57:23.076676+00:00"
     },
     "5ab5d5451ae57abad1ef": {
       "analysis_path": "episodes/2026-08-10/lindy-teammate-flo-crivello-on-multiplayer-agents-memory-why-he-d-ban-the-chinese-models-h-5ab5d5451ae57abad1ef/analysis.json",
@@ -2312,7 +2354,7 @@
     },
     "5d90a6f6975766821f05": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-03T07:01:48.389964+00:00"
+      "updated_at": "2026-12-06T06:57:23.078483+00:00"
     },
     "5da7a692d9e16483b618": {
       "analysis_path": "episodes/2026-09-03/model-mayhem-nvidia-x-hugging-face-deal-gpt-6-astra-pablo-torre-mohit-aron-akshay-narisett-5da7a692d9e16483b618/analysis.json",
@@ -2925,7 +2967,7 @@
     },
     "78034b7e5b5ee265b2d1": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-03T07:01:48.390854+00:00"
+      "updated_at": "2026-12-06T06:57:23.079381+00:00"
     },
     "780e4321f53f8b9011ff": {
       "analysis_path": "episodes/2026-07-08/why-ai-infrastructure-must-evolve-for-agent-experience-akshat-bubna-modal-cto-780e4321f53f8b9011ff/analysis.json",
@@ -3383,6 +3425,23 @@
       "transcript_source_url": "https://www.youtube.com/watch?v=vhPCo-8K78U",
       "updated_at": "2026-10-27T07:09:24.416366+00:00"
     },
+    "8a92510d12425be36f21": {
+      "analysis_path": "episodes/2026-12-04/inside-artificial-analysis-v5-how-the-ai-leaderboard-got-rebuilt-8a92510d12425be36f21/analysis.json",
+      "error": "",
+      "feed_id": "latent-space",
+      "link": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
+      "published": "2026-12-04T18:24:42+00:00",
+      "raw_transcript": "episodes/2026-12-04/inside-artificial-analysis-v5-how-the-ai-leaderboard-got-rebuilt-8a92510d12425be36f21/transcript.txt",
+      "relevance_score": 4,
+      "request_path": "episodes/2026-12-04/inside-artificial-analysis-v5-how-the-ai-leaderboard-got-rebuilt-8a92510d12425be36f21/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-04/inside-artificial-analysis-v5-how-the-ai-leaderboard-got-rebuilt-8a92510d12425be36f21/summary.md",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "transcript_path": "episodes/2026-12-04/inside-artificial-analysis-v5-how-the-ai-leaderboard-got-rebuilt-8a92510d12425be36f21/transcript.md",
+      "transcript_source": "publisher_transcript",
+      "transcript_source_url": "https://rss.beehiiv.com/podcasts/transcriptions/01a2424a-6492-76c5-b5fc-5cea81117a88.vtt",
+      "updated_at": "2026-12-06T06:59:27.314604+00:00"
+    },
     "8b05ac6e5eb0a316d785": {
       "status": "metadata_skipped",
       "updated_at": "2026-08-11T00:26:14.105146+00:00"
@@ -3563,6 +3622,23 @@
     "92905564fdc62775c79d": {
       "status": "metadata_skipped",
       "updated_at": "2026-09-25T16:01:44.575323+00:00"
+    },
+    "92c04acba24d0180547e": {
+      "analysis_path": "episodes/2026-12-03/why-agi-misses-the-real-manufacturing-problem-with-lumaril-founders-ben-duffield-and-mark--92c04acba24d0180547e/analysis.json",
+      "error": "",
+      "feed_id": "no-priors",
+      "link": "https://www.youtube.com/watch?v=ml0IsJkoBsw",
+      "published": "2026-12-03T11:00:00+00:00",
+      "raw_transcript": "episodes/2026-12-03/why-agi-misses-the-real-manufacturing-problem-with-lumaril-founders-ben-duffield-and-mark--92c04acba24d0180547e/transcript.txt",
+      "relevance_score": 4,
+      "request_path": "episodes/2026-12-03/why-agi-misses-the-real-manufacturing-problem-with-lumaril-founders-ben-duffield-and-mark--92c04acba24d0180547e/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-03/why-agi-misses-the-real-manufacturing-problem-with-lumaril-founders-ben-duffield-and-mark--92c04acba24d0180547e/summary.md",
+      "title": "Why AGI Misses the Real Manufacturing Problem with Lumaril Founders Ben Duffield and Mark Elliot",
+      "transcript_path": "episodes/2026-12-03/why-agi-misses-the-real-manufacturing-problem-with-lumaril-founders-ben-duffield-and-mark--92c04acba24d0180547e/transcript.md",
+      "transcript_source": "youtube_captions",
+      "transcript_source_url": "https://www.youtube.com/watch?v=ml0IsJkoBsw",
+      "updated_at": "2026-12-06T06:59:27.317415+00:00"
     },
     "94debe162ab296463323": {
       "analysis_path": "episodes/2026-11-13/the-avalanche-that-hit-math-is-coming-for-ai-development-94debe162ab296463323/analysis.json",
@@ -4427,7 +4503,7 @@
     },
     "bfc33c606e49d721bdd3": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-03T07:01:48.389034+00:00"
+      "updated_at": "2026-12-06T06:57:23.077585+00:00"
     },
     "c003c4781f387501e24c": {
       "status": "metadata_skipped",
@@ -5009,6 +5085,10 @@
       "transcript_source_url": "https://rss.beehiiv.com/podcasts/transcriptions/01a239b4-f504-7bed-b848-7b1958000b4a.vtt",
       "updated_at": "2026-12-03T07:03:46.386192+00:00"
     },
+    "d5c79b5794f5d515abc2": {
+      "status": "metadata_skipped",
+      "updated_at": "2026-12-06T06:57:23.075754+00:00"
+    },
     "d61e918cb65d3981a721": {
       "analysis_path": "episodes/2026-11-10/the-neuron-basis-goodfire-s-curt-tigges-on-agentic-interp-monosemanticity-reverse-engineer-d61e918cb65d3981a721/analysis.json",
       "error": "",
@@ -5136,6 +5216,23 @@
       "transcript_source": "youtube_captions",
       "transcript_source_url": "https://www.youtube.com/watch?v=xq6fzvVM6V4",
       "updated_at": "2026-10-23T06:02:44.333043+00:00"
+    },
+    "dd5629adb76976607aa4": {
+      "analysis_path": "episodes/2026-12-04/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly-dd5629adb76976607aa4/analysis.json",
+      "error": "",
+      "feed_id": "latent-space",
+      "link": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly",
+      "published": "2026-12-04T19:38:29+00:00",
+      "raw_transcript": "episodes/2026-12-04/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly-dd5629adb76976607aa4/transcript.txt",
+      "relevance_score": 4,
+      "request_path": "episodes/2026-12-04/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly-dd5629adb76976607aa4/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-04/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly-dd5629adb76976607aa4/summary.md",
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "transcript_path": "episodes/2026-12-04/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly-dd5629adb76976607aa4/transcript.md",
+      "transcript_source": "publisher_transcript",
+      "transcript_source_url": "https://rss.beehiiv.com/podcasts/transcriptions/01a24283-67c0-7a77-a812-50300b85ccd6.vtt",
+      "updated_at": "2026-12-06T06:59:27.320458+00:00"
     },
     "de122b159a4cc8c54034": {
       "analysis_path": "episodes/2026-09-27/the-grief-loneliness-and-burnout-sweeping-through-the-tech-industry-right-now-molly-graham-de122b159a4cc8c54034/analysis.json",
@@ -5945,6 +6042,23 @@
       "transcript_source": "youtube_captions",
       "transcript_source_url": "https://www.youtube.com/watch?v=wWbX3NL6_Uo",
       "updated_at": "2026-08-11T16:08:37.889250+00:00"
+    },
+    "fff46f1c75ddf0b70a04": {
+      "analysis_path": "episodes/2026-12-04/deep-dive-on-grok-bot-1-0-lauren-tan-matt-palmer-spacexsi-fff46f1c75ddf0b70a04/analysis.json",
+      "error": "",
+      "feed_id": "latent-space",
+      "link": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi",
+      "published": "2026-12-04T04:16:07+00:00",
+      "raw_transcript": "episodes/2026-12-04/deep-dive-on-grok-bot-1-0-lauren-tan-matt-palmer-spacexsi-fff46f1c75ddf0b70a04/transcript.txt",
+      "relevance_score": 3,
+      "request_path": "episodes/2026-12-04/deep-dive-on-grok-bot-1-0-lauren-tan-matt-palmer-spacexsi-fff46f1c75ddf0b70a04/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-04/deep-dive-on-grok-bot-1-0-lauren-tan-matt-palmer-spacexsi-fff46f1c75ddf0b70a04/summary.md",
+      "title": "Deep Dive on Grok Bot 1.0 \u2014 Lauren Tan & Matt Palmer, SpaceXSI",
+      "transcript_path": "episodes/2026-12-04/deep-dive-on-grok-bot-1-0-lauren-tan-matt-palmer-spacexsi-fff46f1c75ddf0b70a04/transcript.md",
+      "transcript_source": "publisher_transcript",
+      "transcript_source_url": "https://rss.beehiiv.com/podcasts/transcriptions/01a23f49-35b8-7e4b-966e-e7154afe9eb1.vtt",
+      "updated_at": "2026-12-06T06:59:27.322667+00:00"
     }
   },
   "version": 1
