@@ -886,3 +886,8 @@ Company strategy, unit economics, incentives, compensation, financing, and inves
 ## 2026-12-04 - [Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly)
 
 - **Ode's leaders say acquiring or investing more deeply in clients is possible, but underwriting the business adds a separate skill and risk.** [00:30:15] They discuss minority stakes versus outright acquisition and caution that improving a company after purchase is difficult.
+
+<!-- episode:985df1d9a8fd77ca6978 -->
+## 2026-12-06 - [Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)](https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role)
+
+- **Gaul argues a deployment engineer also affects sales through every customer interaction.** [01:05:28] He says technical delivery changes the customer's confidence and purchasing decision even when the engineer is not formally selling.

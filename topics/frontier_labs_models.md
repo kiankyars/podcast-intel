@@ -792,3 +792,8 @@ Frontier labs, model capabilities, training methods, scaling, and model economic
 
 - **Artificial Analysis says its v5 intelligence index is intended as a single model-selection metric for builders, not a measure of AGI progress.** [01:10:48] The founders discuss a heavier agentic benchmark mix and warn against plotting different index versions as one continuous capability series.
 - **Artificial Analysis says private tasks and contractual integrity terms are used to reduce benchmark overfitting and leakage.** [00:25:06] They describe a majority-private index and requiring model providers not to monitor private benchmark traffic.
+
+<!-- episode:3b2d9bae31bd88cb5f95 -->
+## 2026-12-06 - [Jev, the System 1 Model: TypeSafe AI's Diogo Almeida on Maximizing Intelligence/$, from Latent.Space](https://www.cognitiverevolution.ai/jev-the-system-1-model-typesafe-ai-s-diogo-almeida-on-maximizing-intelligence-from-latent-space/)
+
+- **Almeida says Jev targets intelligence per dollar and returns typed choices with probabilities rather than prose.** [12:04] He describes cost, reliability, calibration, and speed as separate tradeoffs and presents Jev as a model family optimized for programmatic decisions.

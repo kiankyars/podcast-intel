@@ -1,0 +1,42 @@
+{
+  "changed_views": [
+    "The economics of forward deployment depend on customer complexity and contract size, not only engineering speed."
+  ],
+  "entities": [
+    "Jack Gaul",
+    "Serval"
+  ],
+  "follow_ups": [
+    "Compare deployment staffing and retention across enterprise customer cohorts."
+  ],
+  "relevance_score": 3,
+  "signals": [
+    {
+      "category": "applications_business_models",
+      "claim": "Gaul says forward deployed engineering works best with sufficiently high contract value because customers require ongoing technical attention.",
+      "confidence": "high",
+      "evidence": "He describes minimum contract values and says midmarket deployment staff may cover about 30 customers while more complex accounts need closer support.",
+      "kind": "observation",
+      "timestamp": "00:30:51"
+    },
+    {
+      "category": "applications_business_models",
+      "claim": "Gaul says embedded engineers shorten the feedback path from customer need to working product.",
+      "confidence": "medium",
+      "evidence": "He describes teams prototyping in a customer environment and feeding deployment lessons into the core engineering organization.",
+      "kind": "observation",
+      "timestamp": "00:32:48"
+    },
+    {
+      "category": "companies_capital_allocation",
+      "claim": "Gaul argues a deployment engineer also affects sales through every customer interaction.",
+      "confidence": "medium",
+      "evidence": "He says technical delivery changes the customer's confidence and purchasing decision even when the engineer is not formally selling.",
+      "kind": "inference",
+      "timestamp": "01:05:28"
+    }
+  ],
+  "skip_reason": "",
+  "summary": "Serval's Jack Gaul explains how forward deployed engineers combine customer discovery, implementation, and product feedback in enterprise software. The concrete operating detail is that staffing intensity varies sharply with customer complexity and contract value.",
+  "why_it_matters": "The interview clarifies when an embedded engineering model can support enterprise adoption and when the labor cost makes it impractical."
+}

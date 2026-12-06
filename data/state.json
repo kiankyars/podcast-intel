@@ -69,7 +69,7 @@
     },
     "051899097200feb616a8": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-06T06:57:23.074769+00:00"
+      "updated_at": "2026-12-06T17:04:34.159845+00:00"
     },
     "05c0879840cb181ce270": {
       "error": "SemiAnalysis Weekly / Ep. 032 - 300 Data Center Bans, 3 Projects Delayed: Moratoriums Explained (Datacenter, Energy) | Maya Barkin, Reyk Kn\u00fchtsen, Jordan Nanos: TranscriptUnavailable: no publisher transcript or YouTube captions found",
@@ -412,7 +412,7 @@
     },
     "1236bef178525aa797f2": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-06T06:57:23.084774+00:00"
+      "updated_at": "2026-12-06T17:04:34.168248+00:00"
     },
     "12486a4f4b010f2fd45e": {
       "analysis_path": "episodes/2026-10-22/you-are-the-team-anekha-sokhal-moshi-12486a4f4b010f2fd45e/analysis.json",
@@ -560,11 +560,11 @@
     },
     "175281075341808d6b36": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-06T06:57:23.073460+00:00"
+      "updated_at": "2026-12-06T17:04:34.158528+00:00"
     },
     "17957f26b83b90538284": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-06T06:57:23.081870+00:00"
+      "updated_at": "2026-12-06T17:04:34.166395+00:00"
     },
     "1851d66ec305ecde625f": {
       "analysis_path": "episodes/2026-07-07/jeremy-giffon-the-billion-dollar-pdf-invest-like-the-best-ep-481-1851d66ec305ecde625f/analysis.json",
@@ -1500,9 +1500,26 @@
       "transcript_source_url": "https://www.youtube.com/watch?v=Oojrfdl42LI",
       "updated_at": "2026-07-12T12:38:23.913856+00:00"
     },
+    "3b2d9bae31bd88cb5f95": {
+      "analysis_path": "episodes/2026-12-06/jev-the-system-1-model-typesafe-ai-s-diogo-almeida-on-maximizing-intelligence-from-latent--3b2d9bae31bd88cb5f95/analysis.json",
+      "error": "",
+      "feed_id": "cognitive-revolution",
+      "link": "https://www.cognitiverevolution.ai/jev-the-system-1-model-typesafe-ai-s-diogo-almeida-on-maximizing-intelligence-from-latent-space/",
+      "published": "2026-12-06T12:15:25+00:00",
+      "raw_transcript": "episodes/2026-12-06/jev-the-system-1-model-typesafe-ai-s-diogo-almeida-on-maximizing-intelligence-from-latent--3b2d9bae31bd88cb5f95/transcript.txt",
+      "relevance_score": 4,
+      "request_path": "episodes/2026-12-06/jev-the-system-1-model-typesafe-ai-s-diogo-almeida-on-maximizing-intelligence-from-latent--3b2d9bae31bd88cb5f95/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-06/jev-the-system-1-model-typesafe-ai-s-diogo-almeida-on-maximizing-intelligence-from-latent--3b2d9bae31bd88cb5f95/summary.md",
+      "title": "Jev, the System 1 Model: TypeSafe AI's Diogo Almeida on Maximizing Intelligence/$, from Latent.Space",
+      "transcript_path": "episodes/2026-12-06/jev-the-system-1-model-typesafe-ai-s-diogo-almeida-on-maximizing-intelligence-from-latent--3b2d9bae31bd88cb5f95/transcript.md",
+      "transcript_source": "episode_page_transcript",
+      "transcript_source_url": "https://www.cognitiverevolution.ai/jev-the-system-1-model-typesafe-ai-s-diogo-almeida-on-maximizing-intelligence-from-latent-space/",
+      "updated_at": "2026-12-06T17:05:53.372682+00:00"
+    },
     "3b33243b0fba663dd495": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-06T06:57:23.080569+00:00"
+      "updated_at": "2026-12-06T17:04:34.165364+00:00"
     },
     "3cb0cb256e144a024dd6": {
       "analysis_path": "episodes/2026-07-09/meta-releases-muse-1-1-gpt-5-6-sol-reactions-new-robot-hand-alert-eric-seufert-bernt-b-rni-3cb0cb256e144a024dd6/analysis.json",
@@ -1945,7 +1962,7 @@
     },
     "4f3029d5fef94ec84c1b": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-06T06:57:23.083579+00:00"
+      "updated_at": "2026-12-06T17:04:34.167312+00:00"
     },
     "4fa6ac6f4fe2cd734eaa": {
       "status": "metadata_skipped",
@@ -2262,7 +2279,7 @@
     },
     "5a2aed3a5be333dbdaca": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-06T06:57:23.076676+00:00"
+      "updated_at": "2026-12-06T17:04:34.161785+00:00"
     },
     "5ab5d5451ae57abad1ef": {
       "analysis_path": "episodes/2026-08-10/lindy-teammate-flo-crivello-on-multiplayer-agents-memory-why-he-d-ban-the-chinese-models-h-5ab5d5451ae57abad1ef/analysis.json",
@@ -2354,7 +2371,7 @@
     },
     "5d90a6f6975766821f05": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-06T06:57:23.078483+00:00"
+      "updated_at": "2026-12-06T17:04:34.163578+00:00"
     },
     "5da7a692d9e16483b618": {
       "analysis_path": "episodes/2026-09-03/model-mayhem-nvidia-x-hugging-face-deal-gpt-6-astra-pablo-torre-mohit-aron-akshay-narisett-5da7a692d9e16483b618/analysis.json",
@@ -2779,6 +2796,23 @@
       "status": "metadata_skipped",
       "updated_at": "2026-11-10T07:01:33.196334+00:00"
     },
+    "6ccfbcc7e19b1922d5b5": {
+      "analysis_path": "episodes/2026-12-03/we-re-gonna-die-by-default-zvi-mowshowitz-on-asi-preparedness-from-the-ai-alignment-podcas-6ccfbcc7e19b1922d5b5/analysis.json",
+      "error": "",
+      "feed_id": "cognitive-revolution",
+      "link": "https://www.cognitiverevolution.ai/we-re-gonna-die-by-default-zvi-mowshowitz-on-asi-preparedness-from-the-ai-alignment-podcast/",
+      "published": "2026-12-03T09:27:06+00:00",
+      "raw_transcript": "episodes/2026-12-03/we-re-gonna-die-by-default-zvi-mowshowitz-on-asi-preparedness-from-the-ai-alignment-podcas-6ccfbcc7e19b1922d5b5/transcript.txt",
+      "relevance_score": 3,
+      "request_path": "episodes/2026-12-03/we-re-gonna-die-by-default-zvi-mowshowitz-on-asi-preparedness-from-the-ai-alignment-podcas-6ccfbcc7e19b1922d5b5/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-03/we-re-gonna-die-by-default-zvi-mowshowitz-on-asi-preparedness-from-the-ai-alignment-podcas-6ccfbcc7e19b1922d5b5/summary.md",
+      "title": "We're Gonna Die By Default: Zvi Mowshowitz on ASI Preparedness, from The AI Alignment Podcast",
+      "transcript_path": "episodes/2026-12-03/we-re-gonna-die-by-default-zvi-mowshowitz-on-asi-preparedness-from-the-ai-alignment-podcas-6ccfbcc7e19b1922d5b5/transcript.md",
+      "transcript_source": "episode_page_transcript",
+      "transcript_source_url": "https://www.cognitiverevolution.ai/we-re-gonna-die-by-default-zvi-mowshowitz-on-asi-preparedness-from-the-ai-alignment-podcast/",
+      "updated_at": "2026-12-06T17:05:53.375286+00:00"
+    },
     "6dc365b515272a7f0bbc": {
       "status": "metadata_skipped",
       "updated_at": "2026-08-11T00:26:14.105473+00:00"
@@ -2803,6 +2837,11 @@
       "transcript_source": "publisher_transcript",
       "transcript_source_url": "https://api.substack.com/feed/podcast/transcript/226413128/9ba472c979284493dee7c251b015d99b.vtt",
       "updated_at": "2026-11-25T20:18:15.770388+00:00"
+    },
+    "6fd15c75f2737d960f84": {
+      "error": "Invest Like the Best / Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]: TranscriptUnavailable: no publisher transcript or YouTube captions found",
+      "status": "transcript_error",
+      "updated_at": "2026-12-06T17:04:41.617268+00:00"
     },
     "71c8bb42f910dc3fbc42": {
       "analysis_path": "episodes/2026-10-27/how-anthropic-ships-the-1-llm-in-the-world-safely-separating-the-brain-from-the-hands-71c8bb42f910dc3fbc42/analysis.json",
@@ -2967,7 +3006,7 @@
     },
     "78034b7e5b5ee265b2d1": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-06T06:57:23.079381+00:00"
+      "updated_at": "2026-12-06T17:04:34.164472+00:00"
     },
     "780e4321f53f8b9011ff": {
       "analysis_path": "episodes/2026-07-08/why-ai-infrastructure-must-evolve-for-agent-experience-akshat-bubna-modal-cto-780e4321f53f8b9011ff/analysis.json",
@@ -3694,6 +3733,23 @@
       "transcript_source": "youtube_captions",
       "transcript_source_url": "https://www.youtube.com/watch?v=kZ1jDqFUS3s",
       "updated_at": "2026-07-11T07:40:56.306966+00:00"
+    },
+    "985df1d9a8fd77ca6978": {
+      "analysis_path": "episodes/2026-12-06/inside-tech-s-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engineers-jack--985df1d9a8fd77ca6978/analysis.json",
+      "error": "",
+      "feed_id": "lennys-podcast",
+      "link": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+      "published": "2026-12-06T13:31:28+00:00",
+      "raw_transcript": "episodes/2026-12-06/inside-tech-s-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engineers-jack--985df1d9a8fd77ca6978/transcript.txt",
+      "relevance_score": 3,
+      "request_path": "episodes/2026-12-06/inside-tech-s-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engineers-jack--985df1d9a8fd77ca6978/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-06/inside-tech-s-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engineers-jack--985df1d9a8fd77ca6978/summary.md",
+      "title": "Inside tech\u2019s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+      "transcript_path": "episodes/2026-12-06/inside-tech-s-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engineers-jack--985df1d9a8fd77ca6978/transcript.md",
+      "transcript_source": "publisher_transcript",
+      "transcript_source_url": "https://api.substack.com/feed/podcast/transcript/225823589/3ae403f7790edb37bb8f687f7f5b545d.vtt",
+      "updated_at": "2026-12-06T17:05:53.378429+00:00"
     },
     "9923ff112eff243a2301": {
       "analysis_path": "episodes/2026-10-25/an-86-minute-guide-to-finding-pmf-rob-snyder-author-the-power-of-pull-9923ff112eff243a2301/analysis.json",
@@ -4503,7 +4559,7 @@
     },
     "bfc33c606e49d721bdd3": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-06T06:57:23.077585+00:00"
+      "updated_at": "2026-12-06T17:04:34.162694+00:00"
     },
     "c003c4781f387501e24c": {
       "status": "metadata_skipped",
@@ -5087,7 +5143,7 @@
     },
     "d5c79b5794f5d515abc2": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-06T06:57:23.075754+00:00"
+      "updated_at": "2026-12-06T17:04:34.160838+00:00"
     },
     "d61e918cb65d3981a721": {
       "analysis_path": "episodes/2026-11-10/the-neuron-basis-goodfire-s-curt-tigges-on-agentic-interp-monosemanticity-reverse-engineer-d61e918cb65d3981a721/analysis.json",

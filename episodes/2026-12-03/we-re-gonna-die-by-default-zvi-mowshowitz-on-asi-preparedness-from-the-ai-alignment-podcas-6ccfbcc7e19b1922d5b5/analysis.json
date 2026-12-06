@@ -1,0 +1,44 @@
+{
+  "changed_views": [
+    "A safety-focused AI policy can distinguish frontier capability development from everyday adoption."
+  ],
+  "entities": [
+    "Zvi Mowshowitz",
+    "Balsa Research",
+    "Anthropic",
+    "OpenAI"
+  ],
+  "follow_ups": [
+    "Verify any asserted current lab investments and policy proposals against primary sources before treating them as facts."
+  ],
+  "relevance_score": 3,
+  "signals": [
+    {
+      "category": "policy_geopolitics_security",
+      "claim": "Mowshowitz argues that even leading labs invest too little in alignment research relative to the risks they face.",
+      "confidence": "medium",
+      "evidence": "He calls for much larger research programs and says current work mostly addresses near-term behavior rather than future systems.",
+      "kind": "opinion",
+      "timestamp": "30:16"
+    },
+    {
+      "category": "policy_geopolitics_security",
+      "claim": "Mowshowitz advocates preparing concrete government responses for severe AI incidents before they occur.",
+      "confidence": "medium",
+      "evidence": "He proposes advance plans and executive orders for low-probability emergencies, comparing the value of readiness with pandemic preparedness.",
+      "kind": "opinion",
+      "timestamp": "35:19"
+    },
+    {
+      "category": "policy_geopolitics_security",
+      "claim": "Mowshowitz argues US competition with China depends partly on broad domestic AI adoption, not only on frontier training speed.",
+      "confidence": "medium",
+      "evidence": "He recommends reducing barriers to useful deployment while maintaining attention to superintelligence risk.",
+      "kind": "opinion",
+      "timestamp": "1:25:57"
+    }
+  ],
+  "skip_reason": "",
+  "summary": "Zvi Mowshowitz argues that frontier AI safety research and contingency planning remain underfunded. He also calls for separating constraints on dangerous frontier development from barriers to useful AI adoption. This is a policy discussion with substantial opinion and limited independently established facts.",
+  "why_it_matters": "His framing highlights a possible policy tradeoff: prepare for frontier failures while allowing lower-risk economic uses. Specific claims about labs and governments require verification."
+}

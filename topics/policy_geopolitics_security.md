@@ -617,3 +617,10 @@ Export controls, national competition, regulation, defense, safety, and security
 ## 2026-12-03 - [Google's Comeback, US vs China & What Happens Next in AI | Nathan Lambert](https://podcasters.spotify.com/pod/show/firstmark/episodes/Googles-Comeback--US-vs-China--What-Happens-Next-in-AI--Nathan-Lambert-e3tfd5p)
 
 - **Lambert argues that the cyber risk gap between open and closed models is narrower than some policy discussions imply.** [01:00:16] He says closed models can also be misused and that attacker organization, know-how, and incentives constrain real-world incidents.
+
+<!-- episode:6ccfbcc7e19b1922d5b5 -->
+## 2026-12-03 - [We're Gonna Die By Default: Zvi Mowshowitz on ASI Preparedness, from The AI Alignment Podcast](https://www.cognitiverevolution.ai/we-re-gonna-die-by-default-zvi-mowshowitz-on-asi-preparedness-from-the-ai-alignment-podcast/)
+
+- **Mowshowitz argues that even leading labs invest too little in alignment research relative to the risks they face.** [30:16] He calls for much larger research programs and says current work mostly addresses near-term behavior rather than future systems.
+- **Mowshowitz advocates preparing concrete government responses for severe AI incidents before they occur.** [35:19] He proposes advance plans and executive orders for low-probability emergencies, comparing the value of readiness with pandemic preparedness.
+- **Mowshowitz argues US competition with China depends partly on broad domestic AI adoption, not only on frontier training speed.** [1:25:57] He recommends reducing barriers to useful deployment while maintaining attention to superintelligence risk.

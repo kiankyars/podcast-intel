@@ -1052,3 +1052,9 @@ AI products, adoption, pricing, distribution, labor effects, and application-lay
 ## 2026-12-04 - [Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi)
 
 - **The team says prolific code generation does not translate directly into shipped features.** [00:49:04] A guest cites 11,000 pull requests in a month, feature flags, internal product testing, and frequent removal of experiments.
+
+<!-- episode:985df1d9a8fd77ca6978 -->
+## 2026-12-06 - [Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)](https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role)
+
+- **Gaul says forward deployed engineering works best with sufficiently high contract value because customers require ongoing technical attention.** [00:30:51] He describes minimum contract values and says midmarket deployment staff may cover about 30 customers while more complex accounts need closer support.
+- **Gaul says embedded engineers shorten the feedback path from customer need to working product.** [00:32:48] He describes teams prototyping in a customer environment and feeding deployment lessons into the core engineering organization.

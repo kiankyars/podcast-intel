@@ -1,0 +1,43 @@
+{
+  "changed_views": [
+    "A specialized choice model may be economically useful where applications need many small, verifiable decisions."
+  ],
+  "entities": [
+    "Diogo Almeida",
+    "TypeSafe AI",
+    "Jev"
+  ],
+  "follow_ups": [
+    "Benchmark Jev's calibration, price, and throughput against small language models on real application tasks."
+  ],
+  "relevance_score": 4,
+  "signals": [
+    {
+      "category": "frontier_labs_models",
+      "claim": "Almeida says Jev targets intelligence per dollar and returns typed choices with probabilities rather than prose.",
+      "confidence": "high",
+      "evidence": "He describes cost, reliability, calibration, and speed as separate tradeoffs and presents Jev as a model family optimized for programmatic decisions.",
+      "kind": "observation",
+      "timestamp": "12:04"
+    },
+    {
+      "category": "agents_developer_tools",
+      "claim": "Almeida argues that robust behavior across varied inputs matters more for automation than identical outputs from a fixed seed.",
+      "confidence": "high",
+      "evidence": "He calls reliability a catchall for automation failures and says determinism is a weaker objective than robustness.",
+      "kind": "opinion",
+      "timestamp": "53:24"
+    },
+    {
+      "category": "agents_developer_tools",
+      "claim": "Almeida says typed choice interfaces make AI decision calls easier to verify within software.",
+      "confidence": "medium",
+      "evidence": "He contrasts a programmatically checked call with relying on long instructions and a second language model to inspect compliance.",
+      "kind": "inference",
+      "timestamp": "1:14:20"
+    }
+  ],
+  "skip_reason": "",
+  "summary": "TypeSafe AI founder Diogo Almeida describes Jev, a model for programmatic choices and calibrated probabilities rather than text generation. He frames the product around intelligence per dollar and robust, typed integration into software. This feed republishes a Latent Space interview.",
+  "why_it_matters": "A fast decision model could make narrow, repeated AI calls practical inside ordinary software. The claims about calibration, reliability, and economics still need independent measurement."
+}

@@ -1104,3 +1104,9 @@ Agents, coding systems, developer tools, evals, harnesses, and real-world deploy
 
 - **A guest says the agent has its own cloud VM with terminal and browser access and can join meetings and Slack workflows.** [00:44:52] They describe the execution environment as central to the product's always-on teammate experience.
 - **A guest says current models struggle to track speaker identity and social context in conversations among people and multiple bots.** [00:33:15] They cite confusion about who is speaking and when a participant's role should affect the agent's response.
+
+<!-- episode:3b2d9bae31bd88cb5f95 -->
+## 2026-12-06 - [Jev, the System 1 Model: TypeSafe AI's Diogo Almeida on Maximizing Intelligence/$, from Latent.Space](https://www.cognitiverevolution.ai/jev-the-system-1-model-typesafe-ai-s-diogo-almeida-on-maximizing-intelligence-from-latent-space/)
+
+- **Almeida argues that robust behavior across varied inputs matters more for automation than identical outputs from a fixed seed.** [53:24] He calls reliability a catchall for automation failures and says determinism is a weaker objective than robustness.
+- **Almeida says typed choice interfaces make AI decision calls easier to verify within software.** [1:14:20] He contrasts a programmatically checked call with relying on long instructions and a second language model to inspect compliance.
