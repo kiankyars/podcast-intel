@@ -492,3 +492,8 @@ GPUs, accelerators, memory, networking, foundries, semiconductor equipment, and 
 ## 2026-12-01 - [Los Angeles Has Fallen, Agentic Commerce Debate, Meta Muse Charm | Ben Lamm, Brett Thomas, Noah Schochet, E Chi, John Gedmark, Oscar Küntzel, Matt Garman](https://share.transistor.fm/s/9bf3428a)
 
 - **AWS says Trainium 3 SR is designed to pair with Trainium 3 and handle the memory heavy decode stage of inference.** [02:15:52; 02:16:04; 02:17:12; 02:17:18] Matt Garman explains the trade off between prefill compute and decode memory bandwidth. AWS designed a companion chip to run close to Trainium 3 in its data centers. He reports much faster token streaming for an AWS model in preview, but the spoken unit alternates between tokens per second and per minute, so the episode does not establish a precise throughput figure.
+
+<!-- episode:8e695f33b4c9fae8c660 -->
+## 2026-12-03 - [Post-Quantum Cryptography, Nvidia Hearing, Zscaler CEO on NSA News | Ethan Kurzweil, Anthony Fantano, Sam Sipe, Daniel Bulhosa Solórzano, Jay Chaudhry, Sam Jones, Gerard Williams III](https://share.transistor.fm/s/5e69b04d)
+
+- **NuvaCore CEO Gerard Williams III argues that AI data-center host CPUs need strong single-thread performance and power efficiency more than narrowly specialized CPU functions.** [02:23:15] He says the CPU boots and secures systems, coordinates memory and accelerators, and responds to agent-generated requests; he is targeting leading single-thread performance.

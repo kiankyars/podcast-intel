@@ -351,3 +351,9 @@ Data centers, power, cooling, networking, capital expenditure, and physical cons
 ## 2026-12-03 - [Why AGI Misses the Real Manufacturing Problem with Lumaril Founders Ben Duffield and Mark Elliot](https://www.youtube.com/watch?v=ml0IsJkoBsw)
 
 - **A founder says a customer plant previously ran around 70 percent of design capacity and is now pushing about 20 percent more material.** [07:00] He presents the increase as an early operating result from applying the company's system.
+
+<!-- episode:8e695f33b4c9fae8c660 -->
+## 2026-12-03 - [Post-Quantum Cryptography, Nvidia Hearing, Zscaler CEO on NSA News | Ethan Kurzweil, Anthony Fantano, Sam Sipe, Daniel Bulhosa Solórzano, Jay Chaudhry, Sam Jones, Gerard Williams III](https://share.transistor.fm/s/5e69b04d)
+
+- **Drogue founder Sam Sipe says the company is refitting a 600-foot vessel for ocean thermal power and hopes to serve compute customers in early to mid-2028.** [01:36:17] He describes a 1,200-meter pipe bringing cold deep water aboard, a $21 million pre-seed raise, and transmitting data rather than power back to shore.
+- **Sipe says ocean thermal energy is intended to supply multi-megawatt baseload power for offshore compute.** [01:34:54] He contrasts its continuous output with intermittent sources and says the project targets megawatts rather than kilowatts, while acknowledging seasonal variation.

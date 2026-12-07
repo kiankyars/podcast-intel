@@ -69,7 +69,7 @@
     },
     "051899097200feb616a8": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-06T17:04:34.159845+00:00"
+      "updated_at": "2026-12-07T17:03:24.548783+00:00"
     },
     "05c0879840cb181ce270": {
       "error": "SemiAnalysis Weekly / Ep. 032 - 300 Data Center Bans, 3 Projects Delayed: Moratoriums Explained (Datacenter, Energy) | Maya Barkin, Reyk Kn\u00fchtsen, Jordan Nanos: TranscriptUnavailable: no publisher transcript or YouTube captions found",
@@ -412,7 +412,7 @@
     },
     "1236bef178525aa797f2": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-06T17:04:34.168248+00:00"
+      "updated_at": "2026-12-07T17:03:24.560648+00:00"
     },
     "12486a4f4b010f2fd45e": {
       "analysis_path": "episodes/2026-10-22/you-are-the-team-anekha-sokhal-moshi-12486a4f4b010f2fd45e/analysis.json",
@@ -560,11 +560,11 @@
     },
     "175281075341808d6b36": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-06T17:04:34.158528+00:00"
+      "updated_at": "2026-12-07T17:03:24.546370+00:00"
     },
     "17957f26b83b90538284": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-06T17:04:34.166395+00:00"
+      "updated_at": "2026-12-07T17:03:24.558347+00:00"
     },
     "1851d66ec305ecde625f": {
       "analysis_path": "episodes/2026-07-07/jeremy-giffon-the-billion-dollar-pdf-invest-like-the-best-ep-481-1851d66ec305ecde625f/analysis.json",
@@ -1519,7 +1519,7 @@
     },
     "3b33243b0fba663dd495": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-06T17:04:34.165364+00:00"
+      "updated_at": "2026-12-07T17:03:24.557090+00:00"
     },
     "3cb0cb256e144a024dd6": {
       "analysis_path": "episodes/2026-07-09/meta-releases-muse-1-1-gpt-5-6-sol-reactions-new-robot-hand-alert-eric-seufert-bernt-b-rni-3cb0cb256e144a024dd6/analysis.json",
@@ -1962,7 +1962,7 @@
     },
     "4f3029d5fef94ec84c1b": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-06T17:04:34.167312+00:00"
+      "updated_at": "2026-12-07T17:03:24.559469+00:00"
     },
     "4fa6ac6f4fe2cd734eaa": {
       "status": "metadata_skipped",
@@ -2279,7 +2279,7 @@
     },
     "5a2aed3a5be333dbdaca": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-06T17:04:34.161785+00:00"
+      "updated_at": "2026-12-07T17:03:24.551067+00:00"
     },
     "5ab5d5451ae57abad1ef": {
       "analysis_path": "episodes/2026-08-10/lindy-teammate-flo-crivello-on-multiplayer-agents-memory-why-he-d-ban-the-chinese-models-h-5ab5d5451ae57abad1ef/analysis.json",
@@ -2371,7 +2371,7 @@
     },
     "5d90a6f6975766821f05": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-06T17:04:34.163578+00:00"
+      "updated_at": "2026-12-07T17:03:24.553713+00:00"
     },
     "5da7a692d9e16483b618": {
       "analysis_path": "episodes/2026-09-03/model-mayhem-nvidia-x-hugging-face-deal-gpt-6-astra-pablo-torre-mohit-aron-akshay-narisett-5da7a692d9e16483b618/analysis.json",
@@ -3006,7 +3006,7 @@
     },
     "78034b7e5b5ee265b2d1": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-06T17:04:34.164472+00:00"
+      "updated_at": "2026-12-07T17:03:24.555825+00:00"
     },
     "780e4321f53f8b9011ff": {
       "analysis_path": "episodes/2026-07-08/why-ai-infrastructure-must-evolve-for-agent-experience-akshat-bubna-modal-cto-780e4321f53f8b9011ff/analysis.json",
@@ -3577,6 +3577,23 @@
     "8e33bb2520981125f60a": {
       "status": "metadata_skipped",
       "updated_at": "2026-07-15T19:21:13.293709+00:00"
+    },
+    "8e695f33b4c9fae8c660": {
+      "analysis_path": "episodes/2026-12-03/post-quantum-cryptography-nvidia-hearing-zscaler-ceo-on-nsa-news-ethan-kurzweil-anthony-fa-8e695f33b4c9fae8c660/analysis.json",
+      "error": "",
+      "feed_id": "tbpn",
+      "link": "https://share.transistor.fm/s/5e69b04d",
+      "published": "2026-12-03T21:51:05+00:00",
+      "raw_transcript": "episodes/2026-12-03/post-quantum-cryptography-nvidia-hearing-zscaler-ceo-on-nsa-news-ethan-kurzweil-anthony-fa-8e695f33b4c9fae8c660/transcript.txt",
+      "relevance_score": 4,
+      "request_path": "episodes/2026-12-03/post-quantum-cryptography-nvidia-hearing-zscaler-ceo-on-nsa-news-ethan-kurzweil-anthony-fa-8e695f33b4c9fae8c660/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-03/post-quantum-cryptography-nvidia-hearing-zscaler-ceo-on-nsa-news-ethan-kurzweil-anthony-fa-8e695f33b4c9fae8c660/summary.md",
+      "title": "Post-Quantum Cryptography, Nvidia Hearing, Zscaler CEO on NSA News | Ethan Kurzweil, Anthony Fantano, Sam Sipe, Daniel Bulhosa Sol\u00f3rzano, Jay Chaudhry, Sam Jones, Gerard Williams III",
+      "transcript_path": "episodes/2026-12-03/post-quantum-cryptography-nvidia-hearing-zscaler-ceo-on-nsa-news-ethan-kurzweil-anthony-fa-8e695f33b4c9fae8c660/transcript.md",
+      "transcript_source": "publisher_transcript",
+      "transcript_source_url": "https://share.transistor.fm/s/5e69b04d/transcription.vtt",
+      "updated_at": "2026-12-07T17:04:10.380007+00:00"
     },
     "8ed237e900e8a8be10e8": {
       "analysis_path": "episodes/2026-07-10/adam-brown-a-deep-but-accessible-introduction-to-general-relativity-8ed237e900e8a8be10e8/analysis.json",
@@ -4559,7 +4576,7 @@
     },
     "bfc33c606e49d721bdd3": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-06T17:04:34.162694+00:00"
+      "updated_at": "2026-12-07T17:03:24.552540+00:00"
     },
     "c003c4781f387501e24c": {
       "status": "metadata_skipped",
@@ -5143,7 +5160,7 @@
     },
     "d5c79b5794f5d515abc2": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-06T17:04:34.160838+00:00"
+      "updated_at": "2026-12-07T17:03:24.550061+00:00"
     },
     "d61e918cb65d3981a721": {
       "analysis_path": "episodes/2026-11-10/the-neuron-basis-goodfire-s-curt-tigges-on-agentic-interp-monosemanticity-reverse-engineer-d61e918cb65d3981a721/analysis.json",

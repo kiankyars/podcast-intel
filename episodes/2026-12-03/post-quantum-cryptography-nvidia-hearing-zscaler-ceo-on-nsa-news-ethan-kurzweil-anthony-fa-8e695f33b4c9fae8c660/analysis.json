@@ -1,0 +1,67 @@
+{
+  "changed_views": [
+    "Ocean thermal power is attracting a concrete offshore-compute project, though its 2028 deployment target remains unproven.",
+    "AI accelerator growth may preserve demand for fast general-purpose host CPUs."
+  ],
+  "entities": [
+    "Drogue",
+    "Sam Sipe",
+    "Zscaler",
+    "Jay Chaudhry",
+    "NuvaCore",
+    "Gerard Williams III",
+    "Chemistry",
+    "Ethan Kurzweil"
+  ],
+  "follow_ups": [
+    "Verify Drogue's ship acquisition, permits, power output, and customer contracts as its 2028 target approaches.",
+    "Check independent documentation for Zscaler's claimed post-quantum readiness detection and inspectability.",
+    "Track NuvaCore's foundry agreement and measured performance per watt when silicon exists."
+  ],
+  "relevance_score": 4,
+  "signals": [
+    {
+      "category": "infrastructure_energy",
+      "claim": "Drogue founder Sam Sipe says the company is refitting a 600-foot vessel for ocean thermal power and hopes to serve compute customers in early to mid-2028.",
+      "confidence": "high",
+      "evidence": "He describes a 1,200-meter pipe bringing cold deep water aboard, a $21 million pre-seed raise, and transmitting data rather than power back to shore.",
+      "kind": "observation",
+      "timestamp": "01:36:17"
+    },
+    {
+      "category": "infrastructure_energy",
+      "claim": "Sipe says ocean thermal energy is intended to supply multi-megawatt baseload power for offshore compute.",
+      "confidence": "medium",
+      "evidence": "He contrasts its continuous output with intermittent sources and says the project targets megawatts rather than kilowatts, while acknowledging seasonal variation.",
+      "kind": "forecast",
+      "timestamp": "01:34:54"
+    },
+    {
+      "category": "policy_geopolitics_security",
+      "claim": "Zscaler CEO Jay Chaudhry says the company can identify customers' post-quantum cryptography readiness from network traffic within minutes.",
+      "confidence": "high",
+      "evidence": "He says its service sits in the communications path, identifies which applications use post-quantum protection, and offers optional inspection of encrypted traffic.",
+      "kind": "observation",
+      "timestamp": "01:53:51"
+    },
+    {
+      "category": "semiconductors_compute",
+      "claim": "NuvaCore CEO Gerard Williams III argues that AI data-center host CPUs need strong single-thread performance and power efficiency more than narrowly specialized CPU functions.",
+      "confidence": "high",
+      "evidence": "He says the CPU boots and secures systems, coordinates memory and accelerators, and responds to agent-generated requests; he is targeting leading single-thread performance.",
+      "kind": "opinion",
+      "timestamp": "02:23:15"
+    },
+    {
+      "category": "companies_capital_allocation",
+      "claim": "Chemistry co-founder Ethan Kurzweil says its second fund is $500 million and its planned pace is roughly 10 to 15 new investments annually.",
+      "confidence": "high",
+      "evidence": "He describes an early-stage strategy with about 25 to 30 investments per fund despite larger rounds and concentrated venture funding.",
+      "kind": "observation",
+      "timestamp": "00:52:25"
+    }
+  ],
+  "skip_reason": "",
+  "summary": "A wide-ranging TBPN episode includes first-party interviews with Chemistry investor Ethan Kurzweil, Drogue founder Sam Sipe, Zscaler CEO Jay Chaudhry, and NuvaCore CEO Gerard Williams III. The strongest material is concrete financing and deployment plans for ocean-powered compute, Zscaler's post-quantum migration product, and NuvaCore's CPU thesis. These are speaker claims, not independently verified operating results.",
+  "why_it_matters": "It surfaces specific bets on AI infrastructure and security, including an ambitious floating data-center timeline and a counterpoint to specialized host CPUs in accelerator systems."
+}

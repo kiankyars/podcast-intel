@@ -624,3 +624,8 @@ Export controls, national competition, regulation, defense, safety, and security
 - **Mowshowitz argues that even leading labs invest too little in alignment research relative to the risks they face.** [30:16] He calls for much larger research programs and says current work mostly addresses near-term behavior rather than future systems.
 - **Mowshowitz advocates preparing concrete government responses for severe AI incidents before they occur.** [35:19] He proposes advance plans and executive orders for low-probability emergencies, comparing the value of readiness with pandemic preparedness.
 - **Mowshowitz argues US competition with China depends partly on broad domestic AI adoption, not only on frontier training speed.** [1:25:57] He recommends reducing barriers to useful deployment while maintaining attention to superintelligence risk.
+
+<!-- episode:8e695f33b4c9fae8c660 -->
+## 2026-12-03 - [Post-Quantum Cryptography, Nvidia Hearing, Zscaler CEO on NSA News | Ethan Kurzweil, Anthony Fantano, Sam Sipe, Daniel Bulhosa Solórzano, Jay Chaudhry, Sam Jones, Gerard Williams III](https://share.transistor.fm/s/5e69b04d)
+
+- **Zscaler CEO Jay Chaudhry says the company can identify customers' post-quantum cryptography readiness from network traffic within minutes.** [01:53:51] He says its service sits in the communications path, identifies which applications use post-quantum protection, and offers optional inspection of encrypted traffic.

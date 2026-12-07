@@ -891,3 +891,8 @@ Company strategy, unit economics, incentives, compensation, financing, and inves
 ## 2026-12-06 - [Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)](https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role)
 
 - **Gaul argues a deployment engineer also affects sales through every customer interaction.** [01:05:28] He says technical delivery changes the customer's confidence and purchasing decision even when the engineer is not formally selling.
+
+<!-- episode:8e695f33b4c9fae8c660 -->
+## 2026-12-03 - [Post-Quantum Cryptography, Nvidia Hearing, Zscaler CEO on NSA News | Ethan Kurzweil, Anthony Fantano, Sam Sipe, Daniel Bulhosa Solórzano, Jay Chaudhry, Sam Jones, Gerard Williams III](https://share.transistor.fm/s/5e69b04d)
+
+- **Chemistry co-founder Ethan Kurzweil says its second fund is $500 million and its planned pace is roughly 10 to 15 new investments annually.** [00:52:25] He describes an early-stage strategy with about 25 to 30 investments per fund despite larger rounds and concentrated venture funding.
