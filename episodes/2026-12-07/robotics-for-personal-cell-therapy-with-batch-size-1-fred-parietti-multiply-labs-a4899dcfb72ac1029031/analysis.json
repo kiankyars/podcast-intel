@@ -1,0 +1,51 @@
+{
+  "changed_views": [
+    "Sterile, fixed-process manufacturing may be a more tractable robotics market than exploratory wet-lab automation."
+  ],
+  "entities": [
+    "Fred Parietti",
+    "Multiply Labs"
+  ],
+  "follow_ups": [
+    "Check published comparability studies, contamination rates, and realized annual throughput of deployed machines.",
+    "Verify the regulatory path for converting a manual cell-therapy process to robotic production."
+  ],
+  "relevance_score": 4,
+  "signals": [
+    {
+      "category": "applications_business_models",
+      "claim": "Parietti says Multiply Labs charges per manufacturing batch, aligning revenue with use of its robots.",
+      "confidence": "high",
+      "evidence": "He contrasts this with discovery automation, where a service provider may not share in the later value of a drug.",
+      "kind": "observation",
+      "timestamp": "00:09:05"
+    },
+    {
+      "category": "agents_developer_tools",
+      "claim": "Parietti says fixed, approved manufacturing processes make the automation problem narrower than open-ended lab discovery.",
+      "confidence": "high",
+      "evidence": "He says the company focuses on roughly 10 to 20 common instruments in a therapy area and tries to reproduce the existing process without changing reagents or steps.",
+      "kind": "observation",
+      "timestamp": "00:07:41"
+    },
+    {
+      "category": "agents_developer_tools",
+      "claim": "Parietti says video demonstrations now permit some robot tasks to be learned from roughly one to ten examples, compared with hundreds previously.",
+      "confidence": "medium",
+      "evidence": "He says wearable video preserves scientists' natural movements, whereas teleoperation changes the task and can contaminate training data.",
+      "kind": "observation",
+      "timestamp": "00:47:04"
+    },
+    {
+      "category": "applications_business_models",
+      "claim": "Parietti estimates one Multiply Labs machine could produce about 2,000 to 5,000 personalized cell-therapy batches yearly, depending on the process.",
+      "confidence": "medium",
+      "evidence": "He gives this capacity range and contrasts it with his estimate of fewer than 20,000 CAR-T doses worldwide annually.",
+      "kind": "forecast",
+      "timestamp": "01:19:55"
+    }
+  ],
+  "skip_reason": "",
+  "summary": "Multiply Labs founder Fred Parietti explains why personalized cell-therapy manufacturing needs sterile industrial robotics, how the company prices per batch, and why it trains robots from ordinary work videos rather than teleoperation. He reports potential machine throughput of 2,000 to 5,000 patient batches annually, depending on process; that is a company estimate.",
+  "why_it_matters": "Manufacturing capacity and contamination risk can limit patient access even after a therapy works. The interview provides a specific technical and commercial path to scale, with important validation still pending."
+}

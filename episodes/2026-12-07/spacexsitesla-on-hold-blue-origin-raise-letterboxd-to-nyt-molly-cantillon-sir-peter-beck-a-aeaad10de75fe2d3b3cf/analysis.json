@@ -1,0 +1,53 @@
+{
+  "changed_views": [
+    "Task-specific data and model routing may materially reduce application cost without owning a frontier foundation model."
+  ],
+  "entities": [
+    "Ari Morcos",
+    "Datology AI",
+    "Alex Mashrabov",
+    "Higgsfield"
+  ],
+  "follow_ups": [
+    "Seek independent cost and quality comparisons for Datology's claimed customer savings.",
+    "Track Higgsfield's business-customer mix and routing economics."
+  ],
+  "relevance_score": 4,
+  "signals": [
+    {
+      "category": "frontier_labs_models",
+      "claim": "Morcos says Datology refines existing public, proprietary, and licensed data to improve model training efficiency.",
+      "confidence": "high",
+      "evidence": "He describes experiments that train models with and without curated or synthetic data and says the goal is better task-specific training sets.",
+      "kind": "observation",
+      "timestamp": "01:29:19"
+    },
+    {
+      "category": "frontier_labs_models",
+      "claim": "Morcos says too much synthetic data can make models brittle and that useful data quality depends on the target task.",
+      "confidence": "medium",
+      "evidence": "He argues a legal model and a healthcare model need different examples and emphasizes retaining organic data alongside synthetic material.",
+      "kind": "inference",
+      "timestamp": "01:35:14"
+    },
+    {
+      "category": "applications_business_models",
+      "claim": "Morcos says some Datology customers built smaller task-specific models with roughly one-hundredth the cost per task.",
+      "confidence": "medium",
+      "evidence": "He contrasts specialized enterprise models with general frontier models and cites customer deployments without giving an independently auditable comparison.",
+      "kind": "observation",
+      "timestamp": "01:37:19"
+    },
+    {
+      "category": "applications_business_models",
+      "claim": "Mashrabov says Higgsfield chooses the underlying model for more than 60 percent of its video traffic.",
+      "confidence": "high",
+      "evidence": "He describes routing requests among models as part of the product's generation workflow.",
+      "kind": "observation",
+      "timestamp": "01:53:30"
+    }
+  ],
+  "skip_reason": "",
+  "summary": "This multi-guest TBPN episode includes first-party comments from Datology AI founder Ari Morcos on data refinement and from Higgsfield founder Alex Mashrabov on AI video economics. Morcos says better selection and synthesis of existing training data can lower model costs; Mashrabov says Higgsfield increasingly routes generation across models for business customers. Claims of performance and cost savings remain unverified.",
+  "why_it_matters": "The interviews point to model economics shifting toward task-specific data quality and application-level orchestration rather than only training larger general models."
+}

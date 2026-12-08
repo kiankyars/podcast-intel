@@ -896,3 +896,8 @@ Company strategy, unit economics, incentives, compensation, financing, and inves
 ## 2026-12-03 - [Post-Quantum Cryptography, Nvidia Hearing, Zscaler CEO on NSA News | Ethan Kurzweil, Anthony Fantano, Sam Sipe, Daniel Bulhosa Solórzano, Jay Chaudhry, Sam Jones, Gerard Williams III](https://share.transistor.fm/s/5e69b04d)
 
 - **Chemistry co-founder Ethan Kurzweil says its second fund is $500 million and its planned pace is roughly 10 to 15 new investments annually.** [00:52:25] He describes an early-stage strategy with about 25 to 30 investments per fund despite larger rounds and concentrated venture funding.
+
+<!-- episode:4601d0e0d6a73f2c4bcc -->
+## 2026-12-08 - [⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](https://latent.space/p/apify)
+
+- **Čurn says Apify pays creators about $2 million a month, roughly four times the prior-year level.** [00:04:14] He says demand is now the marketplace's main constraint because developer supply responds to paid usage.

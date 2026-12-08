@@ -1,0 +1,44 @@
+{
+  "changed_views": [
+    "Agent tool marketplaces can reach substantial revenue before agents autonomously negotiate and pay for services."
+  ],
+  "entities": [
+    "Jan \u010curn",
+    "Apify",
+    "Stripe"
+  ],
+  "follow_ups": [
+    "Verify reported ARR and creator payouts against Apify disclosures.",
+    "Track whether autonomous agent-payment volume grows beyond the current pilot scale."
+  ],
+  "relevance_score": 4,
+  "signals": [
+    {
+      "category": "applications_business_models",
+      "claim": "\u010curn says Apify is at roughly $80 million ARR, growing about threefold year over year, with around 100,000 customers.",
+      "confidence": "high",
+      "evidence": "He presents these figures while describing Apify's marketplace of web-data and automation tools.",
+      "kind": "observation",
+      "timestamp": "00:03:05"
+    },
+    {
+      "category": "companies_capital_allocation",
+      "claim": "\u010curn says Apify pays creators about $2 million a month, roughly four times the prior-year level.",
+      "confidence": "high",
+      "evidence": "He says demand is now the marketplace's main constraint because developer supply responds to paid usage.",
+      "kind": "observation",
+      "timestamp": "00:04:14"
+    },
+    {
+      "category": "applications_business_models",
+      "claim": "\u010curn says most agent use still runs through fixed API keys and aggregated subscriptions rather than independent agent wallets.",
+      "confidence": "high",
+      "evidence": "He calls current agent-payment protocol volume small and says Apify added MPP support early because its variable billing is hard to adapt quickly.",
+      "kind": "observation",
+      "timestamp": "00:08:51"
+    }
+  ],
+  "skip_reason": "",
+  "summary": "Apify CEO Jan \u010curn says the company has about 100,000 marketplace tools, 5,000 contributing developers, roughly 100,000 customers, and about $80 million in annual recurring revenue. Creator payouts have reportedly risen to about $2 million monthly. He sees agent payment rails as early and currently relies mainly on subscriptions and API keys.",
+  "why_it_matters": "The first-party figures show material demand for third-party tools and web data even before autonomous agent payments become widespread."
+}

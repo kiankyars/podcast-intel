@@ -1110,3 +1110,9 @@ Agents, coding systems, developer tools, evals, harnesses, and real-world deploy
 
 - **Almeida argues that robust behavior across varied inputs matters more for automation than identical outputs from a fixed seed.** [53:24] He calls reliability a catchall for automation failures and says determinism is a weaker objective than robustness.
 - **Almeida says typed choice interfaces make AI decision calls easier to verify within software.** [1:14:20] He contrasts a programmatically checked call with relying on long instructions and a second language model to inspect compliance.
+
+<!-- episode:a4899dcfb72ac1029031 -->
+## 2026-12-07 - [🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs](https://latent.space/p/multiply)
+
+- **Parietti says fixed, approved manufacturing processes make the automation problem narrower than open-ended lab discovery.** [00:07:41] He says the company focuses on roughly 10 to 20 common instruments in a therapy area and tries to reproduce the existing process without changing reagents or steps.
+- **Parietti says video demonstrations now permit some robot tasks to be learned from roughly one to ten examples, compared with hundreds previously.** [00:47:04] He says wearable video preserves scientists' natural movements, whereas teleoperation changes the task and can contaminate training data.

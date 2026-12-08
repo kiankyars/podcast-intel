@@ -1058,3 +1058,21 @@ AI products, adoption, pricing, distribution, labor effects, and application-lay
 
 - **Gaul says forward deployed engineering works best with sufficiently high contract value because customers require ongoing technical attention.** [00:30:51] He describes minimum contract values and says midmarket deployment staff may cover about 30 customers while more complex accounts need closer support.
 - **Gaul says embedded engineers shorten the feedback path from customer need to working product.** [00:32:48] He describes teams prototyping in a customer environment and feeding deployment lessons into the core engineering organization.
+
+<!-- episode:4601d0e0d6a73f2c4bcc -->
+## 2026-12-08 - [⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](https://latent.space/p/apify)
+
+- **Čurn says Apify is at roughly $80 million ARR, growing about threefold year over year, with around 100,000 customers.** [00:03:05] He presents these figures while describing Apify's marketplace of web-data and automation tools.
+- **Čurn says most agent use still runs through fixed API keys and aggregated subscriptions rather than independent agent wallets.** [00:08:51] He calls current agent-payment protocol volume small and says Apify added MPP support early because its variable billing is hard to adapt quickly.
+
+<!-- episode:a4899dcfb72ac1029031 -->
+## 2026-12-07 - [🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs](https://latent.space/p/multiply)
+
+- **Parietti says Multiply Labs charges per manufacturing batch, aligning revenue with use of its robots.** [00:09:05] He contrasts this with discovery automation, where a service provider may not share in the later value of a drug.
+- **Parietti estimates one Multiply Labs machine could produce about 2,000 to 5,000 personalized cell-therapy batches yearly, depending on the process.** [01:19:55] He gives this capacity range and contrasts it with his estimate of fewer than 20,000 CAR-T doses worldwide annually.
+
+<!-- episode:aeaad10de75fe2d3b3cf -->
+## 2026-12-07 - [SpaceXSITesla on Hold, Blue Origin Raise, Letterboxd to NYT | Molly Cantillon, Sir Peter Beck, Ari Morcos, David Tuttle, Alex Mashrabov](https://share.transistor.fm/s/5519bdc9)
+
+- **Morcos says some Datology customers built smaller task-specific models with roughly one-hundredth the cost per task.** [01:37:19] He contrasts specialized enterprise models with general frontier models and cites customer deployments without giving an independently auditable comparison.
+- **Mashrabov says Higgsfield chooses the underlying model for more than 60 percent of its video traffic.** [01:53:30] He describes routing requests among models as part of the product's generation workflow.

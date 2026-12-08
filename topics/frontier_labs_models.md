@@ -797,3 +797,9 @@ Frontier labs, model capabilities, training methods, scaling, and model economic
 ## 2026-12-06 - [Jev, the System 1 Model: TypeSafe AI's Diogo Almeida on Maximizing Intelligence/$, from Latent.Space](https://www.cognitiverevolution.ai/jev-the-system-1-model-typesafe-ai-s-diogo-almeida-on-maximizing-intelligence-from-latent-space/)
 
 - **Almeida says Jev targets intelligence per dollar and returns typed choices with probabilities rather than prose.** [12:04] He describes cost, reliability, calibration, and speed as separate tradeoffs and presents Jev as a model family optimized for programmatic decisions.
+
+<!-- episode:aeaad10de75fe2d3b3cf -->
+## 2026-12-07 - [SpaceXSITesla on Hold, Blue Origin Raise, Letterboxd to NYT | Molly Cantillon, Sir Peter Beck, Ari Morcos, David Tuttle, Alex Mashrabov](https://share.transistor.fm/s/5519bdc9)
+
+- **Morcos says Datology refines existing public, proprietary, and licensed data to improve model training efficiency.** [01:29:19] He describes experiments that train models with and without curated or synthetic data and says the goal is better task-specific training sets.
+- **Morcos says too much synthetic data can make models brittle and that useful data quality depends on the target task.** [01:35:14] He argues a legal model and a healthcare model need different examples and emphasizes retaining organic data alongside synthetic material.
