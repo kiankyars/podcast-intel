@@ -1076,3 +1076,14 @@ AI products, adoption, pricing, distribution, labor effects, and application-lay
 
 - **Morcos says some Datology customers built smaller task-specific models with roughly one-hundredth the cost per task.** [01:37:19] He contrasts specialized enterprise models with general frontier models and cites customer deployments without giving an independently auditable comparison.
 - **Mashrabov says Higgsfield chooses the underlying model for more than 60 percent of its video traffic.** [01:53:30] He describes routing requests among models as part of the product's generation workflow.
+
+<!-- episode:a001f48e8eb1cda31b9b -->
+## 2026-12-08 - [Ep. 046 - Amazon Built an SRAM Chip to Sell Fast Tokens (AI Accelerators) | Myron Xie, Clara Ee, Jordan Nanos](https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/Ep--046---Amazon-Built-an-SRAM-Chip-to-Sell-Fast-Tokens-AI-Accelerators--Myron-Xie--Clara-Ee--Jordan-Nanos-e3tqvsk)
+
+- **The panel expects demand for premium fast-token inference but says the size and pricing of that market remain uncertain.** [16:26] They distinguish ordinary and ultra-fast token rates and debate which applications will pay for lower latency.
+
+<!-- episode:b1da4c106d82a0bf7f75 -->
+## 2026-12-08 - [Encryption Research Pause, California AI Safety Audit Force, TBPN in GQ | Martín Escobari, Allie Kline, Dev Ittycheria, TK Kong, Mokhtar Bacha](https://share.transistor.fm/s/6a41d28c)
+
+- **MongoDB CEO Dev Ittycheria says AI coding agents increasingly influence which database developers choose.** [01:33:48] He discusses agents selecting MongoDB during application development and ties the shift to the company's developer distribution strategy.
+- **Ittycheria argues that enterprise AI adoption still depends on access to customer data and data sovereignty controls.** [01:36:13] He discusses the need to connect models and agent systems to company information while limiting access by customer and use case.

@@ -497,3 +497,9 @@ GPUs, accelerators, memory, networking, foundries, semiconductor equipment, and 
 ## 2026-12-03 - [Post-Quantum Cryptography, Nvidia Hearing, Zscaler CEO on NSA News | Ethan Kurzweil, Anthony Fantano, Sam Sipe, Daniel Bulhosa Solórzano, Jay Chaudhry, Sam Jones, Gerard Williams III](https://share.transistor.fm/s/5e69b04d)
 
 - **NuvaCore CEO Gerard Williams III argues that AI data-center host CPUs need strong single-thread performance and power efficiency more than narrowly specialized CPU functions.** [02:23:15] He says the CPU boots and secures systems, coordinates memory and accelerators, and responds to agent-generated requests; he is targeting leading single-thread performance.
+
+<!-- episode:a001f48e8eb1cda31b9b -->
+## 2026-12-08 - [Ep. 046 - Amazon Built an SRAM Chip to Sell Fast Tokens (AI Accelerators) | Myron Xie, Clara Ee, Jordan Nanos](https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/Ep--046---Amazon-Built-an-SRAM-Chip-to-Sell-Fast-Tokens-AI-Accelerators--Myron-Xie--Clara-Ee--Jordan-Nanos-e3tqvsk)
+
+- **SemiAnalysis says Trainium3 SR combines roughly 4 GB of on-package SRAM with a Trainium-based system for low-latency token generation.** [01:49] The analysts describe a chip and rack design intended to hold decode working data in SRAM, while warning that some design details are estimates.
+- **The analysts say AWS is designing Trainium4 scale-up configurations reaching 1,152 chips.** [23:13] They discuss NeuronLink topology, switch lanes, and optical networking as estimated routes to larger connected accelerator domains.

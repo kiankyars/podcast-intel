@@ -1,0 +1,46 @@
+{
+  "changed_views": [
+    "AWS appears to be targeting a distinct premium fast-token segment with SRAM-heavy inference hardware."
+  ],
+  "entities": [
+    "AWS",
+    "Annapurna Labs",
+    "Trainium3 SR",
+    "Trainium4",
+    "SemiAnalysis"
+  ],
+  "follow_ups": [
+    "Compare SemiAnalysis's estimates with AWS product specifications and measured serving benchmarks.",
+    "Track availability and pricing of Trainium3 SR and Trainium4 capacity."
+  ],
+  "relevance_score": 4,
+  "signals": [
+    {
+      "category": "semiconductors_compute",
+      "claim": "SemiAnalysis says Trainium3 SR combines roughly 4 GB of on-package SRAM with a Trainium-based system for low-latency token generation.",
+      "confidence": "medium",
+      "evidence": "The analysts describe a chip and rack design intended to hold decode working data in SRAM, while warning that some design details are estimates.",
+      "kind": "observation",
+      "timestamp": "01:49"
+    },
+    {
+      "category": "semiconductors_compute",
+      "claim": "The analysts say AWS is designing Trainium4 scale-up configurations reaching 1,152 chips.",
+      "confidence": "medium",
+      "evidence": "They discuss NeuronLink topology, switch lanes, and optical networking as estimated routes to larger connected accelerator domains.",
+      "kind": "forecast",
+      "timestamp": "23:13"
+    },
+    {
+      "category": "applications_business_models",
+      "claim": "The panel expects demand for premium fast-token inference but says the size and pricing of that market remain uncertain.",
+      "confidence": "medium",
+      "evidence": "They distinguish ordinary and ultra-fast token rates and debate which applications will pay for lower latency.",
+      "kind": "inference",
+      "timestamp": "16:26"
+    }
+  ],
+  "skip_reason": "",
+  "summary": "SemiAnalysis interprets AWS's SRAM-heavy Trainium3 SR and Trainium4 announcements, including memory and network design for low-latency inference and large scale-up domains. Dates, lane counts, and cost figures are analyst estimates, as the episode itself warns.",
+  "why_it_matters": "The proposed architecture signals AWS's interest in selling fast token generation alongside conventional accelerator capacity. The detailed projections should be checked against product specifications and deployments."
+}

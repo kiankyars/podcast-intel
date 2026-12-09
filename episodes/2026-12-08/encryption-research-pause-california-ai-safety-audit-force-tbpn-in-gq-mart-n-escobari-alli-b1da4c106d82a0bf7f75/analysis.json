@@ -1,0 +1,35 @@
+{
+  "changed_views": [
+    "Coding agents may become a meaningful distribution channel for developer infrastructure products."
+  ],
+  "entities": [
+    "MongoDB",
+    "Dev Ittycheria"
+  ],
+  "follow_ups": [
+    "Check MongoDB disclosures for evidence of AI-driven customer acquisition or usage.",
+    "Validate the episode's other first-party financing claims against company announcements."
+  ],
+  "relevance_score": 3,
+  "signals": [
+    {
+      "category": "applications_business_models",
+      "claim": "MongoDB CEO Dev Ittycheria says AI coding agents increasingly influence which database developers choose.",
+      "confidence": "medium",
+      "evidence": "He discusses agents selecting MongoDB during application development and ties the shift to the company's developer distribution strategy.",
+      "kind": "observation",
+      "timestamp": "01:33:48"
+    },
+    {
+      "category": "applications_business_models",
+      "claim": "Ittycheria argues that enterprise AI adoption still depends on access to customer data and data sovereignty controls.",
+      "confidence": "medium",
+      "evidence": "He discusses the need to connect models and agent systems to company information while limiting access by customer and use case.",
+      "kind": "inference",
+      "timestamp": "01:36:13"
+    }
+  ],
+  "skip_reason": "",
+  "summary": "A broad TBPN episode mixes news discussion and interviews. The most relevant first-party material is MongoDB CEO Dev Ittycheria's account of how AI coding tools affect database choice and customer demand, along with an announced fundraise from another guest. The episode provides limited precise, independently verifiable operating data.",
+  "why_it_matters": "It offers a direct company view on developer-tool distribution and enterprise data needs, though most of the show is commentary or unrelated material."
+}
