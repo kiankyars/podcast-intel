@@ -209,14 +209,19 @@ def write_daily_digest(
         f"# {run_date_text}",
         "",
     ]
-    all_signals: list[tuple[int, Episode, dict[str, Any]]] = []
-    for episode, analysis in relevant:
-        for signal in analysis.get("signals", []):
-            all_signals.append((int(analysis["relevance_score"]), episode, signal))
-    all_signals.sort(key=lambda item: (item[0], item[1].feed_priority), reverse=True)
+    signal_groups = [
+        (episode, list(analysis.get("signals", [])))
+        for episode, analysis in sorted_relevant
+    ]
+    all_signals: list[tuple[Episode, dict[str, Any]]] = []
+    max_signals = max((len(signals) for _, signals in signal_groups), default=0)
+    for signal_index in range(max_signals):
+        for episode, signals in signal_groups:
+            if signal_index < len(signals):
+                all_signals.append((episode, signals[signal_index]))
 
     lines.extend(("## TL;DR", ""))
-    for _, episode, signal in all_signals[:3]:
+    for episode, signal in all_signals[:3]:
         time = signal_time(signal.get("timestamp"))
         lines.append(
             f"- **{signal['claim']}**{time} "
@@ -227,7 +232,7 @@ def write_daily_digest(
 
     if len(all_signals) > 3:
         lines.extend(("", "## More findings", ""))
-        for _, episode, signal in all_signals[3:10]:
+        for episode, signal in all_signals[3:10]:
             time = signal_time(signal.get("timestamp"))
             lines.append(
                 f"- **{signal['claim']}**{time} "

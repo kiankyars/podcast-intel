@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 import tempfile
 import unittest
+from dataclasses import replace
 from datetime import date, datetime, timezone
 from pathlib import Path
 from unittest.mock import Mock, patch
@@ -27,6 +28,48 @@ from podcast_intel.transcripts import (
     looks_like_transcript,
     normalize_transcript,
 )
+
+
+class DigestSelectionTests(unittest.TestCase):
+    def test_top_findings_include_distinct_episodes(self) -> None:
+        first = semianalysis_episode()
+        second = replace(
+            first,
+            id="second-episode",
+            feed_name="Second Show",
+            feed_priority=5,
+            title="Second episode",
+            link="https://example.com/second",
+        )
+        first_analysis = {
+            "relevance_score": 5,
+            "summary": "First episode summary.",
+            "why_it_matters": "First episode matters.",
+            "signals": [
+                {"claim": f"First claim {i}", "evidence": "First evidence.", "timestamp": ""}
+                for i in range(3)
+            ],
+        }
+        second_analysis = {
+            "relevance_score": 5,
+            "summary": "Second episode summary.",
+            "why_it_matters": "Second episode matters.",
+            "signals": [
+                {"claim": "Second claim", "evidence": "Second evidence.", "timestamp": ""}
+            ],
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            digest = write_daily_digest(
+                Path(tmp),
+                date(2026, 12, 10),
+                [(first, first_analysis), (second, second_analysis)],
+                failed_feeds=[],
+                failed_episodes=[],
+            ).read_text()
+        top = digest.split("## TL;DR\n", 1)[1].split("## More findings", 1)[0]
+        self.assertIn("First claim 0", top)
+        self.assertIn("Second claim", top)
+        self.assertNotIn("First claim 2", top)
 
 
 RSS = """<?xml version="1.0" encoding="UTF-8"?>
