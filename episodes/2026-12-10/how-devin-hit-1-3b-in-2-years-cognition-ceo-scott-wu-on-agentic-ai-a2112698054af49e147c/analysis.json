@@ -1,0 +1,74 @@
+{
+  "changed_views": [
+    "The reported $1.3 billion figure is annualized run rate, not booked annual revenue.",
+    "Coding-agent value may emerge through outsourcing substitution and security remediation as much as new code generation."
+  ],
+  "entities": [
+    "Cognition",
+    "Devin",
+    "Scott Wu",
+    "Citi",
+    "OpenAI",
+    "Anthropic",
+    "Google"
+  ],
+  "follow_ups": [
+    "Verify Cognition's run-rate definition and customer concentration.",
+    "Check Citi's earnings-call wording and whether the 30% outsourcing reduction can be causally attributed to Devin.",
+    "Track evidence for vulnerability remediation quality and false-positive rates."
+  ],
+  "relevance_score": 5,
+  "signals": [
+    {
+      "category": "companies_capital_allocation",
+      "claim": "Wu says Cognition passed $1 billion in annualized revenue run rate on September 16, 2026 and recently exceeded $1.3 billion, after its first revenue in September 2024.",
+      "confidence": "high",
+      "evidence": "He supplied the first-dollar and billion-run-rate dates and described the latest figure as just north of $1.3 billion of run rate, not recognized annual revenue.",
+      "kind": "observation",
+      "timestamp": "47:00"
+    },
+    {
+      "category": "applications_business_models",
+      "claim": "Wu attributes Citi's reported 30% reduction in outsourcing spend during 2026 partly to bringing software projects in house with Devin.",
+      "confidence": "medium",
+      "evidence": "He cited Jane Fraser's earnings-call statement and said internal teams are taking on more projects; the interview does not isolate Devin's contribution to the reduction.",
+      "kind": "observation",
+      "timestamp": "05:25"
+    },
+    {
+      "category": "agents_developer_tools",
+      "claim": "Cognition combines frontier, open, and its own post-trained models, choosing by task behavior, coding style, speed, and price rather than maximum intelligence alone.",
+      "confidence": "high",
+      "evidence": "Wu named OpenAI, Anthropic, Google, open models, and Cognition post-trained models as inputs to Devin's serving stack.",
+      "kind": "observation",
+      "timestamp": "06:15"
+    },
+    {
+      "category": "policy_geopolitics_security",
+      "claim": "Wu says Cognition scans and remediates vulnerabilities for major organizations, sometimes encountering tens of thousands per customer, and uses multiple models because their bug-finding coverage differs.",
+      "confidence": "medium",
+      "evidence": "He described an end-to-end scan, remediation, and ongoing defense workflow and said frontier and open models find different bugs.",
+      "kind": "observation",
+      "timestamp": "12:00"
+    },
+    {
+      "category": "applications_business_models",
+      "claim": "Wu expects easier AI-assisted migration to erode incumbent software switching costs more readily than it makes large mature products economical to rebuild in house.",
+      "confidence": "medium",
+      "evidence": "He contrasted millions of engineer-hours embedded in mature products with lower migration friction and stronger pricing pressure.",
+      "kind": "inference",
+      "timestamp": "08:10"
+    },
+    {
+      "category": "applications_business_models",
+      "claim": "Wu estimates most organizations are using AI on fewer than 10% of applicable problems; he says proving completed outcomes matters more than token consumption.",
+      "confidence": "low",
+      "evidence": "He framed the percentage as an estimate and emphasized measuring the value of work completed rather than tokens spent.",
+      "kind": "opinion",
+      "timestamp": "26:40"
+    }
+  ],
+  "skip_reason": "",
+  "summary": "Cognition CEO Scott Wu gave first-party figures for Devin's growth and enterprise use, described a multi-model security workflow, and distinguished agent adoption from raw model capability. His figures and customer claims are unverified beyond this interview.",
+  "why_it_matters": "The reported run rate and customer outsourcing shift are material to coding-agent economics; the security workflow points to demand for model diversity and remediation, while adoption may constrain realized value."
+}

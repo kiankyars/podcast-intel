@@ -803,3 +803,8 @@ Frontier labs, model capabilities, training methods, scaling, and model economic
 
 - **Morcos says Datology refines existing public, proprietary, and licensed data to improve model training efficiency.** [01:29:19] He describes experiments that train models with and without curated or synthetic data and says the goal is better task-specific training sets.
 - **Morcos says too much synthetic data can make models brittle and that useful data quality depends on the target task.** [01:35:14] He argues a legal model and a healthcare model need different examples and emphasizes retaining organic data alongside synthetic material.
+
+<!-- episode:c05c1a0ff06d3ac15a2a -->
+## 2026-12-10 - [Can AI Break Encryption? Software Factories & Self-Writing Code | Matan Grinberg (Factory)](https://podcasters.spotify.com/pod/show/firstmark/episodes/Can-AI-Break-Encryption--Software-Factories--Self-Writing-Code--Matan-Grinberg-Factory-e3tuaht)
+
+- **Grinberg says open models now carry more than half of tokens at many Factory customers, while their dollar share is lower because those tokens are cheaper.** [49:05] He said the share has not reached his earlier 90% prediction, but exceeds 50% at many customers, and explicitly separated token from spending share.

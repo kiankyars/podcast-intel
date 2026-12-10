@@ -1116,3 +1116,20 @@ Agents, coding systems, developer tools, evals, harnesses, and real-world deploy
 
 - **Parietti says fixed, approved manufacturing processes make the automation problem narrower than open-ended lab discovery.** [00:07:41] He says the company focuses on roughly 10 to 20 common instruments in a therapy area and tries to reproduce the existing process without changing reagents or steps.
 - **Parietti says video demonstrations now permit some robot tasks to be learned from roughly one to ten examples, compared with hundreds previously.** [00:47:04] He says wearable video preserves scientists' natural movements, whereas teleoperation changes the task and can contaminate training data.
+
+<!-- episode:1650b8a8c88e5a8a28b7 -->
+## 2026-12-09 - [War on Cloudflare, Apollo Elevates John Zito, Perfect Sparks AI Media Debate | RJ Scaringe & Dara Khosrowshahi, Rick Wilmer, Kristen Michal, Amir Sadeghian, Pejman Nozad](https://share.transistor.fm/s/001b291a)
+
+- **Scaringe says Rivian will use fleet driving data and simulation variants to evaluate rare scenarios before D2 launch, while its consumer point-to-point capability starts rolling out the following week.** [00:59:00] He identified model-year-2025-and-newer R1 vehicles and R2 vehicles as data sources and described generating variations of millions of driving scenes for model tests.
+
+<!-- episode:a2112698054af49e147c -->
+## 2026-12-10 - [How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI](https://www.youtube.com/watch?v=NDv2pe5dN9w)
+
+- **Cognition combines frontier, open, and its own post-trained models, choosing by task behavior, coding style, speed, and price rather than maximum intelligence alone.** [06:15] Wu named OpenAI, Anthropic, Google, open models, and Cognition post-trained models as inputs to Devin's serving stack.
+
+<!-- episode:c05c1a0ff06d3ac15a2a -->
+## 2026-12-10 - [Can AI Break Encryption? Software Factories & Self-Writing Code | Matan Grinberg (Factory)](https://podcasters.spotify.com/pod/show/firstmark/episodes/Can-AI-Break-Encryption--Software-Factories--Self-Writing-Code--Matan-Grinberg-Factory-e3tuaht)
+
+- **Grinberg says Factory routes coding and remediation work across models by task, language, codebase size, and context; he claims some security remediation costs about one tenth of competitors' costs.** [29:20] He named cyber remediation as a current enterprise entry point and explained the routing inputs; the cost comparison was not accompanied by a published case study.
+- **Grinberg argues enterprise coding-agent ROI is constrained more by missing organizational context, review, and validation than by base-model capability.** [37:00] He described more generated pull requests without commensurate completed work and recommended codifying standards in tests, linters, and CI to avoid repeated review and context load.
+- **Factory's long-running Missions can work for weeks, and Grinberg says Workstreams extend the design to continuously running, shared work that scales agent count dynamically.** [38:00] He distinguished a bounded multi-week Mission from a Workstream that may continue indefinitely and said broader release of Workstreams was forthcoming.

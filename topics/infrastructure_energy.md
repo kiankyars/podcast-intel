@@ -357,3 +357,8 @@ Data centers, power, cooling, networking, capital expenditure, and physical cons
 
 - **Drogue founder Sam Sipe says the company is refitting a 600-foot vessel for ocean thermal power and hopes to serve compute customers in early to mid-2028.** [01:36:17] He describes a 1,200-meter pipe bringing cold deep water aboard, a $21 million pre-seed raise, and transmitting data rather than power back to shore.
 - **Sipe says ocean thermal energy is intended to supply multi-megawatt baseload power for offshore compute.** [01:34:54] He contrasts its continuous output with intermittent sources and says the project targets megawatts rather than kilowatts, while acknowledging seasonal variation.
+
+<!-- episode:1650b8a8c88e5a8a28b7 -->
+## 2026-12-09 - [War on Cloudflare, Apollo Elevates John Zito, Perfect Sparks AI Media Debate | RJ Scaringe & Dara Khosrowshahi, Rick Wilmer, Kristen Michal, Amir Sadeghian, Pejman Nozad](https://share.transistor.fm/s/001b291a)
+
+- **ChargePoint CEO Rick Wilmer says vehicle batteries, rather than currently available chargers, now limit some fast-charging speeds; a test vehicle reached 20% to 80% charge in 11 minutes at 600 kW.** [01:10:00] He reported the unnamed non-Chinese test vehicle and said grid access and permitting still slow large charging sites.

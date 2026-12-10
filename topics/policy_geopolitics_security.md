@@ -629,3 +629,19 @@ Export controls, national competition, regulation, defense, safety, and security
 ## 2026-12-03 - [Post-Quantum Cryptography, Nvidia Hearing, Zscaler CEO on NSA News | Ethan Kurzweil, Anthony Fantano, Sam Sipe, Daniel Bulhosa Solórzano, Jay Chaudhry, Sam Jones, Gerard Williams III](https://share.transistor.fm/s/5e69b04d)
 
 - **Zscaler CEO Jay Chaudhry says the company can identify customers' post-quantum cryptography readiness from network traffic within minutes.** [01:53:51] He says its service sits in the communications path, identifies which applications use post-quantum protection, and offers optional inspection of encrypted traffic.
+
+<!-- episode:1650b8a8c88e5a8a28b7 -->
+## 2026-12-09 - [War on Cloudflare, Apollo Elevates John Zito, Perfect Sparks AI Media Debate | RJ Scaringe & Dara Khosrowshahi, Rick Wilmer, Kristen Michal, Amir Sadeghian, Pejman Nozad](https://share.transistor.fm/s/001b291a)
+
+- **Estonian Prime Minister Kristen Michal proposed a central registry linking AI agents to responsible people or entities, with identifiable machine status and a way to pause erratic agents.** [01:19:00] He described an agent code analogous to an ID number so service providers and the state know on whose behalf an agent acts; the proposal is not described as enacted law.
+
+<!-- episode:a2112698054af49e147c -->
+## 2026-12-10 - [How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI](https://www.youtube.com/watch?v=NDv2pe5dN9w)
+
+- **Wu says Cognition scans and remediates vulnerabilities for major organizations, sometimes encountering tens of thousands per customer, and uses multiple models because their bug-finding coverage differs.** [12:00] He described an end-to-end scan, remediation, and ongoing defense workflow and said frontier and open models find different bugs.
+
+<!-- episode:c05c1a0ff06d3ac15a2a -->
+## 2026-12-10 - [Can AI Break Encryption? Software Factories & Self-Writing Code | Matan Grinberg (Factory)](https://podcasters.spotify.com/pod/show/firstmark/episodes/Can-AI-Break-Encryption--Software-Factories--Self-Writing-Code--Matan-Grinberg-Factory-e3tuaht)
+
+- **Grinberg advocates staged frontier-model releases with advance red-teaming and remediation for critical infrastructure when new models expose vulnerabilities.** [11:30] He said banks may be unable to rewrite critical systems in days and proposed private pre-release testing, while acknowledging access and leakage policy problems.
+- **Grinberg urges faster post-quantum migration cycles but says his understanding is that current RSA systems are not suddenly broken; his cited mathematical and government developments need independent confirmation.** [02:30] He characterized the issue as a matter of months rather than weeks, and described Factory's migration skill as scanning cryptographic uses and proposing code changes.

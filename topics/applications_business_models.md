@@ -1087,3 +1087,16 @@ AI products, adoption, pricing, distribution, labor effects, and application-lay
 
 - **MongoDB CEO Dev Ittycheria says AI coding agents increasingly influence which database developers choose.** [01:33:48] He discusses agents selecting MongoDB during application development and ties the shift to the company's developer distribution strategy.
 - **Ittycheria argues that enterprise AI adoption still depends on access to customer data and data sovereignty controls.** [01:36:13] He discusses the need to connect models and agent systems to company information while limiting access by customer and use case.
+
+<!-- episode:1650b8a8c88e5a8a28b7 -->
+## 2026-12-09 - [War on Cloudflare, Apollo Elevates John Zito, Perfect Sparks AI Media Debate | RJ Scaringe & Dara Khosrowshahi, Rick Wilmer, Kristen Michal, Amir Sadeghian, Pejman Nozad](https://share.transistor.fm/s/001b291a)
+
+- **Rivian CEO RJ Scaringe and Uber CEO Dara Khosrowshahi plan a driverless D2 based on the R2 platform for 2028, beginning in Miami and San Francisco before expanding to 25 more cities.** [00:39:00] Scaringe gave the planned launch year and Khosrowshahi named the initial markets and later expansion; these are forward plans.
+- **Astrocade CEO Amir Sadeghian says monthly active users grew from 5 million in May to 15 million, with average daily player time above an hour, alongside a new $60 million financing round.** [01:27:00] He gave the user and engagement figures and said thousands of short games are published daily; monetization remains undecided.
+
+<!-- episode:a2112698054af49e147c -->
+## 2026-12-10 - [How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI](https://www.youtube.com/watch?v=NDv2pe5dN9w)
+
+- **Wu attributes Citi's reported 30% reduction in outsourcing spend during 2026 partly to bringing software projects in house with Devin.** [05:25] He cited Jane Fraser's earnings-call statement and said internal teams are taking on more projects; the interview does not isolate Devin's contribution to the reduction.
+- **Wu expects easier AI-assisted migration to erode incumbent software switching costs more readily than it makes large mature products economical to rebuild in house.** [08:10] He contrasted millions of engineer-hours embedded in mature products with lower migration friction and stronger pricing pressure.
+- **Wu estimates most organizations are using AI on fewer than 10% of applicable problems; he says proving completed outcomes matters more than token consumption.** [26:40] He framed the percentage as an estimate and emphasized measuring the value of work completed rather than tokens spent.
