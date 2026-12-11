@@ -1,0 +1,73 @@
+{
+  "changed_views": [
+    "Lovable positions itself as a software and business operating stack rather than only a website generator.",
+    "Application-layer model routing and output-sensitive pricing can protect margin without requiring a proprietary frontier model."
+  ],
+  "entities": [
+    "Lovable",
+    "Fabian Hedin",
+    "Postgres",
+    "Vite",
+    "OpenAI",
+    "Anthropic"
+  ],
+  "follow_ups": [
+    "Verify the hosts' $600 million annualized revenue and $13 billion valuation claims with company or financing records.",
+    "Measure Lovable's cloud and business service attach rates and gross margins.",
+    "Review the Rust Vite fork's benchmarks and maintenance cost against upstream releases."
+  ],
+  "relevance_score": 5,
+  "signals": [
+    {
+      "category": "applications_business_models",
+      "claim": "Hedin says Lovable now bundles backend compute, Postgres, model inference, email, payments, analytics and A/B testing around generated software, and is building marketing, support, incorporation and banking workflows.",
+      "confidence": "high",
+      "evidence": "He described removing sign-ups and API-key setup across many separate services and said incorporation, bank accounts and agent payment cards are being worked on, not already delivered.",
+      "kind": "observation",
+      "timestamp": "00:07:39"
+    },
+    {
+      "category": "companies_capital_allocation",
+      "claim": "Hedin says Lovable replaced its one-credit-per-message pricing after verbose new models hurt gross margin; pricing now reflects output-token use.",
+      "confidence": "high",
+      "evidence": "He said deploying the best model sometimes lost the company substantial money under flat per-message credits, prompting the change.",
+      "kind": "observation",
+      "timestamp": "00:21:59"
+    },
+    {
+      "category": "frontier_labs_models",
+      "claim": "Hedin says Lovable uses its own router and fine-tuned open models for simple edits, escalating uncertain requests to stronger models.",
+      "confidence": "high",
+      "evidence": "He used a button-color change as an example of a task routed to a smaller, faster model and said quality remains the priority when routing is uncertain.",
+      "kind": "observation",
+      "timestamp": "00:27:14"
+    },
+    {
+      "category": "agents_developer_tools",
+      "claim": "Hedin says Lovable can fork agent computers and run roughly 100 agents on candidate solutions, but useful parallelism depends on measurable checks beyond compilation.",
+      "confidence": "high",
+      "evidence": "He distinguished build and type errors from harder business outcomes such as user value and payments when explaining multi-agent scaling.",
+      "kind": "observation",
+      "timestamp": "00:11:05"
+    },
+    {
+      "category": "agents_developer_tools",
+      "claim": "A Lovable engineer produced a Rust rewrite of Vite for Lovable's workload in about a week, according to Hedin, because small per-instance memory savings matter at high scale.",
+      "confidence": "medium",
+      "evidence": "He linked the rewrite to multiplying a few hundred megabytes across very large daily usage and said continuing optimization followed the initial week.",
+      "kind": "observation",
+      "timestamp": "00:30:33"
+    },
+    {
+      "category": "agents_developer_tools",
+      "claim": "Hedin says Lovable has removed some model-specific harness complexity so it can adapt quickly as model families change.",
+      "confidence": "high",
+      "evidence": "He said optimization for one model can become obsolete with the next release and described extensive evaluations and A/B tests for incoming models.",
+      "kind": "observation",
+      "timestamp": "00:22:51"
+    }
+  ],
+  "skip_reason": "",
+  "summary": "Lovable cofounder and CTO Fabian Hedin described the product's move from code generation into hosting, databases, payments, analytics and business operations, plus the agent infrastructure and pricing needed to serve nontechnical builders. The hosts stated company valuation and revenue figures, which Hedin did not confirm in the interview.",
+  "why_it_matters": "Lovable's claimed moat rests partly on the surrounding cloud and business workflow, while its routing and token-based pricing show how an application provider manages volatile model costs."
+}

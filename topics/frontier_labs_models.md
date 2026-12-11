@@ -808,3 +808,13 @@ Frontier labs, model capabilities, training methods, scaling, and model economic
 ## 2026-12-10 - [Can AI Break Encryption? Software Factories & Self-Writing Code | Matan Grinberg (Factory)](https://podcasters.spotify.com/pod/show/firstmark/episodes/Can-AI-Break-Encryption--Software-Factories--Self-Writing-Code--Matan-Grinberg-Factory-e3tuaht)
 
 - **Grinberg says open models now carry more than half of tokens at many Factory customers, while their dollar share is lower because those tokens are cheaper.** [49:05] He said the share has not reached his earlier 90% prediction, but exceeds 50% at many customers, and explicitly separated token from spending share.
+
+<!-- episode:29e942d2b77be78ae524 -->
+## 2026-12-10 - [Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special](https://latent.space/p/lovable)
+
+- **Hedin says Lovable uses its own router and fine-tuned open models for simple edits, escalating uncertain requests to stronger models.** [00:27:14] He used a button-color change as an example of a task routed to a smaller, faster model and said quality remains the priority when routing is uncertain.
+
+<!-- episode:419821566bcc670c3271 -->
+## 2026-12-10 - [AI:AM: Make Me a Million? Frontier Models ≤10²⁶, Leopold's Black Hole & the Rise of Open-Ended AI](https://www.cognitiverevolution.ai/ai-am-make-me-a-million-frontier-models-1026-leopold-s-black-hole-the-rise-of-open-ended-ai/)
+
+- **Host Nathan Labenz reports Anthropic cofounder Sam McCandlish said most Claude models released in 2026, including frontier models, used less than 10^26 FLOPs for their final pretraining and reinforcement-learning runs.** [06:42] The episode relays McCandlish's reported disclosure; the hosts stress that this omits broader research, data preparation and possible distillation compute.

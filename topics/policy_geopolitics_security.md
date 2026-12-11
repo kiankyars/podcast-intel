@@ -645,3 +645,8 @@ Export controls, national competition, regulation, defense, safety, and security
 
 - **Grinberg advocates staged frontier-model releases with advance red-teaming and remediation for critical infrastructure when new models expose vulnerabilities.** [11:30] He said banks may be unable to rewrite critical systems in days and proposed private pre-release testing, while acknowledging access and leakage policy problems.
 - **Grinberg urges faster post-quantum migration cycles but says his understanding is that current RSA systems are not suddenly broken; his cited mathematical and government developments need independent confirmation.** [02:30] He characterized the issue as a matter of months rather than weeks, and described Factory's migration skill as scanning cryptographic uses and proposing code changes.
+
+<!-- episode:419821566bcc670c3271 -->
+## 2026-12-10 - [AI:AM: Make Me a Million? Frontier Models ≤10²⁶, Leopold's Black Hole & the Rise of Open-Ended AI](https://www.cognitiverevolution.ai/ai-am-make-me-a-million-frontier-models-1026-leopold-s-black-hole-the-rise-of-open-ended-ai/)
+
+- **Labenz relays researcher Lennart Heim's estimate that a 10^26-FLOP run costs about $130 million at rental prices and that China's existing compute could perform about 900 such runs annually; this is a secondary estimate, not a measured training tally.** [08:46] The host gave the cost, an 8,000-B200-for-three-months equivalent and the annual-capacity estimate while discussing export controls.

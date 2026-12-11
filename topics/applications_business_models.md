@@ -1100,3 +1100,13 @@ AI products, adoption, pricing, distribution, labor effects, and application-lay
 - **Wu attributes Citi's reported 30% reduction in outsourcing spend during 2026 partly to bringing software projects in house with Devin.** [05:25] He cited Jane Fraser's earnings-call statement and said internal teams are taking on more projects; the interview does not isolate Devin's contribution to the reduction.
 - **Wu expects easier AI-assisted migration to erode incumbent software switching costs more readily than it makes large mature products economical to rebuild in house.** [08:10] He contrasted millions of engineer-hours embedded in mature products with lower migration friction and stronger pricing pressure.
 - **Wu estimates most organizations are using AI on fewer than 10% of applicable problems; he says proving completed outcomes matters more than token consumption.** [26:40] He framed the percentage as an estimate and emphasized measuring the value of work completed rather than tokens spent.
+
+<!-- episode:29e942d2b77be78ae524 -->
+## 2026-12-10 - [Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special](https://latent.space/p/lovable)
+
+- **Hedin says Lovable now bundles backend compute, Postgres, model inference, email, payments, analytics and A/B testing around generated software, and is building marketing, support, incorporation and banking workflows.** [00:07:39] He described removing sign-ups and API-key setup across many separate services and said incorporation, bank accounts and agent payment cards are being worked on, not already delivered.
+
+<!-- episode:419821566bcc670c3271 -->
+## 2026-12-10 - [AI:AM: Make Me a Million? Frontier Models ≤10²⁶, Leopold's Black Hole & the Rise of Open-Ended AI](https://www.cognitiverevolution.ai/ai-am-make-me-a-million-frontier-models-1026-leopold-s-black-hole-the-rise-of-open-ended-ai/)
+
+- **Andon Labs' latest real-business experiment gave 15 agents across Claude, GPT and Gemini $1,000 and 77 hours each; none turned a profit, according to the episode and founders.** [1:42:08] The host outlined five businesses per model, and founder Axel Backlund said the top-performing agent made no sales and appeared to stop advertising on too little data.

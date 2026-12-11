@@ -1133,3 +1133,15 @@ Agents, coding systems, developer tools, evals, harnesses, and real-world deploy
 - **Grinberg says Factory routes coding and remediation work across models by task, language, codebase size, and context; he claims some security remediation costs about one tenth of competitors' costs.** [29:20] He named cyber remediation as a current enterprise entry point and explained the routing inputs; the cost comparison was not accompanied by a published case study.
 - **Grinberg argues enterprise coding-agent ROI is constrained more by missing organizational context, review, and validation than by base-model capability.** [37:00] He described more generated pull requests without commensurate completed work and recommended codifying standards in tests, linters, and CI to avoid repeated review and context load.
 - **Factory's long-running Missions can work for weeks, and Grinberg says Workstreams extend the design to continuously running, shared work that scales agent count dynamically.** [38:00] He distinguished a bounded multi-week Mission from a Workstream that may continue indefinitely and said broader release of Workstreams was forthcoming.
+
+<!-- episode:29e942d2b77be78ae524 -->
+## 2026-12-10 - [Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special](https://latent.space/p/lovable)
+
+- **Hedin says Lovable can fork agent computers and run roughly 100 agents on candidate solutions, but useful parallelism depends on measurable checks beyond compilation.** [00:11:05] He distinguished build and type errors from harder business outcomes such as user value and payments when explaining multi-agent scaling.
+- **A Lovable engineer produced a Rust rewrite of Vite for Lovable's workload in about a week, according to Hedin, because small per-instance memory savings matter at high scale.** [00:30:33] He linked the rewrite to multiplying a few hundred megabytes across very large daily usage and said continuing optimization followed the initial week.
+- **Hedin says Lovable has removed some model-specific harness complexity so it can adapt quickly as model families change.** [00:22:51] He said optimization for one model can become obsolete with the next release and described extensive evaluations and A/B tests for incoming models.
+
+<!-- episode:419821566bcc670c3271 -->
+## 2026-12-10 - [AI:AM: Make Me a Million? Frontier Models ≤10²⁶, Leopold's Black Hole & the Rise of Open-Ended AI](https://www.cognitiverevolution.ai/ai-am-make-me-a-million-frontier-models-1026-leopold-s-black-hole-the-rise-of-open-ended-ai/)
+
+- **Raindrop's Ben Hylak argues that some agent failures originate in tool permissions and agent-written prompts rather than model behavior alone.** [37:41] He described developers delegating prompt and skill creation to agents and used a password-reset tool with an arbitrary email argument as an example of a design flaw.

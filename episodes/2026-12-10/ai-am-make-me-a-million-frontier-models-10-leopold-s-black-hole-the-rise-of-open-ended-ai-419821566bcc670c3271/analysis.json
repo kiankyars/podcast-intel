@@ -1,0 +1,70 @@
+{
+  "changed_views": [
+    "The reported compute for released models may be materially below total frontier-lab research compute.",
+    "Current agent capability has not yet translated into profit in Andon Labs' small real-business trial."
+  ],
+  "entities": [
+    "Anthropic",
+    "Sam McCandlish",
+    "Lennart Heim",
+    "Andon Labs",
+    "Claude",
+    "GPT",
+    "Gemini",
+    "Raindrop",
+    "Ben Hylak",
+    "Nathan Labenz",
+    "Prakash Narayanan"
+  ],
+  "follow_ups": [
+    "Locate McCandlish's original disclosure and Heim's calculations before using either as a policy baseline.",
+    "Review Andon Labs' full benchmark design, business selection and profit accounting.",
+    "Check primary documentation for the agent tool-permission incident described by Hylak."
+  ],
+  "relevance_score": 4,
+  "signals": [
+    {
+      "category": "frontier_labs_models",
+      "claim": "Host Nathan Labenz reports Anthropic cofounder Sam McCandlish said most Claude models released in 2026, including frontier models, used less than 10^26 FLOPs for their final pretraining and reinforcement-learning runs.",
+      "confidence": "medium",
+      "evidence": "The episode relays McCandlish's reported disclosure; the hosts stress that this omits broader research, data preparation and possible distillation compute.",
+      "kind": "observation",
+      "timestamp": "06:42"
+    },
+    {
+      "category": "policy_geopolitics_security",
+      "claim": "Labenz relays researcher Lennart Heim's estimate that a 10^26-FLOP run costs about $130 million at rental prices and that China's existing compute could perform about 900 such runs annually; this is a secondary estimate, not a measured training tally.",
+      "confidence": "medium",
+      "evidence": "The host gave the cost, an 8,000-B200-for-three-months equivalent and the annual-capacity estimate while discussing export controls.",
+      "kind": "inference",
+      "timestamp": "08:46"
+    },
+    {
+      "category": "applications_business_models",
+      "claim": "Andon Labs' latest real-business experiment gave 15 agents across Claude, GPT and Gemini $1,000 and 77 hours each; none turned a profit, according to the episode and founders.",
+      "confidence": "medium",
+      "evidence": "The host outlined five businesses per model, and founder Axel Backlund said the top-performing agent made no sales and appeared to stop advertising on too little data.",
+      "kind": "observation",
+      "timestamp": "1:42:08"
+    },
+    {
+      "category": "agents_developer_tools",
+      "claim": "Raindrop's Ben Hylak argues that some agent failures originate in tool permissions and agent-written prompts rather than model behavior alone.",
+      "confidence": "medium",
+      "evidence": "He described developers delegating prompt and skill creation to agents and used a password-reset tool with an arbitrary email argument as an example of a design flaw.",
+      "kind": "opinion",
+      "timestamp": "37:41"
+    },
+    {
+      "category": "companies_capital_allocation",
+      "claim": "The hosts debate whether frontier labs will capture most downstream AI value; Prakash Narayanan argues supply, demand and distribution can leave substantial economics with application companies.",
+      "confidence": "medium",
+      "evidence": "Their discussion contrasts Labenz's scenario of labs absorbing drug and software value with Narayanan's argument that companies can buy intelligence and still differentiate products.",
+      "kind": "opinion",
+      "timestamp": "1:10:00"
+    }
+  ],
+  "skip_reason": "",
+  "summary": "This edited highlights episode combines host analysis with excerpts from several interviews. Its strongest reported data points concern frontier-model training compute and autonomous-business experiments; agent-design discussion provides a concrete security mechanism. The automatic transcript contains apparent speaker-label errors, so claims are attributed conservatively.",
+  "why_it_matters": "A lower reported final-run compute threshold would change governance and export-control assumptions, while failed real-business trials constrain near-term claims that agents can autonomously run profitable companies."
+}

@@ -69,7 +69,7 @@
     },
     "051899097200feb616a8": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-10T19:09:57.619397+00:00"
+      "updated_at": "2026-12-11T16:56:27.311816+00:00"
     },
     "05c0879840cb181ce270": {
       "error": "SemiAnalysis Weekly / Ep. 032 - 300 Data Center Bans, 3 Projects Delayed: Moratoriums Explained (Datacenter, Energy) | Maya Barkin, Reyk Kn\u00fchtsen, Jordan Nanos: TranscriptUnavailable: no publisher transcript or YouTube captions found",
@@ -577,11 +577,11 @@
     },
     "175281075341808d6b36": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-10T19:09:57.618444+00:00"
+      "updated_at": "2026-12-11T16:56:27.310812+00:00"
     },
     "17957f26b83b90538284": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-10T19:09:57.626562+00:00"
+      "updated_at": "2026-12-11T16:56:27.319025+00:00"
     },
     "1851d66ec305ecde625f": {
       "analysis_path": "episodes/2026-07-07/jeremy-giffon-the-billion-dollar-pdf-invest-like-the-best-ep-481-1851d66ec305ecde625f/analysis.json",
@@ -1128,6 +1128,23 @@
       "transcript_source_url": "https://colossus.com/episode/how-to-raise-a-few-billion-dollars/",
       "updated_at": "2026-07-15T19:29:17.932856+00:00"
     },
+    "29e942d2b77be78ae524": {
+      "analysis_path": "episodes/2026-12-10/inside-lovable-engineering-the-13b-vibe-coding-machine-a-latent-space-syntax-fm-special-29e942d2b77be78ae524/analysis.json",
+      "error": "",
+      "feed_id": "latent-space",
+      "link": "https://latent.space/p/lovable",
+      "published": "2026-12-10T21:51:50+00:00",
+      "raw_transcript": "episodes/2026-12-10/inside-lovable-engineering-the-13b-vibe-coding-machine-a-latent-space-syntax-fm-special-29e942d2b77be78ae524/transcript.txt",
+      "relevance_score": 5,
+      "request_path": "episodes/2026-12-10/inside-lovable-engineering-the-13b-vibe-coding-machine-a-latent-space-syntax-fm-special-29e942d2b77be78ae524/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-10/inside-lovable-engineering-the-13b-vibe-coding-machine-a-latent-space-syntax-fm-special-29e942d2b77be78ae524/summary.md",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine \u2014 A Latent Space \u00d7 Syntax.fm Special",
+      "transcript_path": "episodes/2026-12-10/inside-lovable-engineering-the-13b-vibe-coding-machine-a-latent-space-syntax-fm-special-29e942d2b77be78ae524/transcript.md",
+      "transcript_source": "publisher_transcript",
+      "transcript_source_url": "https://rss.beehiiv.com/podcasts/transcriptions/01a26195-7b62-7fe4-a5bd-c036bdddd958.vtt",
+      "updated_at": "2026-12-11T16:58:23.160798+00:00"
+    },
     "2a381cd0d6f39b8d9956": {
       "status": "metadata_skipped",
       "updated_at": "2026-09-29T16:15:30.024403+00:00"
@@ -1408,7 +1425,7 @@
     },
     "35fd08da6de8b031c402": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-10T19:09:57.614678+00:00"
+      "updated_at": "2026-12-11T16:56:27.307463+00:00"
     },
     "36808c38af33bbb74359": {
       "status": "metadata_skipped",
@@ -1430,6 +1447,11 @@
       "transcript_source": "episode_page_transcript",
       "transcript_source_url": "https://www.cognitiverevolution.ai/ai-am-highlights-exploring-the-j-space-ai-superforecasters-sambanova-s-chips-ltx-video-gen/",
       "updated_at": "2026-07-13T09:23:36.149706+00:00"
+    },
+    "3816d727a6d49c3db67a": {
+      "error": "TBPN / Market Nukes (Again), Jensen's BACK (in Congress), The $55 Lobster Salad Controversy | Matt Friend, Gabe Stengel, Caitlin Donovan, Sassine Ghazi, Will Bryk, Bobby Goodlatte, Eddie Chang: TranscriptUnavailable: no publisher transcript or YouTube captions found",
+      "status": "transcript_error",
+      "updated_at": "2026-12-11T16:56:31.860459+00:00"
     },
     "38ba11491d38a03b8110": {
       "analysis_path": "episodes/2026-09-11/ai-researchers-debate-how-close-we-are-to-recursive-self-improvement-38ba11491d38a03b8110/analysis.json",
@@ -1540,7 +1562,7 @@
     },
     "3b33243b0fba663dd495": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-10T19:09:57.625402+00:00"
+      "updated_at": "2026-12-11T16:56:27.318077+00:00"
     },
     "3cb0cb256e144a024dd6": {
       "analysis_path": "episodes/2026-07-09/meta-releases-muse-1-1-gpt-5-6-sol-reactions-new-robot-hand-alert-eric-seufert-bernt-b-rni-3cb0cb256e144a024dd6/analysis.json",
@@ -1685,6 +1707,23 @@
       "transcript_source": "episode_page_transcript",
       "transcript_source_url": "https://www.latent.space/p/radical-ai",
       "updated_at": "2026-06-18T15:04:58.889231+00:00"
+    },
+    "419821566bcc670c3271": {
+      "analysis_path": "episodes/2026-12-10/ai-am-make-me-a-million-frontier-models-10-leopold-s-black-hole-the-rise-of-open-ended-ai-419821566bcc670c3271/analysis.json",
+      "error": "",
+      "feed_id": "cognitive-revolution",
+      "link": "https://www.cognitiverevolution.ai/ai-am-make-me-a-million-frontier-models-1026-leopold-s-black-hole-the-rise-of-open-ended-ai/",
+      "published": "2026-12-10T22:05:32+00:00",
+      "raw_transcript": "episodes/2026-12-10/ai-am-make-me-a-million-frontier-models-10-leopold-s-black-hole-the-rise-of-open-ended-ai-419821566bcc670c3271/transcript.txt",
+      "relevance_score": 4,
+      "request_path": "episodes/2026-12-10/ai-am-make-me-a-million-frontier-models-10-leopold-s-black-hole-the-rise-of-open-ended-ai-419821566bcc670c3271/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-10/ai-am-make-me-a-million-frontier-models-10-leopold-s-black-hole-the-rise-of-open-ended-ai-419821566bcc670c3271/summary.md",
+      "title": "AI:AM: Make Me a Million? Frontier Models \u226410\u00b2\u2076, Leopold's Black Hole & the Rise of Open-Ended AI",
+      "transcript_path": "episodes/2026-12-10/ai-am-make-me-a-million-frontier-models-10-leopold-s-black-hole-the-rise-of-open-ended-ai-419821566bcc670c3271/transcript.md",
+      "transcript_source": "episode_page_transcript",
+      "transcript_source_url": "https://www.cognitiverevolution.ai/ai-am-make-me-a-million-frontier-models-1026-leopold-s-black-hole-the-rise-of-open-ended-ai/",
+      "updated_at": "2026-12-11T16:58:23.165405+00:00"
     },
     "41c79f865a6221e78dec": {
       "analysis_path": "episodes/2026-08-11/ryan-greenblatt-what-happens-once-ai-can-automate-ai-research-41c79f865a6221e78dec/analysis.json",
@@ -2317,7 +2356,7 @@
     },
     "5a2aed3a5be333dbdaca": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-10T19:09:57.621490+00:00"
+      "updated_at": "2026-12-11T16:56:27.313987+00:00"
     },
     "5ab5d5451ae57abad1ef": {
       "analysis_path": "episodes/2026-08-10/lindy-teammate-flo-crivello-on-multiplayer-agents-memory-why-he-d-ban-the-chinese-models-h-5ab5d5451ae57abad1ef/analysis.json",
@@ -2409,7 +2448,7 @@
     },
     "5d90a6f6975766821f05": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-10T19:09:57.623413+00:00"
+      "updated_at": "2026-12-11T16:56:27.315837+00:00"
     },
     "5da7a692d9e16483b618": {
       "analysis_path": "episodes/2026-09-03/model-mayhem-nvidia-x-hugging-face-deal-gpt-6-astra-pablo-torre-mohit-aron-akshay-narisett-5da7a692d9e16483b618/analysis.json",
@@ -3049,7 +3088,7 @@
     },
     "78034b7e5b5ee265b2d1": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-10T19:09:57.624430+00:00"
+      "updated_at": "2026-12-11T16:56:27.317168+00:00"
     },
     "780e4321f53f8b9011ff": {
       "analysis_path": "episodes/2026-07-08/why-ai-infrastructure-must-evolve-for-agent-experience-akshat-bubna-modal-cto-780e4321f53f8b9011ff/analysis.json",
@@ -3970,7 +4009,7 @@
     },
     "a0fb9b35ba159fb07115": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-10T19:09:57.616482+00:00"
+      "updated_at": "2026-12-11T16:56:27.308819+00:00"
     },
     "a18c11e4c6f8d808e927": {
       "analysis_path": "episodes/2026-06-21/building-the-most-ai-pilled-engineering-team-in-the-world-fiona-fung-manager-of-the-claude-a18c11e4c6f8d808e927/analysis.json",
@@ -4441,6 +4480,10 @@
       "transcript_source_url": "https://www.youtube.com/watch?v=eS7qQ3WJSrw",
       "updated_at": "2026-10-19T07:17:00.108108+00:00"
     },
+    "af6d7545386cdb7c5df5": {
+      "status": "metadata_skipped",
+      "updated_at": "2026-12-11T16:56:27.305671+00:00"
+    },
     "af9b59b0e2625ae59ee4": {
       "analysis_path": "episodes/2026-10-02/ep-034-engrams-how-deepseek-offloads-kv-cache-to-dram-and-ssd-core-research-jordan-nanos-c-af9b59b0e2625ae59ee4/analysis.json",
       "error": "",
@@ -4708,7 +4751,7 @@
     },
     "bfc33c606e49d721bdd3": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-10T19:09:57.622469+00:00"
+      "updated_at": "2026-12-11T16:56:27.314928+00:00"
     },
     "c003c4781f387501e24c": {
       "status": "metadata_skipped",
@@ -5309,7 +5352,7 @@
     },
     "d5c79b5794f5d515abc2": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-10T19:09:57.620522+00:00"
+      "updated_at": "2026-12-11T16:56:27.313042+00:00"
     },
     "d61e918cb65d3981a721": {
       "analysis_path": "episodes/2026-11-10/the-neuron-basis-goodfire-s-curt-tigges-on-agentic-interp-monosemanticity-reverse-engineer-d61e918cb65d3981a721/analysis.json",
@@ -5738,7 +5781,7 @@
     },
     "e5d47d1cfa1fcaff1e6d": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-10T19:09:57.617496+00:00"
+      "updated_at": "2026-12-11T16:56:27.309872+00:00"
     },
     "e64148a744e2b5227ca9": {
       "analysis_path": "episodes/2026-07-20/tyler-cowen-doesn-t-think-america-should-ban-chinese-ai-models-e64148a744e2b5227ca9/analysis.json",
