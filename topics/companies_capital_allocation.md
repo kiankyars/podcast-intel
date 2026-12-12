@@ -926,3 +926,8 @@ Company strategy, unit economics, incentives, compensation, financing, and inves
 ## 2026-12-10 - [AI:AM: Make Me a Million? Frontier Models ≤10²⁶, Leopold's Black Hole & the Rise of Open-Ended AI](https://www.cognitiverevolution.ai/ai-am-make-me-a-million-frontier-models-1026-leopold-s-black-hole-the-rise-of-open-ended-ai/)
 
 - **The hosts debate whether frontier labs will capture most downstream AI value; Prakash Narayanan argues supply, demand and distribution can leave substantial economics with application companies.** [1:10:00] Their discussion contrasts Labenz's scenario of labs absorbing drug and software value with Narayanan's argument that companies can buy intelligence and still differentiate products.
+
+<!-- episode:827ecac9eb75aa0c3f8c -->
+## 2026-12-11 - [Astra 6.3 Launch, Instinct vs Meta, Jared Sleeper's 2027 Outlook | Soren Monroe-Anderson & Jeff Miller, Jed Rosenzweig, Jared Sleeper, David Tearse, Michael Martocci](https://share.transistor.fm/s/f3a21916)
+
+- **Sleeper argues persistent proactive agents could create a new token-spend driver, but says enterprise deployment of that pattern has not yet taken off.** [01:21:00] He described frequent mailbox and context checks as computationally expensive and distinguished consumer experiments from enterprise adoption.

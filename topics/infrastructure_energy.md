@@ -362,3 +362,9 @@ Data centers, power, cooling, networking, capital expenditure, and physical cons
 ## 2026-12-09 - [War on Cloudflare, Apollo Elevates John Zito, Perfect Sparks AI Media Debate | RJ Scaringe & Dara Khosrowshahi, Rick Wilmer, Kristen Michal, Amir Sadeghian, Pejman Nozad](https://share.transistor.fm/s/001b291a)
 
 - **ChargePoint CEO Rick Wilmer says vehicle batteries, rather than currently available chargers, now limit some fast-charging speeds; a test vehicle reached 20% to 80% charge in 11 minutes at 600 kW.** [01:10:00] He reported the unnamed non-Chinese test vehicle and said grid access and permitting still slow large charging sites.
+
+<!-- episode:827ecac9eb75aa0c3f8c -->
+## 2026-12-11 - [Astra 6.3 Launch, Instinct vs Meta, Jared Sleeper's 2027 Outlook | Soren Monroe-Anderson & Jeff Miller, Jed Rosenzweig, Jared Sleeper, David Tearse, Michael Martocci](https://share.transistor.fm/s/f3a21916)
+
+- **Carrman Industries CEO David Tearse says the company has nearly 3 GW of customer demand and is building a Torrance factory designed for 2 GW of annual cooling-and-power-system output, with first deployments planned for summer 2027.** [01:28:00] He described the factory as under construction, distinguished customer demand from deployed capacity, and gave the initial shipment timing.
+- **Tearse says Carrman's CO2-based cooling design reduces the mechanical-yard footprint by about 80% and uses no cooling water; he argues lower noise and faster local approval may matter more than small equipment-cost differences.** [01:29:00] He connected refrigerant choice, larger slower fans, water consumption, and community acceptance, and said total installed cost is below incumbent solutions.

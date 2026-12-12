@@ -1145,3 +1145,9 @@ Agents, coding systems, developer tools, evals, harnesses, and real-world deploy
 ## 2026-12-10 - [AI:AM: Make Me a Million? Frontier Models ≤10²⁶, Leopold's Black Hole & the Rise of Open-Ended AI](https://www.cognitiverevolution.ai/ai-am-make-me-a-million-frontier-models-1026-leopold-s-black-hole-the-rise-of-open-ended-ai/)
 
 - **Raindrop's Ben Hylak argues that some agent failures originate in tool permissions and agent-written prompts rather than model behavior alone.** [37:41] He described developers delegating prompt and skill creation to agents and used a password-reset tool with an arbitrary email argument as an example of a design flaw.
+
+<!-- episode:827ecac9eb75aa0c3f8c -->
+## 2026-12-11 - [Astra 6.3 Launch, Instinct vs Meta, Jared Sleeper's 2027 Outlook | Soren Monroe-Anderson & Jeff Miller, Jed Rosenzweig, Jared Sleeper, David Tearse, Michael Martocci](https://share.transistor.fm/s/f3a21916)
+
+- **Avenir partner Jared Sleeper says an enterprise-buyer survey found respondents planning to direct roughly 80% of their current AI-for-code budgets to rewriting and remediating older applications over the next year.** [01:16:00] Sleeper cited the survey while arguing that security teams can accelerate purchases from existing coding-agent vendors; the interview did not give sample size or methods.
+- **Neros representatives say a standardized autonomous-drone race ended with a 15-millisecond winning margin; the winning electrical-engineering team used coding agents and reinforcement learning while competing on identical hardware.** [00:36:00] They said the contest began with about 3,000 registered teams and restricted participants to a Jetson payload, one forward camera, and an unchanged flight controller.

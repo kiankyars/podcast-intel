@@ -1110,3 +1110,8 @@ AI products, adoption, pricing, distribution, labor effects, and application-lay
 ## 2026-12-10 - [AI:AM: Make Me a Million? Frontier Models ≤10²⁶, Leopold's Black Hole & the Rise of Open-Ended AI](https://www.cognitiverevolution.ai/ai-am-make-me-a-million-frontier-models-1026-leopold-s-black-hole-the-rise-of-open-ended-ai/)
 
 - **Andon Labs' latest real-business experiment gave 15 agents across Claude, GPT and Gemini $1,000 and 77 hours each; none turned a profit, according to the episode and founders.** [1:42:08] The host outlined five businesses per model, and founder Axel Backlund said the top-performing agent made no sales and appeared to stop advertising on too little data.
+
+<!-- episode:827ecac9eb75aa0c3f8c -->
+## 2026-12-11 - [Astra 6.3 Launch, Instinct vs Meta, Jared Sleeper's 2027 Outlook | Soren Monroe-Anderson & Jeff Miller, Jed Rosenzweig, Jared Sleeper, David Tearse, Michael Martocci](https://share.transistor.fm/s/f3a21916)
+
+- **Sleeper expects AI for research and development to become a major frontier-model market because chip design and other simulated domains provide fast feedback, while clinical biology has slower physical and regulatory loops.** [01:09:00] He described some deep-tech startups spending heavily on tokens relative to labor and contrasted chip simulators with trial recruitment in biopharma.
