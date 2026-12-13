@@ -69,7 +69,7 @@
     },
     "051899097200feb616a8": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-12T17:04:19.573577+00:00"
+      "updated_at": "2026-12-13T17:04:10.391296+00:00"
     },
     "05c0879840cb181ce270": {
       "error": "SemiAnalysis Weekly / Ep. 032 - 300 Data Center Bans, 3 Projects Delayed: Moratoriums Explained (Datacenter, Energy) | Maya Barkin, Reyk Kn\u00fchtsen, Jordan Nanos: TranscriptUnavailable: no publisher transcript or YouTube captions found",
@@ -577,7 +577,7 @@
     },
     "175281075341808d6b36": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-12T17:04:19.572664+00:00"
+      "updated_at": "2026-12-13T17:04:10.390350+00:00"
     },
     "17957f26b83b90538284": {
       "status": "metadata_skipped",
@@ -1353,7 +1353,7 @@
     },
     "333a5f7d5ae8a67c9ff2": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-12T17:04:19.566988+00:00"
+      "updated_at": "2026-12-13T17:04:10.384907+00:00"
     },
     "3375dd124f57fef8e3f1": {
       "analysis_path": "episodes/2026-11-06/ramtin-naimi-the-state-of-venture-invest-like-the-best-ep-499-3375dd124f57fef8e3f1/analysis.json",
@@ -1429,7 +1429,7 @@
     },
     "35fd08da6de8b031c402": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-12T17:04:19.569927+00:00"
+      "updated_at": "2026-12-13T17:04:10.387519+00:00"
     },
     "36808c38af33bbb74359": {
       "status": "metadata_skipped",
@@ -1566,7 +1566,7 @@
     },
     "3b33243b0fba663dd495": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-12T17:04:19.579014+00:00"
+      "updated_at": "2026-12-13T17:04:10.397048+00:00"
     },
     "3cb0cb256e144a024dd6": {
       "analysis_path": "episodes/2026-07-09/meta-releases-muse-1-1-gpt-5-6-sol-reactions-new-robot-hand-alert-eric-seufert-bernt-b-rni-3cb0cb256e144a024dd6/analysis.json",
@@ -2360,7 +2360,7 @@
     },
     "5a2aed3a5be333dbdaca": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-12T17:04:19.575397+00:00"
+      "updated_at": "2026-12-13T17:04:10.393180+00:00"
     },
     "5ab5d5451ae57abad1ef": {
       "analysis_path": "episodes/2026-08-10/lindy-teammate-flo-crivello-on-multiplayer-agents-memory-why-he-d-ban-the-chinese-models-h-5ab5d5451ae57abad1ef/analysis.json",
@@ -2446,13 +2446,30 @@
       "transcript_source_url": "https://www.cognitiverevolution.ai/nested-learning-ali-behrouz-on-the-quest-for-continual-learning-illusion-of-ai-architectures/",
       "updated_at": "2026-06-11T16:06:42.803931+00:00"
     },
+    "5d2a7578899ab32dcf0d": {
+      "analysis_path": "episodes/2026-12-13/a-grounding-conversation-on-what-ai-is-not-changing-jeff-patton-5d2a7578899ab32dcf0d/analysis.json",
+      "error": "",
+      "feed_id": "lennys-podcast",
+      "link": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+      "published": "2026-12-13T13:31:59+00:00",
+      "raw_transcript": "episodes/2026-12-13/a-grounding-conversation-on-what-ai-is-not-changing-jeff-patton-5d2a7578899ab32dcf0d/transcript.txt",
+      "relevance_score": 2,
+      "request_path": "episodes/2026-12-13/a-grounding-conversation-on-what-ai-is-not-changing-jeff-patton-5d2a7578899ab32dcf0d/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-13/a-grounding-conversation-on-what-ai-is-not-changing-jeff-patton-5d2a7578899ab32dcf0d/summary.md",
+      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+      "transcript_path": "episodes/2026-12-13/a-grounding-conversation-on-what-ai-is-not-changing-jeff-patton-5d2a7578899ab32dcf0d/transcript.md",
+      "transcript_source": "publisher_transcript",
+      "transcript_source_url": "https://api.substack.com/feed/podcast/transcript/227884920/86660f3d370e7cae9595d0a60f1b5273.vtt",
+      "updated_at": "2026-12-13T17:04:54.886969+00:00"
+    },
     "5d2f458e548558059852": {
       "status": "metadata_skipped",
       "updated_at": "2026-08-25T16:42:41.708593+00:00"
     },
     "5d90a6f6975766821f05": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-12T17:04:19.577202+00:00"
+      "updated_at": "2026-12-13T17:04:10.395172+00:00"
     },
     "5da7a692d9e16483b618": {
       "analysis_path": "episodes/2026-09-03/model-mayhem-nvidia-x-hugging-face-deal-gpt-6-astra-pablo-torre-mohit-aron-akshay-narisett-5da7a692d9e16483b618/analysis.json",
@@ -3092,7 +3109,7 @@
     },
     "78034b7e5b5ee265b2d1": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-12T17:04:19.578100+00:00"
+      "updated_at": "2026-12-13T17:04:10.396119+00:00"
     },
     "780e4321f53f8b9011ff": {
       "analysis_path": "episodes/2026-07-08/why-ai-infrastructure-must-evolve-for-agent-experience-akshat-bubna-modal-cto-780e4321f53f8b9011ff/analysis.json",
@@ -4030,7 +4047,7 @@
     },
     "a0fb9b35ba159fb07115": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-12T17:04:19.570853+00:00"
+      "updated_at": "2026-12-13T17:04:10.388485+00:00"
     },
     "a18c11e4c6f8d808e927": {
       "analysis_path": "episodes/2026-06-21/building-the-most-ai-pilled-engineering-team-in-the-world-fiona-fung-manager-of-the-claude-a18c11e4c6f8d808e927/analysis.json",
@@ -4503,7 +4520,7 @@
     },
     "af6d7545386cdb7c5df5": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-12T17:04:19.568970+00:00"
+      "updated_at": "2026-12-13T17:04:10.386505+00:00"
     },
     "af9b59b0e2625ae59ee4": {
       "analysis_path": "episodes/2026-10-02/ep-034-engrams-how-deepseek-offloads-kv-cache-to-dram-and-ssd-core-research-jordan-nanos-c-af9b59b0e2625ae59ee4/analysis.json",
@@ -4772,7 +4789,7 @@
     },
     "bfc33c606e49d721bdd3": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-12T17:04:19.576303+00:00"
+      "updated_at": "2026-12-13T17:04:10.394184+00:00"
     },
     "c003c4781f387501e24c": {
       "status": "metadata_skipped",
@@ -5373,7 +5390,7 @@
     },
     "d5c79b5794f5d515abc2": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-12T17:04:19.574496+00:00"
+      "updated_at": "2026-12-13T17:04:10.392233+00:00"
     },
     "d61e918cb65d3981a721": {
       "analysis_path": "episodes/2026-11-10/the-neuron-basis-goodfire-s-curt-tigges-on-agentic-interp-monosemanticity-reverse-engineer-d61e918cb65d3981a721/analysis.json",
@@ -5802,7 +5819,7 @@
     },
     "e5d47d1cfa1fcaff1e6d": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-12T17:04:19.571758+00:00"
+      "updated_at": "2026-12-13T17:04:10.389421+00:00"
     },
     "e64148a744e2b5227ca9": {
       "analysis_path": "episodes/2026-07-20/tyler-cowen-doesn-t-think-america-should-ban-chinese-ai-models-e64148a744e2b5227ca9/analysis.json",

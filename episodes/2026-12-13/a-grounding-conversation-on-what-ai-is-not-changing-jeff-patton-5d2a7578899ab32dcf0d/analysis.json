@@ -1,0 +1,13 @@
+{
+  "changed_views": [],
+  "entities": [
+    "Jeff Patton",
+    "Claude"
+  ],
+  "follow_ups": [],
+  "relevance_score": 2,
+  "signals": [],
+  "skip_reason": "Mostly familiar product-management advice. The one concrete AI-assisted launch anecdote is anonymous and lacks outcome metrics or enough context to assess its broader significance.",
+  "summary": "Jeff Patton argues that AI speeds software construction without replacing customer observation, product judgment or validation. He recounts an anonymous 2.65-million-user product whose AI-assisted release customers disliked, but gives no identifiable company, adoption measure or new technical detail.",
+  "why_it_matters": "The episode reinforces a useful product discipline, but it does not establish a new technical, company or investment view with verifiable evidence."
+}
