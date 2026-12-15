@@ -650,3 +650,9 @@ Export controls, national competition, regulation, defense, safety, and security
 ## 2026-12-10 - [AI:AM: Make Me a Million? Frontier Models ≤10²⁶, Leopold's Black Hole & the Rise of Open-Ended AI](https://www.cognitiverevolution.ai/ai-am-make-me-a-million-frontier-models-1026-leopold-s-black-hole-the-rise-of-open-ended-ai/)
 
 - **Labenz relays researcher Lennart Heim's estimate that a 10^26-FLOP run costs about $130 million at rental prices and that China's existing compute could perform about 900 such runs annually; this is a secondary estimate, not a measured training tally.** [08:46] The host gave the cost, an 8,000-B200-for-three-months equivalent and the annual-capacity estimate while discussing export controls.
+
+<!-- episode:ab291153cbdf01b1bed4 -->
+## 2026-12-15 - [Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced - [Invest Like the Best, EP.505]](https://colossus.com/episode/the-price-of-certainty/)
+
+- **Combs argues that outsourcing manufacturing weakened American innovation because companies lost the ability to learn by owning production end to end.** [42:37] He says financial incentives favored easier software-like returns, while domestic capacity in batteries, chips, biopharma and other physical systems eroded. He identifies production knowledge, robotics components and supply chains as linked constraints on rebuilding.
+- **Combs says defense procurement needs cheaper systems produced at far greater volume and speed alongside existing high-end platforms.** [1:14:59] He connects cost-plus incentives and an ossified supply chain to expensive, slow production, then calls for scaled output such as millions of autonomous drones. He says startups could supply both new systems and parts for incumbent primes.
