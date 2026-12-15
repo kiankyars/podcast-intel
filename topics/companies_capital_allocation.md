@@ -931,3 +931,8 @@ Company strategy, unit economics, incentives, compensation, financing, and inves
 ## 2026-12-11 - [Astra 6.3 Launch, Instinct vs Meta, Jared Sleeper's 2027 Outlook | Soren Monroe-Anderson & Jeff Miller, Jed Rosenzweig, Jared Sleeper, David Tearse, Michael Martocci](https://share.transistor.fm/s/f3a21916)
 
 - **Sleeper argues persistent proactive agents could create a new token-spend driver, but says enterprise deployment of that pattern has not yet taken off.** [01:21:00] He described frequent mailbox and context checks as computationally expensive and distinguished consumer experiments from enterprise adoption.
+
+<!-- episode:61d8859a6b6e3bba4ef2 -->
+## 2026-12-15 - [The Zero-Day Close: Rillet's Stephen Hedlund on Agentic ERP, Real-Time Books & Outcome Pricing](https://www.cognitiverevolution.ai/the-zero-day-close-rillet-s-stephen-hedlund-on-agentic-erp-real-time-books-outcome-pricing/)
+
+- **Hedlund says Rillet charges a base platform fee and is testing output-linked pricing, including a possible share of overdue cash recovered by agents, rather than charging a seat for every agent.** [1:02:00] He described collections-based pricing and value saved versus human labor as possibilities under test, not established contract terms.

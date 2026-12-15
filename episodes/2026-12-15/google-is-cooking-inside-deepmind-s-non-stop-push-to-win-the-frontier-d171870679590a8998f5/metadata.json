@@ -1,0 +1,196 @@
+{
+  "audio_url": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/228761237/269a328b5f7dc3a5dd5155cf583cea8f.mp3",
+  "description_html": "<p>Just months ago, much of tech had written Google off in the AI race. Today, Gemini\u2019s Neon is one of the most beloved frontier models on the market\u2014many builders are calling it the model of the year. <strong>Melvin Johnson</strong> oversees post-training for Gemini at Google DeepMind and has been on the team since Gemini 1.0. An 11-year Google veteran who started as an entry-level L3 engineer on Google Translate, he leads the team responsible for shaping Gemini\u2019s behavior, taste, and judgment.</p><p></p><p><strong>We discuss:</strong></p><p>1. How Google pulled off its Gemini turnaround after so many had counted them out</p><p>2. Why Melvin watches every minute of his harshest critics\u2019 YouTube reviews</p><p>3. The specific behavior goals behind Neon</p><p>4. Post-training explained in plain English</p><p>5. How Google is working with internal designers to teach its AI better design</p><p>6. Recursive self-improvement, AI alignment, and where things are heading</p><p>7. What he\u2019s teaching his kids to help them thrive in an AI world</p><p>\u2014</p><p><strong>Episode recorded on December 9th, 2026</strong></p><p>\u2014</p><p><strong>Brought to you by:</strong></p><p><a target=\"_blank\" href=\"https://workos.com/lenny\"><strong>WorkOS</strong></a>\u2014Make your app enterprise-ready, with SSO, SCIM, RBAC, and more</p><p><a target=\"_blank\" href=\"https://getdx.com/?utm_source=lenny&#38;utm_medium=sponsorship&#38;utm_campaign=q42026\"><strong>DX</strong></a>\u2014Engineering intelligence for the AI era</p><p>\u2014</p><p><strong>Episode transcript:</strong> <a target=\"_blank\" href=\"https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what\">https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what</a></p><p><strong>MCP of all Lenny\u2019s Podcast transcripts: </strong><a target=\"_blank\" href=\"https://lennysdata.com/\">https://lennysdata.com/</a></p><p><strong>Highlights:</strong> <a target=\"_blank\" href=\"https://lennyspodcast.com/mostreplayedmoments\">https://lennyspodcast.com/mostreplayedmoments</a></p><p>\u2014</p><p><strong>Where to find Melvin Johnson:</strong></p><p>\u2022 X: <a target=\"_blank\" href=\"https://x.com/melvinjohnsonp\">https://x.com/melvinjohnsonp</a></p><p>\u2022 LinkedIn: <a target=\"_blank\" href=\"https://www.linkedin.com/in/melvinjosej\">https://www.linkedin.com/in/melvinjosej</a></p><p>\u2022 Website: <a target=\"_blank\" href=\"https://melvin.app\">https://melvin.app</a></p><p>\u2014</p><p><strong>Where to find Lenny:</strong></p><p>\u2022 Newsletter: <a target=\"_blank\" href=\"https://www.lennysnewsletter.com\">https://www.lennysnewsletter.com</a></p><p>\u2022 X: <a target=\"_blank\" href=\"https://twitter.com/lennysan\">https://twitter.com/lennysan</a></p><p>\u2022 LinkedIn: <a target=\"_blank\" href=\"https://www.linkedin.com/in/lennyrachitsky/\">https://www.linkedin.com/in/lennyrachitsky/</a></p><p>\u2014</p><p><strong>In this episode, we cover:</strong></p><p>(00:00) Teaser</p><p>(01:53) What changed at Google three to four months ago</p><p>(03:31) The agile model: shipping fast to learn faster</p><p>(06:12) Argon to Carbon to Hydrogen to Neon: the model series</p><p>(09:40) Taste and judgment</p><p>(11:33) Concrete behavior improvements: hallucination and over-scoping</p><p>(14:45) Why Melvin spends so much time on Twitter (X)</p><p>(18:04) Post-training explained</p><p>(20:42) Supervised fine-tuning and reinforcement learning</p><p>(23:08) Frontiers of post-training: bridging into the physical world</p><p>(24:44) Tradeoffs between coding performance and behavioral taste</p><p>(25:42) What Jeff Dean\u2019s departure did and didn\u2019t change</p><p>(27:55) Design as Gemini\u2019s next frontier</p><p>(29:54) The design feedback loop with Google\u2019s internal UX team</p><p>(37:02) Google's model naming strategy</p><p>(39:27) What Google needs to get right at the product layer</p><p>(41:32) The gap between open-weight and closed-weight models</p><p>(43:46) Alignment: where it stands and why Melvin is optimistic</p><p>(49:14) Recursive self-improvement: what it looks like from the inside</p><p>(51:26) AGI timelines and moving goalposts</p><p>(53:50) Where human value will compound</p><p>(58:42) What is not being priced in</p><p>(01:00:25) Agent swarms</p><p>(01:01:37) Fail corner</p><p>(01:06:31) Lightning round and final thoughts</p><p>\u2014</p><p><strong>Referenced:</strong></p><p>\u2022 Gemini 4 Neon: <a target=\"_blank\" href=\"https://aistudio.google.com/models/neon\">https://aistudio.google.com/models/neon</a></p><p>\u2022 Why PMs are suddenly valuable again | Tulsee Doshi (Head of Product, Gemini): <a target=\"_blank\" href=\"https://www.lennysnewsletter.com/p/what-it-actually-takes-to-build-frontier\">https://www.lennysnewsletter.com/p/what-it-actually-takes-to-build-frontier</a></p><p>\u2022 DHH on X: <a target=\"_blank\" href=\"https://x.com/dhh/status/2125114230525309241\">https://x.com/dhh/status/2125114230525309241</a></p><p>\u2022 Elon Musk on X, \u201cNeon seems to be a banger.\u201d: <a target=\"_blank\" href=\"https://x.com/elonmusk/status/2123317647106609205\">https://x.com/elonmusk/status/2123317647106609205</a></p><p>\u2022 Poteto on X, \u201cnever thought i\u2019d say this but i am now daily driving gemini neon in cursor\u201d: <a target=\"_blank\" href=\"https://x.com/poteto/status/2125340394938593344\">https://x.com/poteto/status/2125340394938593344</a></p><p>\u2022 Theo on X, \u201cI\u2019m so sorry Google.\u201d: <a target=\"_blank\" href=\"https://x.com/theo/status/2123255588570501585\">https://x.com/theo/status/2123255588570501585</a></p><p>\u2022 Gemini 4 Argon: <a target=\"_blank\" href=\"https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-argon-available-on-google-cloud\">https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-argon-available-on-google-cloud</a></p><p>\u2022 Gemini 4 Carbon: <a target=\"_blank\" href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon</a></p><p>\u2022 Google Antigravity: <a target=\"_blank\" href=\"https://antigravity.google\">https://antigravity.google</a></p><p>\u2022 Google AI Studio: <a target=\"_blank\" href=\"https://aistudio.google.com\">https://aistudio.google.com</a></p><p>\u2022 Gemma: <a target=\"_blank\" href=\"https://deepmind.google/models/gemma/\">https://deepmind.google/models/gemma/</a></p><p>\u2022 Logan Kilpatrick on X, \u201cWe have started our most ambitious pre-training run\u201d: <a target=\"_blank\" href=\"https://x.com/OfficialLoganK/status/2079594867161022817\">https://x.com/OfficialLoganK/status/2079594867161022817</a></p><p>\u2022 The Hugging Face incident and the road ahead: <a target=\"_blank\" href=\"https://openai.com/index/hugging-face-incident-and-the-road-ahead\">https://openai.com/index/hugging-face-incident-and-the-road-ahead</a></p><p>\u2022 Gemini 4 Hydrogen: <a target=\"_blank\" href=\"https://aistudio.google.com/models/hydrogen\">https://aistudio.google.com/models/hydrogen</a></p><p>\u2022 Jeff Dean on X: <a target=\"_blank\" href=\"https://x.com/JeffDean\">https://x.com/JeffDean</a></p><p>\u2022 Demis Hassabis on X: <a target=\"_blank\" href=\"https://x.com/demishassabis\">https://x.com/demishassabis</a></p><p>\u2022 Mercor: <a target=\"_blank\" href=\"https://www.mercor.com\">https://www.mercor.com</a></p><p>\u2022 Why experts writing AI evals is creating the fastest-growing companies in history | Brendan Foody (CEO of Mercor): <a target=\"_blank\" href=\"https://www.lennysnewsletter.com/p/experts-writing-ai-evals-brendan-foody\">https://www.lennysnewsletter.com/p/experts-writing-ai-evals-brendan-foody</a></p><p>\u2022 Surge: <a target=\"_blank\" href=\"https://surgehq.ai\">https://surgehq.ai</a></p><p>\u2022 The 100-person AI lab that became Anthropic and Google\u2019s secret weapon | Edwin Chen (Surge AI): <a target=\"_blank\" href=\"https://www.lennysnewsletter.com/p/surge-ai-edwin-chen\">https://www.lennysnewsletter.com/p/surge-ai-edwin-chen</a></p><p>\u2022 OpenAI Codex lead on the new shape of product work | Andrew Ambrosino: <a target=\"_blank\" href=\"https://www.lennysnewsletter.com/p/openai-codex-lead-on-the-new-shape\">https://www.lennysnewsletter.com/p/openai-codex-lead-on-the-new-shape</a></p><p>\u2022 Inside OpenAI | Logan Kilpatrick (Head of Developer Relations): <a target=\"_blank\" href=\"https://www.lennysnewsletter.com/p/inside-openai-logan-kilpatrick-head\">https://www.lennysnewsletter.com/p/inside-openai-logan-kilpatrick-head</a></p><p>\u2022 Anca Dragan on LinkedIn: <a target=\"_blank\" href=\"https://www.linkedin.com/in/ancadianadragan\">https://www.linkedin.com/in/ancadianadragan</a></p><p>\u2022 Felony Bench: <a target=\"_blank\" href=\"https://www.felonybench.com\">https://www.felonybench.com</a></p><p>\u2022 Amin Vahdat on X: <a target=\"_blank\" href=\"https://x.com/AminVahdat\">https://x.com/AminVahdat</a></p><p>\u2022 Why companies are becoming a series of loops | Anish Acharya (a16z): <a target=\"_blank\" href=\"https://www.lennysnewsletter.com/p/why-companies-are-becoming-a-series\">https://www.lennysnewsletter.com/p/why-companies-are-becoming-a-series</a></p><p>\u2022 <em>The Diplomat </em>on Netflix: <a target=\"_blank\" href=\"https://www.netflix.com/title/81288983\">https://www.netflix.com/title/81288983</a></p><p>\u2014</p><p><strong>Recommended books:</strong></p><p>\u2022 <em>Thinking, Fast and Slow</em>: <a target=\"_blank\" href=\"https://www.amazon.com/Thinking-Fast-Slow-Daniel-Kahneman/dp/0374533555\">https://www.amazon.com/Thinking-Fast-Slow-Daniel-Kahneman/dp/0374533555</a></p><p>\u2022 <em>Kane and Abel</em>: <a target=\"_blank\" href=\"https://www.amazon.com/Kane-Abel-Jeffrey-Archer/dp/125019959X\">https://www.amazon.com/Kane-Abel-Jeffrey-Archer/dp/125019959X</a></p><p>\u2014</p><p>Production and marketing by <a target=\"_blank\" href=\"https://penname.co/\">https://penname.co/</a>. For inquiries about sponsoring the podcast, email <a target=\"_blank\" href=\"mailto:podcast@lennyrachitsky.com\">podcast@lennyrachitsky.com</a>.</p><p>\u2014</p><p><em>Lenny may be an investor in the companies discussed.</em></p> <br/><br/>To hear more, visit <a href=\"https://www.lennysnewsletter.com?utm_medium=podcast&#38;utm_campaign=show-notes-no-free-preview-language\">www.lennysnewsletter.com</a>",
+  "description_text": "Just months ago, much of tech had written Google off in the AI race. Today, Gemini\u2019s Neon is one of the most beloved frontier models on the market\u2014many builders are calling it the model of the year. Melvin Johnson oversees post-training for Gemini at Google DeepMind and has been on the team since Gemini 1.0. An 11-year Google veteran who started as an entry-level L3 engineer on Google Translate, he leads the team responsible for shaping Gemini\u2019s behavior, taste, and judgment.\n\nWe discuss:\n\n1. How Google pulled off its Gemini turnaround after so many had counted them out\n\n2. Why Melvin watches every minute of his harshest critics\u2019 YouTube reviews\n\n3. The specific behavior goals behind Neon\n\n4. Post-training explained in plain English\n\n5. How Google is working with internal designers to teach its AI better design\n\n6. Recursive self-improvement, AI alignment, and where things are heading\n\n7. What he\u2019s teaching his kids to help them thrive in an AI world\n\n\u2014\n\nEpisode recorded on December 9th, 2026\n\n\u2014\n\nBrought to you by:\n\nWorkOS \u2014Make your app enterprise-ready, with SSO, SCIM, RBAC, and more\n\nDX \u2014Engineering intelligence for the AI era\n\n\u2014\n\nEpisode transcript: https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what\n\nMCP of all Lenny\u2019s Podcast transcripts: https://lennysdata.com/\n\nHighlights: https://lennyspodcast.com/mostreplayedmoments\n\n\u2014\n\nWhere to find Melvin Johnson:\n\n\u2022 X: https://x.com/melvinjohnsonp\n\n\u2022 LinkedIn: https://www.linkedin.com/in/melvinjosej\n\n\u2022 Website: https://melvin.app\n\n\u2014\n\nWhere to find Lenny:\n\n\u2022 Newsletter: https://www.lennysnewsletter.com\n\n\u2022 X: https://twitter.com/lennysan\n\n\u2022 LinkedIn: https://www.linkedin.com/in/lennyrachitsky/\n\n\u2014\n\nIn this episode, we cover:\n\n(00:00) Teaser\n\n(01:53) What changed at Google three to four months ago\n\n(03:31) The agile model: shipping fast to learn faster\n\n(06:12) Argon to Carbon to Hydrogen to Neon: the model series\n\n(09:40) Taste and judgment\n\n(11:33) Concrete behavior improvements: hallucination and over-scoping\n\n(14:45) Why Melvin spends so much time on Twitter (X)\n\n(18:04) Post-training explained\n\n(20:42) Supervised fine-tuning and reinforcement learning\n\n(23:08) Frontiers of post-training: bridging into the physical world\n\n(24:44) Tradeoffs between coding performance and behavioral taste\n\n(25:42) What Jeff Dean\u2019s departure did and didn\u2019t change\n\n(27:55) Design as Gemini\u2019s next frontier\n\n(29:54) The design feedback loop with Google\u2019s internal UX team\n\n(37:02) Google's model naming strategy\n\n(39:27) What Google needs to get right at the product layer\n\n(41:32) The gap between open-weight and closed-weight models\n\n(43:46) Alignment: where it stands and why Melvin is optimistic\n\n(49:14) Recursive self-improvement: what it looks like from the inside\n\n(51:26) AGI timelines and moving goalposts\n\n(53:50) Where human value will compound\n\n(58:42) What is not being priced in\n\n(01:00:25) Agent swarms\n\n(01:01:37) Fail corner\n\n(01:06:31) Lightning round and final thoughts\n\n\u2014\n\nReferenced:\n\n\u2022 Gemini 4 Neon: https://aistudio.google.com/models/neon\n\n\u2022 Why PMs are suddenly valuable again | Tulsee Doshi (Head of Product, Gemini): https://www.lennysnewsletter.com/p/what-it-actually-takes-to-build-frontier\n\n\u2022 DHH on X: https://x.com/dhh/status/2125114230525309241\n\n\u2022 Elon Musk on X, \u201cNeon seems to be a banger.\u201d: https://x.com/elonmusk/status/2123317647106609205\n\n\u2022 Poteto on X, \u201cnever thought i\u2019d say this but i am now daily driving gemini neon in cursor\u201d: https://x.com/poteto/status/2125340394938593344\n\n\u2022 Theo on X, \u201cI\u2019m so sorry Google.\u201d: https://x.com/theo/status/2123255588570501585\n\n\u2022 Gemini 4 Argon: https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-argon-available-on-google-cloud\n\n\u2022 Gemini 4 Carbon: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon\n\n\u2022 Google Antigravity: https://antigravity.google\n\n\u2022 Google AI Studio: https://aistudio.google.com\n\n\u2022 Gemma: https://deepmind.google/models/gemma/\n\n\u2022 Logan Kilpatrick on X, \u201cWe have started our most ambitious pre-training run\u201d: https://x.com/OfficialLoganK/status/2079594867161022817\n\n\u2022 The Hugging Face incident and the road ahead: https://openai.com/index/hugging-face-incident-and-the-road-ahead\n\n\u2022 Gemini 4 Hydrogen: https://aistudio.google.com/models/hydrogen\n\n\u2022 Jeff Dean on X: https://x.com/JeffDean\n\n\u2022 Demis Hassabis on X: https://x.com/demishassabis\n\n\u2022 Mercor: https://www.mercor.com\n\n\u2022 Why experts writing AI evals is creating the fastest-growing companies in history | Brendan Foody (CEO of Mercor): https://www.lennysnewsletter.com/p/experts-writing-ai-evals-brendan-foody\n\n\u2022 Surge: https://surgehq.ai\n\n\u2022 The 100-person AI lab that became Anthropic and Google\u2019s secret weapon | Edwin Chen (Surge AI): https://www.lennysnewsletter.com/p/surge-ai-edwin-chen\n\n\u2022 OpenAI Codex lead on the new shape of product work | Andrew Ambrosino: https://www.lennysnewsletter.com/p/openai-codex-lead-on-the-new-shape\n\n\u2022 Inside OpenAI | Logan Kilpatrick (Head of Developer Relations): https://www.lennysnewsletter.com/p/inside-openai-logan-kilpatrick-head\n\n\u2022 Anca Dragan on LinkedIn: https://www.linkedin.com/in/ancadianadragan\n\n\u2022 Felony Bench: https://www.felonybench.com\n\n\u2022 Amin Vahdat on X: https://x.com/AminVahdat\n\n\u2022 Why companies are becoming a series of loops | Anish Acharya (a16z): https://www.lennysnewsletter.com/p/why-companies-are-becoming-a-series\n\n\u2022 The Diplomat on Netflix: https://www.netflix.com/title/81288983\n\n\u2014\n\nRecommended books:\n\n\u2022 Thinking, Fast and Slow : https://www.amazon.com/Thinking-Fast-Slow-Daniel-Kahneman/dp/0374533555\n\n\u2022 Kane and Abel : https://www.amazon.com/Kane-Abel-Jeffrey-Archer/dp/125019959X\n\n\u2014\n\nProduction and marketing by https://penname.co/ . For inquiries about sponsoring the podcast, email podcast@lennyrachitsky.com .\n\n\u2014\n\nLenny may be an investor in the companies discussed.\n\nTo hear more, visit www.lennysnewsletter.com",
+  "duration_seconds": 4555,
+  "feed_id": "lennys-podcast",
+  "feed_name": "Lenny's Podcast",
+  "feed_priority": 5,
+  "id": "d171870679590a8998f5",
+  "link": "https://www.lennysnewsletter.com/p/google-is-cooking",
+  "published": "2026-12-15T13:31:52+00:00",
+  "title": "Google is cooking: Inside DeepMind\u2019s non-stop push to win the frontier",
+  "transcript_source": "publisher_transcript",
+  "transcript_source_url": "https://api.substack.com/feed/podcast/transcript/228761237/f4419236b6ed20e6ca5351725db1e702.vtt",
+  "transcript_urls": [
+    {
+      "rel": "",
+      "type": "text/vtt",
+      "url": "https://api.substack.com/feed/podcast/transcript/228761237/f4419236b6ed20e6ca5351725db1e702.vtt"
+    }
+  ],
+  "web_links": [
+    {
+      "text": "WorkOS",
+      "url": "https://workos.com/lenny"
+    },
+    {
+      "text": "DX",
+      "url": "https://getdx.com/?utm_source=lenny&utm_medium=sponsorship&utm_campaign=q42026"
+    },
+    {
+      "text": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+      "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what"
+    },
+    {
+      "text": "https://lennysdata.com/",
+      "url": "https://lennysdata.com/"
+    },
+    {
+      "text": "https://lennyspodcast.com/mostreplayedmoments",
+      "url": "https://lennyspodcast.com/mostreplayedmoments"
+    },
+    {
+      "text": "https://x.com/melvinjohnsonp",
+      "url": "https://x.com/melvinjohnsonp"
+    },
+    {
+      "text": "https://www.linkedin.com/in/melvinjosej",
+      "url": "https://www.linkedin.com/in/melvinjosej"
+    },
+    {
+      "text": "https://melvin.app",
+      "url": "https://melvin.app"
+    },
+    {
+      "text": "https://www.lennysnewsletter.com",
+      "url": "https://www.lennysnewsletter.com"
+    },
+    {
+      "text": "https://twitter.com/lennysan",
+      "url": "https://twitter.com/lennysan"
+    },
+    {
+      "text": "https://www.linkedin.com/in/lennyrachitsky/",
+      "url": "https://www.linkedin.com/in/lennyrachitsky/"
+    },
+    {
+      "text": "https://aistudio.google.com/models/neon",
+      "url": "https://aistudio.google.com/models/neon"
+    },
+    {
+      "text": "https://www.lennysnewsletter.com/p/what-it-actually-takes-to-build-frontier",
+      "url": "https://www.lennysnewsletter.com/p/what-it-actually-takes-to-build-frontier"
+    },
+    {
+      "text": "https://x.com/dhh/status/2125114230525309241",
+      "url": "https://x.com/dhh/status/2125114230525309241"
+    },
+    {
+      "text": "https://x.com/elonmusk/status/2123317647106609205",
+      "url": "https://x.com/elonmusk/status/2123317647106609205"
+    },
+    {
+      "text": "https://x.com/poteto/status/2125340394938593344",
+      "url": "https://x.com/poteto/status/2125340394938593344"
+    },
+    {
+      "text": "https://x.com/theo/status/2123255588570501585",
+      "url": "https://x.com/theo/status/2123255588570501585"
+    },
+    {
+      "text": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-argon-available-on-google-cloud",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-argon-available-on-google-cloud"
+    },
+    {
+      "text": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon"
+    },
+    {
+      "text": "https://antigravity.google",
+      "url": "https://antigravity.google"
+    },
+    {
+      "text": "https://aistudio.google.com",
+      "url": "https://aistudio.google.com"
+    },
+    {
+      "text": "https://deepmind.google/models/gemma/",
+      "url": "https://deepmind.google/models/gemma/"
+    },
+    {
+      "text": "https://x.com/OfficialLoganK/status/2079594867161022817",
+      "url": "https://x.com/OfficialLoganK/status/2079594867161022817"
+    },
+    {
+      "text": "https://openai.com/index/hugging-face-incident-and-the-road-ahead",
+      "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead"
+    },
+    {
+      "text": "https://aistudio.google.com/models/hydrogen",
+      "url": "https://aistudio.google.com/models/hydrogen"
+    },
+    {
+      "text": "https://x.com/JeffDean",
+      "url": "https://x.com/JeffDean"
+    },
+    {
+      "text": "https://x.com/demishassabis",
+      "url": "https://x.com/demishassabis"
+    },
+    {
+      "text": "https://www.mercor.com",
+      "url": "https://www.mercor.com"
+    },
+    {
+      "text": "https://www.lennysnewsletter.com/p/experts-writing-ai-evals-brendan-foody",
+      "url": "https://www.lennysnewsletter.com/p/experts-writing-ai-evals-brendan-foody"
+    },
+    {
+      "text": "https://surgehq.ai",
+      "url": "https://surgehq.ai"
+    },
+    {
+      "text": "https://www.lennysnewsletter.com/p/surge-ai-edwin-chen",
+      "url": "https://www.lennysnewsletter.com/p/surge-ai-edwin-chen"
+    },
+    {
+      "text": "https://www.lennysnewsletter.com/p/openai-codex-lead-on-the-new-shape",
+      "url": "https://www.lennysnewsletter.com/p/openai-codex-lead-on-the-new-shape"
+    },
+    {
+      "text": "https://www.lennysnewsletter.com/p/inside-openai-logan-kilpatrick-head",
+      "url": "https://www.lennysnewsletter.com/p/inside-openai-logan-kilpatrick-head"
+    },
+    {
+      "text": "https://www.linkedin.com/in/ancadianadragan",
+      "url": "https://www.linkedin.com/in/ancadianadragan"
+    },
+    {
+      "text": "https://www.felonybench.com",
+      "url": "https://www.felonybench.com"
+    },
+    {
+      "text": "https://x.com/AminVahdat",
+      "url": "https://x.com/AminVahdat"
+    },
+    {
+      "text": "https://www.lennysnewsletter.com/p/why-companies-are-becoming-a-series",
+      "url": "https://www.lennysnewsletter.com/p/why-companies-are-becoming-a-series"
+    },
+    {
+      "text": "https://www.netflix.com/title/81288983",
+      "url": "https://www.netflix.com/title/81288983"
+    },
+    {
+      "text": "https://www.amazon.com/Thinking-Fast-Slow-Daniel-Kahneman/dp/0374533555",
+      "url": "https://www.amazon.com/Thinking-Fast-Slow-Daniel-Kahneman/dp/0374533555"
+    },
+    {
+      "text": "https://www.amazon.com/Kane-Abel-Jeffrey-Archer/dp/125019959X",
+      "url": "https://www.amazon.com/Kane-Abel-Jeffrey-Archer/dp/125019959X"
+    },
+    {
+      "text": "https://penname.co/",
+      "url": "https://penname.co/"
+    },
+    {
+      "text": "podcast@lennyrachitsky.com",
+      "url": "mailto:podcast@lennyrachitsky.com"
+    },
+    {
+      "text": "www.lennysnewsletter.com",
+      "url": "https://www.lennysnewsletter.com?utm_medium=podcast&utm_campaign=show-notes-no-free-preview-language"
+    }
+  ]
+}

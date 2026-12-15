@@ -1151,3 +1151,14 @@ Agents, coding systems, developer tools, evals, harnesses, and real-world deploy
 
 - **Avenir partner Jared Sleeper says an enterprise-buyer survey found respondents planning to direct roughly 80% of their current AI-for-code budgets to rewriting and remediating older applications over the next year.** [01:16:00] Sleeper cited the survey while arguing that security teams can accelerate purchases from existing coding-agent vendors; the interview did not give sample size or methods.
 - **Neros representatives say a standardized autonomous-drone race ended with a 15-millisecond winning margin; the winning electrical-engineering team used coding agents and reinforcement learning while competing on identical hardware.** [00:36:00] They said the contest began with about 3,000 registered teams and restricted participants to a Jetson payload, one forward camera, and an unchanged flight controller.
+
+<!-- episode:61d8859a6b6e3bba4ef2 -->
+## 2026-12-15 - [The Zero-Day Close: Rillet's Stephen Hedlund on Agentic ERP, Real-Time Books & Outcome Pricing](https://www.cognitiverevolution.ai/the-zero-day-close-rillet-s-stephen-hedlund-on-agentic-erp-real-time-books-outcome-pricing/)
+
+- **Rillet keeps revenue recognition deterministic while using agents for analysis and recommendations, with separate permissions, approval limits and audit trails for agent actions, Hedlund says.** [39:16] He described agents reviewing contracts and suggesting policy changes, but not silently changing the accounting rule, and outlined per-agent access and review controls.
+- **Hedlund says Rillet and Salesforce are linking finance and CRM agent workflows so information such as a likely sale can update cash and commission forecasts before a contract is signed.** [50:48] He distinguished existing closed-won software integration from the prospective agent workflow that reads email and passes signals between systems.
+
+<!-- episode:d171870679590a8998f5 -->
+## 2026-12-15 - [Google is cooking: Inside DeepMind’s non-stop push to win the frontier](https://www.lennysnewsletter.com/p/google-is-cooking)
+
+- **Johnson says DeepMind is using Google designers' iterative corrections, not just finished artifacts, to improve Gemini's website and presentation design.** [30:00] He described designers pushing a capable model through many revisions and the team learning from both the final result and the sequence of rejected outputs.

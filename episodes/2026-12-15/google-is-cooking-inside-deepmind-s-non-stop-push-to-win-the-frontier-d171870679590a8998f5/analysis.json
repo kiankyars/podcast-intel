@@ -1,0 +1,81 @@
+{
+  "changed_views": [
+    "Gemini Neon was shaped by an explicit choice to prioritize behavioral quality and speed over some benchmark gain.",
+    "Google's model-assisted research is already operational but remains expert-guided."
+  ],
+  "entities": [
+    "Google DeepMind",
+    "Gemini Neon",
+    "Gemini Carbon",
+    "Melvin Johnson",
+    "Gemma",
+    "Antigravity"
+  ],
+  "follow_ups": [
+    "Ask DeepMind for the hallucination evaluation definition and comparable per-model results.",
+    "Track whether expert design feedback appears in later Gemini releases.",
+    "Compare Neon performance and latency on independent tasks with Carbon and competing models."
+  ],
+  "relevance_score": 5,
+  "signals": [
+    {
+      "category": "frontier_labs_models",
+      "claim": "Johnson says DeepMind restored rapid post-training iterations after a slower Gemini release cadence proved ineffective; the team prepared evaluations and a post-training recipe while a larger pre-training run completed.",
+      "confidence": "high",
+      "evidence": "He connected the 3.6-3.8 practice sequence and Argon-to-Neon releases to an intentional change in operating speed, rather than a single leadership change.",
+      "kind": "observation",
+      "timestamp": "03:00"
+    },
+    {
+      "category": "frontier_labs_models",
+      "claim": "Johnson says Neon targeted Carbon-level frontier intelligence at faster response speed, while the team sometimes chose better behavior over roughly 2% higher task performance.",
+      "confidence": "high",
+      "evidence": "He said behavior metrics outnumbered capability metrics on an internal leaderboard and described explicit trade-offs made for user experience.",
+      "kind": "observation",
+      "timestamp": "08:00"
+    },
+    {
+      "category": "frontier_labs_models",
+      "claim": "Johnson says an internal hallucination measure fell from a double-digit percentage on Argon to low single digits on Neon, though he did not define the benchmark or denominator.",
+      "confidence": "medium",
+      "evidence": "He linked over-helpful volunteering of unsupported details to hallucinations and said external user reports exposed behavior internal tests missed.",
+      "kind": "observation",
+      "timestamp": "12:00"
+    },
+    {
+      "category": "frontier_labs_models",
+      "claim": "Johnson describes Gemini post-training as supervised fine-tuning followed by reinforcement learning with rewards that can gate correctness, readability, scope control and hallucination.",
+      "confidence": "high",
+      "evidence": "He described sampling multiple rollouts from the supervised checkpoint and evaluating them against a composite reward design; he said a post-training run can take weeks depending on model size and goals.",
+      "kind": "observation",
+      "timestamp": "21:00"
+    },
+    {
+      "category": "agents_developer_tools",
+      "claim": "Johnson says DeepMind is using Google designers' iterative corrections, not just finished artifacts, to improve Gemini's website and presentation design.",
+      "confidence": "high",
+      "evidence": "He described designers pushing a capable model through many revisions and the team learning from both the final result and the sequence of rejected outputs.",
+      "kind": "observation",
+      "timestamp": "30:00"
+    },
+    {
+      "category": "frontier_labs_models",
+      "claim": "Johnson judges the current gap between frontier closed-weight and open-weight models to be unusually large, while saying Google remains committed to Gemma and expects further open-weight catch-up.",
+      "confidence": "medium",
+      "evidence": "He contrasted midyear open-model progress with the current frontier and did not claim a measured gap size or predict when it would close.",
+      "kind": "opinion",
+      "timestamp": "41:30"
+    },
+    {
+      "category": "frontier_labs_models",
+      "claim": "Johnson says Google already uses models to help plan evaluations, data and post-training experiments, including parallel agent exploration, but describes this as expert-guided research acceleration.",
+      "confidence": "high",
+      "evidence": "He framed current recursive improvement as humans working with model-generated options rather than models autonomously running the full research loop.",
+      "kind": "observation",
+      "timestamp": "49:15"
+    }
+  ],
+  "skip_reason": "",
+  "summary": "Google DeepMind post-training lead Melvin Johnson described the team's faster release cycle, specific behavior targets for Gemini Neon, the supervised and reinforcement-learning pipeline, design training, and model-assisted research. These are first-party explanations, while the reported hallucination rate lacks a published evaluation definition.",
+  "why_it_matters": "The interview shows Google deliberately trading marginal benchmark capability for model behavior and speed, and identifies where feedback loops and product integration matter to frontier competition."
+}

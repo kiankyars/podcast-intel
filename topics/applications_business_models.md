@@ -1115,3 +1115,10 @@ AI products, adoption, pricing, distribution, labor effects, and application-lay
 ## 2026-12-11 - [Astra 6.3 Launch, Instinct vs Meta, Jared Sleeper's 2027 Outlook | Soren Monroe-Anderson & Jeff Miller, Jed Rosenzweig, Jared Sleeper, David Tearse, Michael Martocci](https://share.transistor.fm/s/f3a21916)
 
 - **Sleeper expects AI for research and development to become a major frontier-model market because chip design and other simulated domains provide fast feedback, while clinical biology has slower physical and regulatory loops.** [01:09:00] He described some deep-tech startups spending heavily on tokens relative to labor and contrasted chip simulators with trial recruitment in biopharma.
+
+<!-- episode:61d8859a6b6e3bba4ef2 -->
+## 2026-12-15 - [The Zero-Day Close: Rillet's Stephen Hedlund on Agentic ERP, Real-Time Books & Outcome Pricing](https://www.cognitiverevolution.ai/the-zero-day-close-rillet-s-stephen-hedlund-on-agentic-erp-real-time-books-outcome-pricing/)
+
+- **Hedlund says a small number of Rillet customers now close the prior month's books on the first day of the new month, supported by agents doing recurring reconciliation work in the background.** [25:17] He said customers had reported same-day closes, limited the observation to a few customers and contrasted it with several-day waits for legacy month-end accounting.
+- **Hedlund says Rillet can use agents to extract, transform and import data from incumbent ERPs, reducing parts of migration from days to minutes; his own earlier NetSuite implementation took 18 months.** [43:23] He distinguished the automated data-transfer step from the full, more complex ERP implementation and predicted lower future switching costs.
+- **Hedlund argues ERP buyers' career risk is shifting: adoption of AI is becoming an executive expectation even though audit, security and financial-control requirements still constrain replacement of legacy systems.** [28:54] He contrasted traditional preference for incumbent reliability with growing pressure on CFOs to show an AI strategy, while acknowledging trust as a major barrier.
