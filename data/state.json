@@ -10,7 +10,7 @@
     },
     "01bef0cfbad09097fabe": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-15T17:05:15.232292+00:00"
+      "updated_at": "2026-12-16T17:01:35.624243+00:00"
     },
     "01c3d87bcabde7e7204a": {
       "analysis_path": "episodes/2026-06-15/freedom-250-recap-with-bo-nickal-the-hand-anthropic-was-dealt-fox-buys-roku-bo-nickal-gavi-01c3d87bcabde7e7204a/analysis.json",
@@ -73,7 +73,7 @@
     },
     "051899097200feb616a8": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-15T17:05:15.240339+00:00"
+      "updated_at": "2026-12-16T17:01:35.633158+00:00"
     },
     "05c0879840cb181ce270": {
       "error": "SemiAnalysis Weekly / Ep. 032 - 300 Data Center Bans, 3 Projects Delayed: Moratoriums Explained (Datacenter, Energy) | Maya Barkin, Reyk Kn\u00fchtsen, Jordan Nanos: TranscriptUnavailable: no publisher transcript or YouTube captions found",
@@ -581,7 +581,7 @@
     },
     "175281075341808d6b36": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-15T17:05:15.239351+00:00"
+      "updated_at": "2026-12-16T17:01:35.631966+00:00"
     },
     "17957f26b83b90538284": {
       "status": "metadata_skipped",
@@ -1357,7 +1357,7 @@
     },
     "333a5f7d5ae8a67c9ff2": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-15T17:05:15.234536+00:00"
+      "updated_at": "2026-12-16T17:01:35.626381+00:00"
     },
     "3375dd124f57fef8e3f1": {
       "analysis_path": "episodes/2026-11-06/ramtin-naimi-the-state-of-venture-invest-like-the-best-ep-499-3375dd124f57fef8e3f1/analysis.json",
@@ -1433,7 +1433,7 @@
     },
     "35fd08da6de8b031c402": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-15T17:05:15.236479+00:00"
+      "updated_at": "2026-12-16T17:01:35.628608+00:00"
     },
     "36808c38af33bbb74359": {
       "status": "metadata_skipped",
@@ -2364,7 +2364,7 @@
     },
     "5a2aed3a5be333dbdaca": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-15T17:05:15.242225+00:00"
+      "updated_at": "2026-12-16T17:01:35.636113+00:00"
     },
     "5ab5d5451ae57abad1ef": {
       "analysis_path": "episodes/2026-08-10/lindy-teammate-flo-crivello-on-multiplayer-agents-memory-why-he-d-ban-the-chinese-models-h-5ab5d5451ae57abad1ef/analysis.json",
@@ -3339,6 +3339,10 @@
       "transcript_source_url": "https://www.youtube.com/watch?v=WPV3F4Gt1hQ",
       "updated_at": "2026-11-04T07:09:32.831187+00:00"
     },
+    "7d82a98d47d407dc92d3": {
+      "status": "metadata_skipped",
+      "updated_at": "2026-12-16T17:01:35.621944+00:00"
+    },
     "7dd80b52e14994e72ea3": {
       "status": "metadata_skipped",
       "updated_at": "2026-06-23T15:01:31.124001+00:00"
@@ -3417,7 +3421,7 @@
     },
     "81d8330779a206fae30a": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-15T17:05:15.233539+00:00"
+      "updated_at": "2026-12-16T17:01:35.625205+00:00"
     },
     "821040ccd8cf95cf1ac9": {
       "status": "metadata_skipped",
@@ -4072,7 +4076,7 @@
     },
     "a0fb9b35ba159fb07115": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-15T17:05:15.237419+00:00"
+      "updated_at": "2026-12-16T17:01:35.629725+00:00"
     },
     "a18c11e4c6f8d808e927": {
       "analysis_path": "episodes/2026-06-21/building-the-most-ai-pilled-engineering-team-in-the-world-fiona-fung-manager-of-the-claude-a18c11e4c6f8d808e927/analysis.json",
@@ -4567,7 +4571,7 @@
     },
     "af6d7545386cdb7c5df5": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-15T17:05:15.235525+00:00"
+      "updated_at": "2026-12-16T17:01:35.627324+00:00"
     },
     "af9b59b0e2625ae59ee4": {
       "analysis_path": "episodes/2026-10-02/ep-034-engrams-how-deepseek-offloads-kv-cache-to-dram-and-ssd-core-research-jordan-nanos-c-af9b59b0e2625ae59ee4/analysis.json",
@@ -4836,7 +4840,7 @@
     },
     "bfc33c606e49d721bdd3": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-15T17:05:15.243188+00:00"
+      "updated_at": "2026-12-16T17:01:35.637300+00:00"
     },
     "c003c4781f387501e24c": {
       "status": "metadata_skipped",
@@ -5454,7 +5458,7 @@
     },
     "d5c79b5794f5d515abc2": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-15T17:05:15.241279+00:00"
+      "updated_at": "2026-12-16T17:01:35.634562+00:00"
     },
     "d61e918cb65d3981a721": {
       "analysis_path": "episodes/2026-11-10/the-neuron-basis-goodfire-s-curt-tigges-on-agentic-interp-monosemanticity-reverse-engineer-d61e918cb65d3981a721/analysis.json",
@@ -5674,6 +5678,23 @@
       "transcript_source_url": "https://share.transistor.fm/s/35e8db3b/transcription.vtt",
       "updated_at": "2026-09-11T16:15:42.985482+00:00"
     },
+    "dfd7abbf50e75c742ec5": {
+      "analysis_path": "episodes/2026-12-15/how-harbor-became-the-standard-for-ai-agent-evals-alex-shaw-manifest-dfd7abbf50e75c742ec5/analysis.json",
+      "error": "",
+      "feed_id": "latent-space",
+      "link": "https://latent.space/p/harbor",
+      "published": "2026-12-15T21:51:03+00:00",
+      "raw_transcript": "episodes/2026-12-15/how-harbor-became-the-standard-for-ai-agent-evals-alex-shaw-manifest-dfd7abbf50e75c742ec5/transcript.txt",
+      "relevance_score": 5,
+      "request_path": "episodes/2026-12-15/how-harbor-became-the-standard-for-ai-agent-evals-alex-shaw-manifest-dfd7abbf50e75c742ec5/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-15/how-harbor-became-the-standard-for-ai-agent-evals-alex-shaw-manifest-dfd7abbf50e75c742ec5/summary.md",
+      "title": "How Harbor Became the Standard for AI Agent Evals \u2014 Alex Shaw, Manifest",
+      "transcript_path": "episodes/2026-12-15/how-harbor-became-the-standard-for-ai-agent-evals-alex-shaw-manifest-dfd7abbf50e75c742ec5/transcript.md",
+      "transcript_source": "publisher_transcript",
+      "transcript_source_url": "https://rss.beehiiv.com/podcasts/transcriptions/01a27baf-b0f6-760a-a935-6bf594dc9777.vtt",
+      "updated_at": "2026-12-16T17:02:47.855917+00:00"
+    },
     "e10ab830d3701f02aa5d": {
       "status": "metadata_skipped",
       "updated_at": "2026-07-21T16:01:33.097570+00:00"
@@ -5883,7 +5904,7 @@
     },
     "e5d47d1cfa1fcaff1e6d": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-15T17:05:15.238377+00:00"
+      "updated_at": "2026-12-16T17:01:35.630817+00:00"
     },
     "e64148a744e2b5227ca9": {
       "analysis_path": "episodes/2026-07-20/tyler-cowen-doesn-t-think-america-should-ban-chinese-ai-models-e64148a744e2b5227ca9/analysis.json",
@@ -6341,6 +6362,10 @@
       "transcript_source": "publisher_transcript",
       "transcript_source_url": "https://share.transistor.fm/s/3d925ad8/transcription.vtt",
       "updated_at": "2026-11-12T07:10:34.727536+00:00"
+    },
+    "f8eb74171c905c9d5ce0": {
+      "status": "metadata_skipped",
+      "updated_at": "2026-12-16T17:01:35.623253+00:00"
     },
     "f9b0862f3eccf09711fd": {
       "analysis_path": "episodes/2026-06-02/github-s-plan-for-agents-kyle-daigle-github-f9b0862f3eccf09711fd/analysis.json",
