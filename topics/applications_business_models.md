@@ -1128,3 +1128,19 @@ AI products, adoption, pricing, distribution, labor effects, and application-lay
 
 - **Combs says large Geico teams struggled to build new ventures because legacy systems and missing data infrastructure blocked them, while isolated small teams did better.** [59:22] He recalls internal efforts with teams as large as 2,500 people that failed to progress because of technology debt and gaps in data infrastructure and governance. He says separate startup-style teams were more effective, though he gives no controlled comparison.
 - **Combs sees handoffs and fragmented data in US biopharma as a larger bottleneck than early AI discovery alone.** [1:19:32] He argues that faster discovery will have limited effect if development still takes 10 to 15 years through successive organizational and regulatory handoffs, and says US healthcare data are poorly integrated.
+
+<!-- episode:5ba69ed328ead6daf740 -->
+## 2026-12-17 - [What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity](https://www.youtube.com/watch?v=mWmSEsssR9Y)
+
+- **Gil predicts deep AI users and companies will advance much faster than most people over the next year or two, creating a temporary adoption gap.** [24:24] He estimates most people will see useful assistants but little immediate change to daily life, while a small group working intensively with AI may be much more productive. The 99-to-1 split is an illustrative forecast, not survey evidence.
+
+<!-- episode:dedfa3f6dca6ae2de4f2 -->
+## 2026-12-17 - [🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics](https://latent.space/p/dyno)
+
+- **Dyno says its Leap system can skip a primate discovery screen that ordinarily tests about 200,000 capsid designs and takes roughly a year and $1 million.** [00:06:33] The guests say Leap proposes a small set directly for validation from prior data, and roughly half of around 20 low-count attempts outperform designs they had previously seen. They distinguish skipping the initial discovery screen from skipping primate validation or human clinical work.
+- **Dyno says its own delivery capsids have not yet been tested in humans, and that cross-species translation remains unproven for its current models.** [00:23:45] The guests say primate work is still necessary because mouse delivery can fail to transfer, explicitly state that their current protein shells have not entered the clinic, and say their proposed mechanistic translation from monkey to human has not been proved.
+
+<!-- episode:e35dc0366e72a96c28ec -->
+## 2026-12-17 - [The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain](https://latent.space/p/langchain-agents)
+
+- **LangChain keeps its LangGraph harness open source while selling the agent server, distributed runtime, state management and governance layers.** [00:08:02] The guests distinguish the open runtime from proprietary LangSmith services with conversation threads, interrupts, queuing and horizontally scaled execution, framing the harness as code customers should control.

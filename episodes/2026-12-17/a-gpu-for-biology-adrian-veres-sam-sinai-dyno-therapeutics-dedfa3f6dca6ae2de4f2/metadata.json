@@ -1,0 +1,23 @@
+{
+  "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a281bc-e138-73a1-b0ea-caac4bda0caf/01a281bc-e338-7a87-a12d-a428b8c13327.mp3",
+  "description_html": "<p>What\u2019s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they\u2019ve spent years on a decept...</p>",
+  "description_text": "What\u2019s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they\u2019ve spent years on a decept...",
+  "duration_seconds": 6951,
+  "feed_id": "latent-space",
+  "feed_name": "Latent Space",
+  "feed_priority": 9,
+  "id": "dedfa3f6dca6ae2de4f2",
+  "link": "https://latent.space/p/dyno",
+  "published": "2026-12-17T02:22:56+00:00",
+  "title": "\ud83d\udd2c A GPU for Biology \u2014 Adrian Veres & Sam Sinai, Dyno Therapeutics",
+  "transcript_source": "publisher_transcript",
+  "transcript_source_url": "https://rss.beehiiv.com/podcasts/transcriptions/01a281c7-9b45-7b13-acdd-81a49fb54bfd.vtt",
+  "transcript_urls": [
+    {
+      "rel": "",
+      "type": "text/vtt",
+      "url": "https://rss.beehiiv.com/podcasts/transcriptions/01a281c7-9b45-7b13-acdd-81a49fb54bfd.vtt"
+    }
+  ],
+  "web_links": []
+}

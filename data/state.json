@@ -4,13 +4,30 @@
       "status": "metadata_skipped",
       "updated_at": "2026-06-12T16:01:43.476135+00:00"
     },
+    "0191df4fd2eb6895ce42": {
+      "analysis_path": "episodes/2026-12-17/ai-cracked-riemann-but-can-it-really-invent-kenneth-stanley-ex-openai-0191df4fd2eb6895ce42/analysis.json",
+      "error": "",
+      "feed_id": "mad-podcast",
+      "link": "https://podcasters.spotify.com/pod/show/firstmark/episodes/AI-Cracked-Riemann--But-Can-It-Really-Invent---Kenneth-Stanley-ex-OpenAI-e3ueanl",
+      "published": "2026-12-17T12:30:01+00:00",
+      "raw_transcript": "episodes/2026-12-17/ai-cracked-riemann-but-can-it-really-invent-kenneth-stanley-ex-openai-0191df4fd2eb6895ce42/transcript.txt",
+      "relevance_score": 3,
+      "request_path": "episodes/2026-12-17/ai-cracked-riemann-but-can-it-really-invent-kenneth-stanley-ex-openai-0191df4fd2eb6895ce42/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-17/ai-cracked-riemann-but-can-it-really-invent-kenneth-stanley-ex-openai-0191df4fd2eb6895ce42/summary.md",
+      "title": "AI Cracked Riemann. But Can It Really Invent? | Kenneth Stanley (ex-OpenAI)",
+      "transcript_path": "episodes/2026-12-17/ai-cracked-riemann-but-can-it-really-invent-kenneth-stanley-ex-openai-0191df4fd2eb6895ce42/transcript.md",
+      "transcript_source": "youtube_captions",
+      "transcript_source_url": "https://www.youtube.com/watch?v=iCjXAZuK9Zk",
+      "updated_at": "2026-12-17T17:01:09.080387+00:00"
+    },
     "019e588f28f4013791e2": {
       "status": "metadata_skipped",
       "updated_at": "2026-08-13T16:02:03.648537+00:00"
     },
     "01bef0cfbad09097fabe": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-16T17:01:35.624243+00:00"
+      "updated_at": "2026-12-17T16:57:31.288541+00:00"
     },
     "01c3d87bcabde7e7204a": {
       "analysis_path": "episodes/2026-06-15/freedom-250-recap-with-bo-nickal-the-hand-anthropic-was-dealt-fox-buys-roku-bo-nickal-gavi-01c3d87bcabde7e7204a/analysis.json",
@@ -73,7 +90,7 @@
     },
     "051899097200feb616a8": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-16T17:01:35.633158+00:00"
+      "updated_at": "2026-12-17T16:57:31.297259+00:00"
     },
     "05c0879840cb181ce270": {
       "error": "SemiAnalysis Weekly / Ep. 032 - 300 Data Center Bans, 3 Projects Delayed: Moratoriums Explained (Datacenter, Energy) | Maya Barkin, Reyk Kn\u00fchtsen, Jordan Nanos: TranscriptUnavailable: no publisher transcript or YouTube captions found",
@@ -581,7 +598,7 @@
     },
     "175281075341808d6b36": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-16T17:01:35.631966+00:00"
+      "updated_at": "2026-12-17T16:57:31.296319+00:00"
     },
     "17957f26b83b90538284": {
       "status": "metadata_skipped",
@@ -1357,7 +1374,7 @@
     },
     "333a5f7d5ae8a67c9ff2": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-16T17:01:35.626381+00:00"
+      "updated_at": "2026-12-17T16:57:31.290448+00:00"
     },
     "3375dd124f57fef8e3f1": {
       "analysis_path": "episodes/2026-11-06/ramtin-naimi-the-state-of-venture-invest-like-the-best-ep-499-3375dd124f57fef8e3f1/analysis.json",
@@ -1433,7 +1450,7 @@
     },
     "35fd08da6de8b031c402": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-16T17:01:35.628608+00:00"
+      "updated_at": "2026-12-17T16:57:31.292881+00:00"
     },
     "36808c38af33bbb74359": {
       "status": "metadata_skipped",
@@ -2404,6 +2421,23 @@
       "status": "metadata_skipped",
       "updated_at": "2026-10-21T06:01:16.968704+00:00"
     },
+    "5ba69ed328ead6daf740": {
+      "analysis_path": "episodes/2026-12-17/what-s-next-in-ai-for-2027-rsi-biology-robotics-cybersecurity-5ba69ed328ead6daf740/analysis.json",
+      "error": "",
+      "feed_id": "no-priors",
+      "link": "https://www.youtube.com/watch?v=mWmSEsssR9Y",
+      "published": "2026-12-17T11:00:00+00:00",
+      "raw_transcript": "episodes/2026-12-17/what-s-next-in-ai-for-2027-rsi-biology-robotics-cybersecurity-5ba69ed328ead6daf740/transcript.txt",
+      "relevance_score": 3,
+      "request_path": "episodes/2026-12-17/what-s-next-in-ai-for-2027-rsi-biology-robotics-cybersecurity-5ba69ed328ead6daf740/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-17/what-s-next-in-ai-for-2027-rsi-biology-robotics-cybersecurity-5ba69ed328ead6daf740/summary.md",
+      "title": "What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity",
+      "transcript_path": "episodes/2026-12-17/what-s-next-in-ai-for-2027-rsi-biology-robotics-cybersecurity-5ba69ed328ead6daf740/transcript.md",
+      "transcript_source": "youtube_captions",
+      "transcript_source_url": "https://www.youtube.com/watch?v=mWmSEsssR9Y",
+      "updated_at": "2026-12-17T17:01:09.084545+00:00"
+    },
     "5c24bd5b343b0119f6c5": {
       "status": "metadata_skipped",
       "updated_at": "2026-11-05T07:06:06.528829+00:00"
@@ -3341,7 +3375,7 @@
     },
     "7d82a98d47d407dc92d3": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-16T17:01:35.621944+00:00"
+      "updated_at": "2026-12-17T16:57:31.286048+00:00"
     },
     "7dd80b52e14994e72ea3": {
       "status": "metadata_skipped",
@@ -3421,7 +3455,7 @@
     },
     "81d8330779a206fae30a": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-16T17:01:35.625205+00:00"
+      "updated_at": "2026-12-17T16:57:31.289507+00:00"
     },
     "821040ccd8cf95cf1ac9": {
       "status": "metadata_skipped",
@@ -4076,7 +4110,7 @@
     },
     "a0fb9b35ba159fb07115": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-16T17:01:35.629725+00:00"
+      "updated_at": "2026-12-17T16:57:31.294277+00:00"
     },
     "a18c11e4c6f8d808e927": {
       "analysis_path": "episodes/2026-06-21/building-the-most-ai-pilled-engineering-team-in-the-world-fiona-fung-manager-of-the-claude-a18c11e4c6f8d808e927/analysis.json",
@@ -4571,7 +4605,7 @@
     },
     "af6d7545386cdb7c5df5": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-16T17:01:35.627324+00:00"
+      "updated_at": "2026-12-17T16:57:31.291684+00:00"
     },
     "af9b59b0e2625ae59ee4": {
       "analysis_path": "episodes/2026-10-02/ep-034-engrams-how-deepseek-offloads-kv-cache-to-dram-and-ssd-core-research-jordan-nanos-c-af9b59b0e2625ae59ee4/analysis.json",
@@ -5458,7 +5492,7 @@
     },
     "d5c79b5794f5d515abc2": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-16T17:01:35.634562+00:00"
+      "updated_at": "2026-12-17T16:57:31.298258+00:00"
     },
     "d61e918cb65d3981a721": {
       "analysis_path": "episodes/2026-11-10/the-neuron-basis-goodfire-s-curt-tigges-on-agentic-interp-monosemanticity-reverse-engineer-d61e918cb65d3981a721/analysis.json",
@@ -5626,6 +5660,23 @@
       "error": "No Priors / What Chess.com Teaches US About Superhuman Capabilities, with CEO Erik Allebest: TranscriptUnavailable: no publisher transcript or YouTube captions found",
       "status": "transcript_error",
       "updated_at": "2026-08-24T16:01:46.284387+00:00"
+    },
+    "dedfa3f6dca6ae2de4f2": {
+      "analysis_path": "episodes/2026-12-17/a-gpu-for-biology-adrian-veres-sam-sinai-dyno-therapeutics-dedfa3f6dca6ae2de4f2/analysis.json",
+      "error": "",
+      "feed_id": "latent-space",
+      "link": "https://latent.space/p/dyno",
+      "published": "2026-12-17T02:22:56+00:00",
+      "raw_transcript": "episodes/2026-12-17/a-gpu-for-biology-adrian-veres-sam-sinai-dyno-therapeutics-dedfa3f6dca6ae2de4f2/transcript.txt",
+      "relevance_score": 5,
+      "request_path": "episodes/2026-12-17/a-gpu-for-biology-adrian-veres-sam-sinai-dyno-therapeutics-dedfa3f6dca6ae2de4f2/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-17/a-gpu-for-biology-adrian-veres-sam-sinai-dyno-therapeutics-dedfa3f6dca6ae2de4f2/summary.md",
+      "title": "\ud83d\udd2c A GPU for Biology \u2014 Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "transcript_path": "episodes/2026-12-17/a-gpu-for-biology-adrian-veres-sam-sinai-dyno-therapeutics-dedfa3f6dca6ae2de4f2/transcript.md",
+      "transcript_source": "publisher_transcript",
+      "transcript_source_url": "https://rss.beehiiv.com/podcasts/transcriptions/01a281c7-9b45-7b13-acdd-81a49fb54bfd.vtt",
+      "updated_at": "2026-12-17T17:01:09.087832+00:00"
     },
     "defd09c809d856758129": {
       "analysis_path": "episodes/2026-10-29/what-i-learned-about-power-from-lbj-and-robert-moses-defd09c809d856758129/analysis.json",
@@ -5830,6 +5881,23 @@
       "status": "metadata_skipped",
       "updated_at": "2026-10-27T07:04:18.423477+00:00"
     },
+    "e35dc0366e72a96c28ec": {
+      "analysis_path": "episodes/2026-12-17/the-state-of-agent-engineering-harrison-chase-julia-schottenstein-langchain-e35dc0366e72a96c28ec/analysis.json",
+      "error": "",
+      "feed_id": "latent-space",
+      "link": "https://latent.space/p/langchain-agents",
+      "published": "2026-12-17T14:07:52+00:00",
+      "raw_transcript": "episodes/2026-12-17/the-state-of-agent-engineering-harrison-chase-julia-schottenstein-langchain-e35dc0366e72a96c28ec/transcript.txt",
+      "relevance_score": 5,
+      "request_path": "episodes/2026-12-17/the-state-of-agent-engineering-harrison-chase-julia-schottenstein-langchain-e35dc0366e72a96c28ec/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-17/the-state-of-agent-engineering-harrison-chase-julia-schottenstein-langchain-e35dc0366e72a96c28ec/summary.md",
+      "title": "The State of Agent Engineering \u2014 Harrison Chase & Julia Schottenstein, LangChain",
+      "transcript_path": "episodes/2026-12-17/the-state-of-agent-engineering-harrison-chase-julia-schottenstein-langchain-e35dc0366e72a96c28ec/transcript.md",
+      "transcript_source": "publisher_transcript",
+      "transcript_source_url": "https://rss.beehiiv.com/podcasts/transcriptions/01a28361-39f7-7637-b2f4-a532cd18bd3a.vtt",
+      "updated_at": "2026-12-17T17:01:09.092254+00:00"
+    },
     "e43801e1f35d88bd75e0": {
       "analysis_path": "episodes/2026-07-01/the-coolest-diffusion-research-isn-t-in-llms-evan-feinberg-sergey-edunov-genesis-molecular-e43801e1f35d88bd75e0/analysis.json",
       "error": "",
@@ -5904,7 +5972,7 @@
     },
     "e5d47d1cfa1fcaff1e6d": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-16T17:01:35.630817+00:00"
+      "updated_at": "2026-12-17T16:57:31.295376+00:00"
     },
     "e64148a744e2b5227ca9": {
       "analysis_path": "episodes/2026-07-20/tyler-cowen-doesn-t-think-america-should-ban-chinese-ai-models-e64148a744e2b5227ca9/analysis.json",
@@ -6365,7 +6433,7 @@
     },
     "f8eb74171c905c9d5ce0": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-16T17:01:35.623253+00:00"
+      "updated_at": "2026-12-17T16:57:31.287537+00:00"
     },
     "f9b0862f3eccf09711fd": {
       "analysis_path": "episodes/2026-06-02/github-s-plan-for-agents-kyle-daigle-github-f9b0862f3eccf09711fd/analysis.json",

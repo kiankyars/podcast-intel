@@ -1171,3 +1171,26 @@ Agents, coding systems, developer tools, evals, harnesses, and real-world deploy
 - **Shaw says Terminal Bench tasks undergo model rollouts, deliberate cheating probes, independent checks and domain-expert review before acceptance.** [00:21:08] He recalls Nicholas Carlini finding bugs in early tasks and describes agents asked to exploit a task, other agents checking those trajectories, multiple human reviewers and public pull-request discussions. He notes even cheating probes can falsely claim success.
 - **Shaw says Harbor Hub already has millions of uploaded tasks, and agents account for the majority of its usage.** [00:36:33] He describes company-wide sharing of versioned tasks, says millions have been uploaded, and later says the API and CLI receive most usage from agents running experiments. No active-user, revenue or paid-customer count is given.
 - **Shaw says cloud sandbox support expanded Harbor from roughly eight to ten local rollouts to hundreds of concurrent cloud rollouts, with milestone checks and simulated users for longer tasks.** [00:07:57] He describes offloading environments to cloud sandboxes, checking intermediate milestones before a long task finishes and using a simulated user to interact with an agent over a multi-turn rollout. He says many sandbox providers still impose a 24-hour limit.
+
+<!-- episode:0191df4fd2eb6895ce42 -->
+## 2026-12-17 - [AI Cracked Riemann. But Can It Really Invent? | Kenneth Stanley (ex-OpenAI)](https://podcasters.spotify.com/pod/show/firstmark/episodes/AI-Cracked-Riemann--But-Can-It-Really-Invent---Kenneth-Stanley-ex-OpenAI-e3ueanl)
+
+- **Stanley says Lila Sciences aims to automate hypothesis generation, experiment design, robotic execution and result analysis in a repeating research loop.** [49:11] He describes planned AI science factories and says his open-endedness team is meant to generate interesting hypotheses and notice unexpected findings in results. He offers no achieved throughput or discovery rate in this interview.
+
+<!-- episode:5ba69ed328ead6daf740 -->
+## 2026-12-17 - [What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity](https://www.youtube.com/watch?v=mWmSEsssR9Y)
+
+- **Guo says robotics progress still hinges on transfer from computer use, dexterity, on-device compute and matching models to manufacturing constraints.** [11:46] She lists unresolved engineering questions while predicting more real-world deployment; Gil describes a small internal robotic-arm experiment as an anecdote rather than evidence of scaled commercial performance.
+
+<!-- episode:dedfa3f6dca6ae2de4f2 -->
+## 2026-12-17 - [🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics](https://latent.space/p/dyno)
+
+- **Dyno says its internal Phi agent layer lets experimental biologists run hundreds of model-assisted experiments without handling GPU allocation or model setup directly.** [00:55:19] The guests describe Phi coordinating biological models, compute and filters through prompts and feeding decisions back into physical experiments. They say the agent helps experts cover adjacent specialties, while the system still needs safeguards against costly bad recommendations.
+
+<!-- episode:e35dc0366e72a96c28ec -->
+## 2026-12-17 - [The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain](https://latent.space/p/langchain-agents)
+
+- **Schottenstein says LangChain assigned three engineers to an internal GTM agent that uses about 50 skills and combines customer calls, CRM, warehouse, Slack and email context.** [00:22:32] She describes proactive customer-health and opportunity alerts, weekly forecast guidance and inbox triage. She says skills encode how to query live systems rather than storing rapidly changing data, and that the agent is treated as an internal product.
+- **LangChain says enterprise agent identity and memory boundaries are unresolved enough that its current user-versus-organization memory placement still relies heavily on prompting.** [00:37:29] The guests describe agents acting for users or with service credentials, the risk of personal information leaking into shared memory, and uncertainty about who may read stored context. They say they handle much of tool authorization, while memory routing remains a work in progress.
+- **Chase says persistent agents need feedback about which goals and alerts matter, because proactive messages become harmful when they arrive too often or lack relevance.** [00:14:34] He says messaging an agent's user is easy, but learning what deserves an interruption and how often requires memory and continued feedback. He cites a sales-agent design that organizes goals around processes people can critique rather than one agent per account.
+- **LangChain describes LangSmith Engine as a persistent agent engineer that detects, groups and prioritizes problems in production traces.** [00:47:19] The guests say Engine sits on LangSmith observability traces, clusters failures and gives severity, including context and code failures; they also discuss spotting prompt injection and unmet user requests. Broader automatic product changes remain an aspiration rather than a demonstrated capability.

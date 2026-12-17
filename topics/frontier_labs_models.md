@@ -828,3 +828,27 @@ Frontier labs, model capabilities, training methods, scaling, and model economic
 - **Johnson describes Gemini post-training as supervised fine-tuning followed by reinforcement learning with rewards that can gate correctness, readability, scope control and hallucination.** [21:00] He described sampling multiple rollouts from the supervised checkpoint and evaluating them against a composite reward design; he said a post-training run can take weeks depending on model size and goals.
 - **Johnson judges the current gap between frontier closed-weight and open-weight models to be unusually large, while saying Google remains committed to Gemma and expects further open-weight catch-up.** [41:30] He contrasted midyear open-model progress with the current frontier and did not claim a measured gap size or predict when it would close.
 - **Johnson says Google already uses models to help plan evaluations, data and post-training experiments, including parallel agent exploration, but describes this as expert-guided research acceleration.** [49:15] He framed current recursive improvement as humans working with model-generated options rather than models autonomously running the full research loop.
+
+<!-- episode:0191df4fd2eb6895ce42 -->
+## 2026-12-17 - [AI Cracked Riemann. But Can It Really Invent? | Kenneth Stanley (ex-OpenAI)](https://podcasters.spotify.com/pod/show/firstmark/episodes/AI-Cracked-Riemann--But-Can-It-Really-Invent---Kenneth-Stanley-ex-OpenAI-e3ueanl)
+
+- **Stanley argues that current systems appear stronger at pursuing a defined objective than selecting a worthwhile objective on their own.** [09:12] He says one can work backward from a known mathematical target through many paths, while open-ended discovery follows promising directions without a specified endpoint. He explicitly says he does not know the training or operation behind the purported Riemann result and is speculating.
+- **Stanley says training on prior creative outputs can reinforce imitation, and proposes rewarding the process that led to an idea instead.** [20:20] He calls this the creative paradox and describes a proposed creative primer that reinforces surrounding conditions and reasoning, rather than the finished idea. He does not present it as a solved training recipe.
+- **Stanley says earlier search experiments found that optimizing directly for an ambitious distant goal could eliminate useful stepping stones.** [32:02] He calls this the objective paradox, explicitly limits it to ambitious goals whose intermediate path is unknown, and says his past AI search experiments found more interesting solutions when search lacked a fixed target. No experiment details or effect sizes are given here.
+
+<!-- episode:5ba69ed328ead6daf740 -->
+## 2026-12-17 - [What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity](https://www.youtube.com/watch?v=mWmSEsssR9Y)
+
+- **Gil says meaningful recursive self-improvement must make successive model iterations cheaper, faster, more accurate and repeatable.** [23:18] He attributes the four-part definition to a Databricks researcher and argues that AI-written code alone is insufficient if each new model requires more compute or longer training. He describes current AI-assisted development as a weaker form.
+
+<!-- episode:dedfa3f6dca6ae2de4f2 -->
+## 2026-12-17 - [🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics](https://latent.space/p/dyno)
+
+- **Dyno says DNA barcodes let it measure hundreds of thousands of distinct viral protein shells across organs in a single primate experiment, including designs that fail.** [00:18:04] Each capsid packages DNA identifying its own shell; sequencing tissue after exposure maps sequence to organ distribution. The team says it can control variant diversity and capture negative outcomes, unlike selection approaches that mainly recover survivors.
+- **Dyno is moving from sequence-only optimization toward a mechanistic model of receptor binding and capsid structure to guide translation and redesign.** [00:35:15] Sinai says the team combines animal and in-vitro measurements with structure-based models to identify which capsid interactions can change without breaking others. He calls this a gray-box approach and frames human translation as the thesis rather than an established result.
+- **Dyno says it released an open-weight protein design model with Nvidia and is prioritizing fast task-specific retraining over a single universal model.** [01:08:06] The guests describe Psi as a flow-matching model that trades some atom-level detail for cheaper scaling and control over binding or local protein changes. They say a new version is designed to fine-tune for a biologist's data within about 24 hours; no independent benchmark is supplied here.
+
+<!-- episode:e35dc0366e72a96c28ec -->
+## 2026-12-17 - [The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain](https://latent.space/p/langchain-agents)
+
+- **The host says LangChain is launching Raven One, a specialized model to inspect long agent trajectories, with up to five million tokens of traces and claimed much lower cost than Opus.** [00:01:29] The introductory narration describes a two-step projection-and-decision design and calls it roughly 450 times cheaper than Opus. The interview does not provide benchmark methods or a separate confirmation from the LangChain guests.

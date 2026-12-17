@@ -656,3 +656,13 @@ Export controls, national competition, regulation, defense, safety, and security
 
 - **Combs argues that outsourcing manufacturing weakened American innovation because companies lost the ability to learn by owning production end to end.** [42:37] He says financial incentives favored easier software-like returns, while domestic capacity in batteries, chips, biopharma and other physical systems eroded. He identifies production knowledge, robotics components and supply chains as linked constraints on rebuilding.
 - **Combs says defense procurement needs cheaper systems produced at far greater volume and speed alongside existing high-end platforms.** [1:14:59] He connects cost-plus incentives and an ossified supply chain to expensive, slow production, then calls for scaled output such as millions of autonomous drones. He says startups could supply both new systems and parts for incumbent primes.
+
+<!-- episode:5ba69ed328ead6daf740 -->
+## 2026-12-17 - [What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity](https://www.youtube.com/watch?v=mWmSEsssR9Y)
+
+- **Guo argues that automated vulnerability discovery is advancing faster than large organizations can validate and patch the findings.** [19:15] She says the limiting step is the engineering process that turns a found flaw into a tested fix across complex infrastructure, and expects a major change in development and security operations rather than only more detection tools. This is her forecast, without incident or remediation data in the episode.
+
+<!-- episode:dedfa3f6dca6ae2de4f2 -->
+## 2026-12-17 - [🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics](https://latent.space/p/dyno)
+
+- **Dyno says it works with OpenAI and Anthropic on evaluations of whether frontier models can solve expert viral-design tasks and predict biological functions.** [01:36:38] The guests describe using historical expert interview problems and staged viral-design predictions to compare models with human specialists and monitor capabilities relevant to biosecurity. They report rapid progress but provide no full benchmark protocol or independently checked scores here.

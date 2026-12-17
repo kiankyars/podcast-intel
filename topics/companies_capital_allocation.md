@@ -949,3 +949,8 @@ Company strategy, unit economics, incentives, compensation, financing, and inves
 
 - **Shaw says the Harbor team is launching Manifest as a company and Harbor Hub as its hosted, API-first product for agent evaluation workflows.** [00:33:54] He identifies Manifest as the new company around Harbor and describes Harbor Hub's publish, run, inspect, compare and rank workflow, including versioned public or private tasks, cached results and auditable runs. He says Terminal Bench already runs on Harbor Hub and uses it as the leaderboard system of record.
 - **Shaw expects company-specific private evaluations to matter more than public benchmarks for choosing and improving models.** [00:12:48] He says public benchmarks have served comparison and marketing, while companies increasingly build internal evaluations of their own work. He also says public benchmarks remain useful as third-party checks, but high-quality new tasks are constrained by expert authors and robust verifiers.
+
+<!-- episode:e35dc0366e72a96c28ec -->
+## 2026-12-17 - [The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain](https://latent.space/p/langchain-agents)
+
+- **LangChain says its commercial customers include roughly one-third of Fortune 2000 companies, with most using agent observability products.** [01:03:08] A company executive describes the share of Fortune 2000 customers and says commercial usage is concentrated in observability rather than the agent harness. The interview provides no contract, revenue or active-seat breakdown.

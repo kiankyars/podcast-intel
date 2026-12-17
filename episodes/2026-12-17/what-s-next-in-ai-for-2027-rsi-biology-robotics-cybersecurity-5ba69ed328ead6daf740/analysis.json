@@ -1,0 +1,56 @@
+{
+  "changed_views": [
+    "The rate of security patch validation, not only vulnerability discovery, may set the near-term impact of AI on cyber defense.",
+    "Recursive self-improvement claims need evidence about compute and cycle time, not only AI contribution to code."
+  ],
+  "entities": [
+    "Sarah Guo",
+    "Elad Gil",
+    "Databricks",
+    "Anthropic",
+    "OpenAI"
+  ],
+  "follow_ups": [
+    "Track measured time from AI-found vulnerability to validated deployed patch.",
+    "Assess future model-development cycles against compute cost, elapsed time, accuracy and repeatability.",
+    "Look for robotics deployments with measured reliability and unit economics."
+  ],
+  "relevance_score": 3,
+  "signals": [
+    {
+      "category": "policy_geopolitics_security",
+      "claim": "Guo argues that automated vulnerability discovery is advancing faster than large organizations can validate and patch the findings.",
+      "confidence": "medium",
+      "evidence": "She says the limiting step is the engineering process that turns a found flaw into a tested fix across complex infrastructure, and expects a major change in development and security operations rather than only more detection tools. This is her forecast, without incident or remediation data in the episode.",
+      "kind": "forecast",
+      "timestamp": "19:15"
+    },
+    {
+      "category": "frontier_labs_models",
+      "claim": "Gil says meaningful recursive self-improvement must make successive model iterations cheaper, faster, more accurate and repeatable.",
+      "confidence": "medium",
+      "evidence": "He attributes the four-part definition to a Databricks researcher and argues that AI-written code alone is insufficient if each new model requires more compute or longer training. He describes current AI-assisted development as a weaker form.",
+      "kind": "opinion",
+      "timestamp": "23:18"
+    },
+    {
+      "category": "applications_business_models",
+      "claim": "Gil predicts deep AI users and companies will advance much faster than most people over the next year or two, creating a temporary adoption gap.",
+      "confidence": "low",
+      "evidence": "He estimates most people will see useful assistants but little immediate change to daily life, while a small group working intensively with AI may be much more productive. The 99-to-1 split is an illustrative forecast, not survey evidence.",
+      "kind": "forecast",
+      "timestamp": "24:24"
+    },
+    {
+      "category": "agents_developer_tools",
+      "claim": "Guo says robotics progress still hinges on transfer from computer use, dexterity, on-device compute and matching models to manufacturing constraints.",
+      "confidence": "medium",
+      "evidence": "She lists unresolved engineering questions while predicting more real-world deployment; Gil describes a small internal robotic-arm experiment as an anecdote rather than evidence of scaled commercial performance.",
+      "kind": "forecast",
+      "timestamp": "11:46"
+    }
+  ],
+  "skip_reason": "",
+  "summary": "Sarah Guo and Elad Gil offer forecasts rather than new operating results. The most useful distinctions are between AI-assisted model development and self-improvement that actually lowers compute and time per iteration, and between rapid vulnerability discovery and an organization's slower ability to validate and patch flaws. They also discuss possible divergence in AI adoption. Their claims about mathematical breakthroughs, future biomedical capabilities and productivity are not independently established in this conversation.",
+  "why_it_matters": "The proposed tests for genuine recursive improvement and the security response bottleneck are useful ways to examine 2027 claims. Most other predictions are broad and should be revisited against measured deployments and outcomes."
+}
