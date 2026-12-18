@@ -1144,3 +1144,9 @@ AI products, adoption, pricing, distribution, labor effects, and application-lay
 ## 2026-12-17 - [The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain](https://latent.space/p/langchain-agents)
 
 - **LangChain keeps its LangGraph harness open source while selling the agent server, distributed runtime, state management and governance layers.** [00:08:02] The guests distinguish the open runtime from proprietary LangSmith services with conversation threads, interrupts, queuing and horizontally scaled execution, framing the harness as code customers should control.
+
+<!-- episode:9fec343eea02e45af551 -->
+## 2026-12-18 - [Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes](https://latent.space/p/atlassian)
+
+- **Cannon-Brookes says Atlassian's Teamwork Graph contains more than 250 billion objects and connections and has saved 20% to more than 40% of tokens on some equivalent agent tasks.** [00:22:40] He gives the aggregate graph size and describes permissioned retrieval of relevant work items, documents and external links. He says comparisons with and without the graph show token savings, but does not specify the tasks, sample or quality measurement.
+- **Atlassian built an internal Story Factory to turn pull requests and code into user-facing text, images and video as software output accelerates.** [00:14:07] Cannon-Brookes says faster code production has left more features without clear user awareness, so the system converts code changes into programmable assets for creative teams. He describes the internal workflow rather than measured adoption or revenue impact.

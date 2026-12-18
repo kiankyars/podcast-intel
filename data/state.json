@@ -27,7 +27,7 @@
     },
     "01bef0cfbad09097fabe": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-17T16:57:31.288541+00:00"
+      "updated_at": "2026-12-18T17:02:31.670342+00:00"
     },
     "01c3d87bcabde7e7204a": {
       "analysis_path": "episodes/2026-06-15/freedom-250-recap-with-bo-nickal-the-hand-anthropic-was-dealt-fox-buys-roku-bo-nickal-gavi-01c3d87bcabde7e7204a/analysis.json",
@@ -90,7 +90,7 @@
     },
     "051899097200feb616a8": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-17T16:57:31.297259+00:00"
+      "updated_at": "2026-12-18T17:02:31.678794+00:00"
     },
     "05c0879840cb181ce270": {
       "error": "SemiAnalysis Weekly / Ep. 032 - 300 Data Center Bans, 3 Projects Delayed: Moratoriums Explained (Datacenter, Energy) | Maya Barkin, Reyk Kn\u00fchtsen, Jordan Nanos: TranscriptUnavailable: no publisher transcript or YouTube captions found",
@@ -598,7 +598,7 @@
     },
     "175281075341808d6b36": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-17T16:57:31.296319+00:00"
+      "updated_at": "2026-12-18T17:02:31.677735+00:00"
     },
     "17957f26b83b90538284": {
       "status": "metadata_skipped",
@@ -1374,7 +1374,7 @@
     },
     "333a5f7d5ae8a67c9ff2": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-17T16:57:31.290448+00:00"
+      "updated_at": "2026-12-18T17:02:31.672363+00:00"
     },
     "3375dd124f57fef8e3f1": {
       "analysis_path": "episodes/2026-11-06/ramtin-naimi-the-state-of-venture-invest-like-the-best-ep-499-3375dd124f57fef8e3f1/analysis.json",
@@ -1450,7 +1450,7 @@
     },
     "35fd08da6de8b031c402": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-17T16:57:31.292881+00:00"
+      "updated_at": "2026-12-18T17:02:31.674514+00:00"
     },
     "36808c38af33bbb74359": {
       "status": "metadata_skipped",
@@ -3375,7 +3375,7 @@
     },
     "7d82a98d47d407dc92d3": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-17T16:57:31.286048+00:00"
+      "updated_at": "2026-12-18T17:02:31.668366+00:00"
     },
     "7dd80b52e14994e72ea3": {
       "status": "metadata_skipped",
@@ -3455,7 +3455,7 @@
     },
     "81d8330779a206fae30a": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-17T16:57:31.289507+00:00"
+      "updated_at": "2026-12-18T17:02:31.671346+00:00"
     },
     "821040ccd8cf95cf1ac9": {
       "status": "metadata_skipped",
@@ -4091,6 +4091,23 @@
       "transcript_source_url": "https://www.latent.space/p/jev",
       "updated_at": "2026-09-22T17:30:41.782772+00:00"
     },
+    "9fec343eea02e45af551": {
+      "analysis_path": "episodes/2026-12-18/dark-factories-are-total-bullshit-atlassian-ceo-mike-cannon-brookes-9fec343eea02e45af551/analysis.json",
+      "error": "",
+      "feed_id": "latent-space",
+      "link": "https://latent.space/p/atlassian",
+      "published": "2026-12-18T15:00:00+00:00",
+      "raw_transcript": "episodes/2026-12-18/dark-factories-are-total-bullshit-atlassian-ceo-mike-cannon-brookes-9fec343eea02e45af551/transcript.txt",
+      "relevance_score": 5,
+      "request_path": "episodes/2026-12-18/dark-factories-are-total-bullshit-atlassian-ceo-mike-cannon-brookes-9fec343eea02e45af551/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-18/dark-factories-are-total-bullshit-atlassian-ceo-mike-cannon-brookes-9fec343eea02e45af551/summary.md",
+      "title": "Dark Factories Are Total Bullshit \u2014 Atlassian CEO Mike Cannon-Brookes",
+      "transcript_path": "episodes/2026-12-18/dark-factories-are-total-bullshit-atlassian-ceo-mike-cannon-brookes-9fec343eea02e45af551/transcript.md",
+      "transcript_source": "publisher_transcript",
+      "transcript_source_url": "https://rss.beehiiv.com/podcasts/transcriptions/01a2890f-b1fd-7797-a42a-25661d0370f3.vtt",
+      "updated_at": "2026-12-18T17:03:34.981701+00:00"
+    },
     "a001f48e8eb1cda31b9b": {
       "analysis_path": "episodes/2026-12-08/ep-046-amazon-built-an-sram-chip-to-sell-fast-tokens-ai-accelerators-myron-xie-clara-ee-jo-a001f48e8eb1cda31b9b/analysis.json",
       "error": "",
@@ -4110,7 +4127,7 @@
     },
     "a0fb9b35ba159fb07115": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-17T16:57:31.294277+00:00"
+      "updated_at": "2026-12-18T17:02:31.675586+00:00"
     },
     "a18c11e4c6f8d808e927": {
       "analysis_path": "episodes/2026-06-21/building-the-most-ai-pilled-engineering-team-in-the-world-fiona-fung-manager-of-the-claude-a18c11e4c6f8d808e927/analysis.json",
@@ -4605,7 +4622,7 @@
     },
     "af6d7545386cdb7c5df5": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-17T16:57:31.291684+00:00"
+      "updated_at": "2026-12-18T17:02:31.673450+00:00"
     },
     "af9b59b0e2625ae59ee4": {
       "analysis_path": "episodes/2026-10-02/ep-034-engrams-how-deepseek-offloads-kv-cache-to-dram-and-ssd-core-research-jordan-nanos-c-af9b59b0e2625ae59ee4/analysis.json",
@@ -4682,6 +4699,10 @@
     "b26e62a48f943efab72d": {
       "status": "metadata_skipped",
       "updated_at": "2026-10-15T06:00:20.336891+00:00"
+    },
+    "b28585afce849c302fc2": {
+      "status": "metadata_skipped",
+      "updated_at": "2026-12-18T17:02:31.665580+00:00"
     },
     "b3635570050fd3dc37b9": {
       "status": "metadata_skipped",
@@ -5972,7 +5993,7 @@
     },
     "e5d47d1cfa1fcaff1e6d": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-17T16:57:31.295376+00:00"
+      "updated_at": "2026-12-18T17:02:31.676662+00:00"
     },
     "e64148a744e2b5227ca9": {
       "analysis_path": "episodes/2026-07-20/tyler-cowen-doesn-t-think-america-should-ban-chinese-ai-models-e64148a744e2b5227ca9/analysis.json",
@@ -6241,6 +6262,10 @@
       "status": "metadata_skipped",
       "updated_at": "2026-10-21T06:01:16.968069+00:00"
     },
+    "f0a9dde25d7661df14c4": {
+      "status": "metadata_skipped",
+      "updated_at": "2026-12-18T17:02:31.667298+00:00"
+    },
     "f1579f2f33f6c1164989": {
       "analysis_path": "episodes/2026-11-11/zach-reitano-building-ro-and-why-healthcare-should-be-50-of-gdp-invest-like-the-best-ep-50-f1579f2f33f6c1164989/analysis.json",
       "error": "",
@@ -6433,7 +6458,7 @@
     },
     "f8eb74171c905c9d5ce0": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-17T16:57:31.287537+00:00"
+      "updated_at": "2026-12-18T17:02:31.669367+00:00"
     },
     "f9b0862f3eccf09711fd": {
       "analysis_path": "episodes/2026-06-02/github-s-plan-for-agents-kyle-daigle-github-f9b0862f3eccf09711fd/analysis.json",
