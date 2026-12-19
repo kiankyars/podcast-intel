@@ -27,7 +27,7 @@
     },
     "01bef0cfbad09097fabe": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-18T17:02:31.670342+00:00"
+      "updated_at": "2026-12-19T17:05:20.344830+00:00"
     },
     "01c3d87bcabde7e7204a": {
       "analysis_path": "episodes/2026-06-15/freedom-250-recap-with-bo-nickal-the-hand-anthropic-was-dealt-fox-buys-roku-bo-nickal-gavi-01c3d87bcabde7e7204a/analysis.json",
@@ -1048,6 +1048,10 @@
       "status": "metadata_skipped",
       "updated_at": "2026-11-17T14:25:05.371285+00:00"
     },
+    "24fbb17322d3757837fa": {
+      "status": "metadata_skipped",
+      "updated_at": "2026-12-19T17:05:20.339377+00:00"
+    },
     "251c782d236be2666d84": {
       "status": "metadata_skipped",
       "updated_at": "2026-11-04T07:03:39.258380+00:00"
@@ -1374,7 +1378,7 @@
     },
     "333a5f7d5ae8a67c9ff2": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-18T17:02:31.672363+00:00"
+      "updated_at": "2026-12-19T17:05:20.346858+00:00"
     },
     "3375dd124f57fef8e3f1": {
       "analysis_path": "episodes/2026-11-06/ramtin-naimi-the-state-of-venture-invest-like-the-best-ep-499-3375dd124f57fef8e3f1/analysis.json",
@@ -1450,7 +1454,7 @@
     },
     "35fd08da6de8b031c402": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-18T17:02:31.674514+00:00"
+      "updated_at": "2026-12-19T17:05:20.348817+00:00"
     },
     "36808c38af33bbb74359": {
       "status": "metadata_skipped",
@@ -1588,6 +1592,10 @@
     "3b33243b0fba663dd495": {
       "status": "metadata_skipped",
       "updated_at": "2026-12-14T16:58:26.102702+00:00"
+    },
+    "3bdc1a54d96397cd538e": {
+      "status": "metadata_skipped",
+      "updated_at": "2026-12-19T17:05:20.337726+00:00"
     },
     "3cb0cb256e144a024dd6": {
       "analysis_path": "episodes/2026-07-09/meta-releases-muse-1-1-gpt-5-6-sol-reactions-new-robot-hand-alert-eric-seufert-bernt-b-rni-3cb0cb256e144a024dd6/analysis.json",
@@ -3375,7 +3383,7 @@
     },
     "7d82a98d47d407dc92d3": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-18T17:02:31.668366+00:00"
+      "updated_at": "2026-12-19T17:05:20.342839+00:00"
     },
     "7dd80b52e14994e72ea3": {
       "status": "metadata_skipped",
@@ -3455,7 +3463,7 @@
     },
     "81d8330779a206fae30a": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-18T17:02:31.671346+00:00"
+      "updated_at": "2026-12-19T17:05:20.345857+00:00"
     },
     "821040ccd8cf95cf1ac9": {
       "status": "metadata_skipped",
@@ -4127,7 +4135,7 @@
     },
     "a0fb9b35ba159fb07115": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-18T17:02:31.675586+00:00"
+      "updated_at": "2026-12-19T17:05:20.349780+00:00"
     },
     "a18c11e4c6f8d808e927": {
       "analysis_path": "episodes/2026-06-21/building-the-most-ai-pilled-engineering-team-in-the-world-fiona-fung-manager-of-the-claude-a18c11e4c6f8d808e927/analysis.json",
@@ -4530,6 +4538,23 @@
       "status": "metadata_skipped",
       "updated_at": "2026-11-19T06:59:34.281095+00:00"
     },
+    "adfb3a269db01d35a354": {
+      "analysis_path": "episodes/2026-12-18/ai-am-the-network-will-know-you-agent-frontiers-6-3-s-taste-anthropic-pr-glass-steagall-fo-adfb3a269db01d35a354/analysis.json",
+      "error": "",
+      "feed_id": "cognitive-revolution",
+      "link": "https://www.cognitiverevolution.ai/ai-am-the-network-will-know-you-agent-frontiers-6-3-s-taste-anthropic-pr-glass-steagall-for-ai/",
+      "published": "2026-12-18T21:11:46+00:00",
+      "raw_transcript": "episodes/2026-12-18/ai-am-the-network-will-know-you-agent-frontiers-6-3-s-taste-anthropic-pr-glass-steagall-fo-adfb3a269db01d35a354/transcript.txt",
+      "relevance_score": 4,
+      "request_path": "episodes/2026-12-18/ai-am-the-network-will-know-you-agent-frontiers-6-3-s-taste-anthropic-pr-glass-steagall-fo-adfb3a269db01d35a354/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-18/ai-am-the-network-will-know-you-agent-frontiers-6-3-s-taste-anthropic-pr-glass-steagall-fo-adfb3a269db01d35a354/summary.md",
+      "title": "AI:AM: The Network Will Know You: Agent Frontiers, 6.3's Taste, Anthropic PR, Glass\u2013Steagall for AI?",
+      "transcript_path": "episodes/2026-12-18/ai-am-the-network-will-know-you-agent-frontiers-6-3-s-taste-anthropic-pr-glass-steagall-fo-adfb3a269db01d35a354/transcript.md",
+      "transcript_source": "episode_page_transcript",
+      "transcript_source_url": "https://www.cognitiverevolution.ai/ai-am-the-network-will-know-you-agent-frontiers-6-3-s-taste-anthropic-pr-glass-steagall-for-ai/",
+      "updated_at": "2026-12-19T17:07:31.455027+00:00"
+    },
     "ae1be3689eb95a8c6676": {
       "error": "Invest Like the Best / Walter Russell Mead - How America Keeps Winning - [Invest Like the Best, EP.490]: TranscriptUnavailable: no publisher transcript or YouTube captions found",
       "status": "transcript_error",
@@ -4622,7 +4647,7 @@
     },
     "af6d7545386cdb7c5df5": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-18T17:02:31.673450+00:00"
+      "updated_at": "2026-12-19T17:05:20.347820+00:00"
     },
     "af9b59b0e2625ae59ee4": {
       "analysis_path": "episodes/2026-10-02/ep-034-engrams-how-deepseek-offloads-kv-cache-to-dram-and-ssd-core-research-jordan-nanos-c-af9b59b0e2625ae59ee4/analysis.json",
@@ -4702,7 +4727,7 @@
     },
     "b28585afce849c302fc2": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-18T17:02:31.665580+00:00"
+      "updated_at": "2026-12-19T17:05:20.340649+00:00"
     },
     "b3635570050fd3dc37b9": {
       "status": "metadata_skipped",
@@ -5993,7 +6018,7 @@
     },
     "e5d47d1cfa1fcaff1e6d": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-18T17:02:31.676662+00:00"
+      "updated_at": "2026-12-19T17:05:20.350751+00:00"
     },
     "e64148a744e2b5227ca9": {
       "analysis_path": "episodes/2026-07-20/tyler-cowen-doesn-t-think-america-should-ban-chinese-ai-models-e64148a744e2b5227ca9/analysis.json",
@@ -6264,7 +6289,7 @@
     },
     "f0a9dde25d7661df14c4": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-18T17:02:31.667298+00:00"
+      "updated_at": "2026-12-19T17:05:20.341863+00:00"
     },
     "f1579f2f33f6c1164989": {
       "analysis_path": "episodes/2026-11-11/zach-reitano-building-ro-and-why-healthcare-should-be-50-of-gdp-invest-like-the-best-ep-50-f1579f2f33f6c1164989/analysis.json",
@@ -6458,7 +6483,7 @@
     },
     "f8eb74171c905c9d5ce0": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-18T17:02:31.669367+00:00"
+      "updated_at": "2026-12-19T17:05:20.343857+00:00"
     },
     "f9b0862f3eccf09711fd": {
       "analysis_path": "episodes/2026-06-02/github-s-plan-for-agents-kyle-daigle-github-f9b0862f3eccf09711fd/analysis.json",

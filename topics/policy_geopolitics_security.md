@@ -666,3 +666,8 @@ Export controls, national competition, regulation, defense, safety, and security
 ## 2026-12-17 - [🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics](https://latent.space/p/dyno)
 
 - **Dyno says it works with OpenAI and Anthropic on evaluations of whether frontier models can solve expert viral-design tasks and predict biological functions.** [01:36:38] The guests describe using historical expert interview problems and staged viral-design predictions to compare models with human specialists and monitor capabilities relevant to biosecurity. They report rapid progress but provide no full benchmark protocol or independently checked scores here.
+
+<!-- episode:adfb3a269db01d35a354 -->
+## 2026-12-18 - [AI:AM: The Network Will Know You: Agent Frontiers, 6.3's Taste, Anthropic PR, Glass–Steagall for AI?](https://www.cognitiverevolution.ai/ai-am-the-network-will-know-you-agent-frontiers-6-3-s-taste-anthropic-pr-glass-steagall-for-ai/)
+
+- **Deepgram says it has withheld voice cloning while waiting for stronger controls such as fingerprinting and watermarking.** [56:51] Stephenson states Deepgram has not allowed voice cloning to date and argues for technical detection and industry protocols. The clip does not establish whether those controls are now sufficient.

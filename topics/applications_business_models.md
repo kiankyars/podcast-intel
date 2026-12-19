@@ -1150,3 +1150,8 @@ AI products, adoption, pricing, distribution, labor effects, and application-lay
 
 - **Cannon-Brookes says Atlassian's Teamwork Graph contains more than 250 billion objects and connections and has saved 20% to more than 40% of tokens on some equivalent agent tasks.** [00:22:40] He gives the aggregate graph size and describes permissioned retrieval of relevant work items, documents and external links. He says comparisons with and without the graph show token savings, but does not specify the tasks, sample or quality measurement.
 - **Atlassian built an internal Story Factory to turn pull requests and code into user-facing text, images and video as software output accelerates.** [00:14:07] Cannon-Brookes says faster code production has left more features without clear user awareness, so the system converts code changes into programmable assets for creative teams. He describes the internal workflow rather than measured adoption or revenue impact.
+
+<!-- episode:adfb3a269db01d35a354 -->
+## 2026-12-18 - [AI:AM: The Network Will Know You: Agent Frontiers, 6.3's Taste, Anthropic PR, Glass–Steagall for AI?](https://www.cognitiverevolution.ai/ai-am-the-network-will-know-you-agent-frontiers-6-3-s-taste-anthropic-pr-glass-steagall-for-ai/)
+
+- **Deepgram's CEO argues that voice agents requiring responses within about 100 milliseconds favor systems optimized for real time over simply scaling an end-to-end model.** [03:12] Scott Stephenson cites a 100-millisecond response constraint for voice agents and self-driving systems. This is his architectural argument, not a comparative latency benchmark in the episode.

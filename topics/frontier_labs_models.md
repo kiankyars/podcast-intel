@@ -852,3 +852,8 @@ Frontier labs, model capabilities, training methods, scaling, and model economic
 ## 2026-12-17 - [The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain](https://latent.space/p/langchain-agents)
 
 - **The host says LangChain is launching Raven One, a specialized model to inspect long agent trajectories, with up to five million tokens of traces and claimed much lower cost than Opus.** [00:01:29] The introductory narration describes a two-step projection-and-decision design and calls it roughly 450 times cheaper than Opus. The interview does not provide benchmark methods or a separate confirmation from the LangChain guests.
+
+<!-- episode:adfb3a269db01d35a354 -->
+## 2026-12-18 - [AI:AM: The Network Will Know You: Agent Frontiers, 6.3's Taste, Anthropic PR, Glass–Steagall for AI?](https://www.cognitiverevolution.ai/ai-am-the-network-will-know-you-agent-frontiers-6-3-s-taste-anthropic-pr-glass-steagall-for-ai/)
+
+- **Orbital Industries says its molecular simulation can show protein-folding events, but a roughly 100-nanosecond run samples too few events to estimate properties such as folding temperature reliably.** [1:03:26] Tim Duignan says the run requires millions of calculations yet yields only a handful of folding events, while thousands would be needed for convergence. The clip provides no independent validation or full-size protein result.
