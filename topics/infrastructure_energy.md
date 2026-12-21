@@ -368,3 +368,8 @@ Data centers, power, cooling, networking, capital expenditure, and physical cons
 
 - **Carrman Industries CEO David Tearse says the company has nearly 3 GW of customer demand and is building a Torrance factory designed for 2 GW of annual cooling-and-power-system output, with first deployments planned for summer 2027.** [01:28:00] He described the factory as under construction, distinguished customer demand from deployed capacity, and gave the initial shipment timing.
 - **Tearse says Carrman's CO2-based cooling design reduces the mechanical-yard footprint by about 80% and uses no cooling water; he argues lower noise and faster local approval may matter more than small equipment-cost differences.** [01:29:00] He connected refrigerant choice, larger slower fans, water consumption, and community acceptance, and said total installed cost is below incumbent solutions.
+
+<!-- episode:c251afa078231430cce7 -->
+## 2026-12-21 - [How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed](https://latent.space/p/yc-ai)
+
+- **Friedman says Boom Supersonic is developing gas turbines for data centers as an earlier revenue source that could help fund its longer aircraft program.** [00:40:42] He describes adapting Boom's jet-engine work to power generation and says data-center sales could finance supersonic aircraft development; the episode provides no order book, turbine performance, or realized profit figures.

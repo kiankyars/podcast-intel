@@ -954,3 +954,9 @@ Company strategy, unit economics, incentives, compensation, financing, and inves
 ## 2026-12-17 - [The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain](https://latent.space/p/langchain-agents)
 
 - **LangChain says its commercial customers include roughly one-third of Fortune 2000 companies, with most using agent observability products.** [01:03:08] A company executive describes the share of Fortune 2000 customers and says commercial usage is concentrated in observability rather than the agent harness. The interview provides no contract, revenue or active-seat breakdown.
+
+<!-- episode:c251afa078231430cce7 -->
+## 2026-12-21 - [How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed](https://latent.space/p/yc-ai)
+
+- **Friedman says some YC companies have reached about $10 million ARR with four-person teams and that enterprise-focused startups are hiring salespeople faster than engineers.** [00:52:31] He gives the four-person example at 52:31 and says he is seeing early teams with roughly two salespeople per engineer at 53:24. These are selected observations, not a measured YC-wide distribution.
+- **Friedman says hard-tech companies rose from about 5–10% of historical YC batches to more than 20% of the most recent batch.** [01:01:46] He states the approximate shares and points to more founder interest and greater venture funding for hard tech; he says the increase is not simply a retreat from software. Batch definitions and underlying counts are not supplied.

@@ -1155,3 +1155,9 @@ AI products, adoption, pricing, distribution, labor effects, and application-lay
 ## 2026-12-18 - [AI:AM: The Network Will Know You: Agent Frontiers, 6.3's Taste, Anthropic PR, Glass–Steagall for AI?](https://www.cognitiverevolution.ai/ai-am-the-network-will-know-you-agent-frontiers-6-3-s-taste-anthropic-pr-glass-steagall-for-ai/)
 
 - **Deepgram's CEO argues that voice agents requiring responses within about 100 milliseconds favor systems optimized for real time over simply scaling an end-to-end model.** [03:12] Scott Stephenson cites a 100-millisecond response constraint for voice agents and self-driving systems. This is his architectural argument, not a comparative latency benchmark in the episode.
+
+<!-- episode:c251afa078231430cce7 -->
+## 2026-12-21 - [How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed](https://latent.space/p/yc-ai)
+
+- **Friedman says multiple YC summer 2026 companies went from zero to roughly $2 million in annual recurring revenue during the three-month batch, a pace he says no pre-AI YC company reached.** [00:46:59] He contrasts the current batch with the earlier benchmark of reaching $1 million in revenue about two years after YC, and attributes the change to faster product development and larger early AI-agent contracts. The interview does not name the companies or supply cohort records.
+- **YC has built an internal sales CRM for founders and plans public versions of a broader Bookface suite covering sales, hiring, fundraising, and back-office tasks.** [00:13:52] Friedman says recent batches use the private tools, YC measures whether they are founders' primary tools, and the public versions are planned for the next year. He describes the CRM as aimed at the earliest-stage companies that later graduate to more complex products.

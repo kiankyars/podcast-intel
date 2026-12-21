@@ -508,3 +508,8 @@ GPUs, accelerators, memory, networking, foundries, semiconductor equipment, and 
 ## 2026-12-09 - [War on Cloudflare, Apollo Elevates John Zito, Perfect Sparks AI Media Debate | RJ Scaringe & Dara Khosrowshahi, Rick Wilmer, Kristen Michal, Amir Sadeghian, Pejman Nozad](https://share.transistor.fm/s/001b291a)
 
 - **Scaringe says the D2 will use four Rivian-designed 800-TOPS inference chips manufactured with TSMC, versus two chips in the consumer vehicle.** [00:40:00] He linked the four-chip configuration to the compute needs of Rivian's end-to-end large driving model and said the chip is in production.
+
+<!-- episode:c251afa078231430cce7 -->
+## 2026-12-21 - [How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed](https://latent.space/p/yc-ai)
+
+- **YC assembled a GPU cluster with Together AI and other partners, but Friedman says its available capacity booked out immediately and could not be opened to startups beyond YC.** [00:36:46] He describes the allocation program and says a YC partner is working to secure more capacity. No GPU count, contract terms, or utilization figures are disclosed.

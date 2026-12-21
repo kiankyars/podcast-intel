@@ -1,0 +1,36 @@
+{
+  "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a298e4-0569-7131-9ab3-9186861ac98a/01a298e4-079b-7a7e-9bf2-fa03f9dd4276.mp3",
+  "description_html": "<p><b>The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator\u2019s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed YC itself and what that means for the next generation of founders.</b></p>    <p><a href=\"https://youtu.be/Jb9useQG_TE\">Watch the full conversation on YouTube.</a></p>    <p><b>In this episode</b></p>   <ul>\n<li><p>Why YC\u2019s codebase blew past 4 million lines</p></li>\n<li><p>How Bookface evolved into a suite of software for founders</p></li>\n<li><p>Most YC partners are writing code again</p></li>\n<li><p>YC becoming an early customer of its own startups</p></li>\n<li><p>Building AI avatars of YC partners</p></li>\n<li><p>GPU access for YC startups and data centers in space</p></li>\n<li><p>How founders can go from zero to $2M ARR during a YC batch</p></li>\n<li><p>Why founders can now pivot several times in one batch</p></li>\n<li><p>Hard tech\u2019s growing share of YC startups</p></li>\n</ul>    <p><b>Chapters</b></p>    <p>0:00 Cold open<br>0:48 Introducing Jared Friedman<br>1:45 The viral YC codebase chart<br>4:49 How YC built its internal software<br>6:03 Inside Bookface<br>12:43 Software tools for founders<br>17:28 YC partners writing code<br>20:57 YC as a customer<br>24:38 AI avatars of YC partners<br>36:37 GPU access<br>43:19 StarCloud<br>46:10 AI-native startup batches<br>49:11 Faster pivots<br>57:48 Agent Phone<br>1:01:46 Hard tech\u2019s rise</p>    <p><a href=\"https://x.com/snowmaker\">Jared Friedman</a> \u00b7 <a href=\"https://www.ycombinator.com/\">Y Combinator</a></p>",
+  "description_text": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator\u2019s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed YC itself and what that means for the next generation of founders.\n\nWatch the full conversation on YouTube.\n\nIn this episode\n\nWhy YC\u2019s codebase blew past 4 million lines\n\nHow Bookface evolved into a suite of software for founders\n\nMost YC partners are writing code again\n\nYC becoming an early customer of its own startups\n\nBuilding AI avatars of YC partners\n\nGPU access for YC startups and data centers in space\n\nHow founders can go from zero to $2M ARR during a YC batch\n\nWhy founders can now pivot several times in one batch\n\nHard tech\u2019s growing share of YC startups\n\nChapters\n\n0:00 Cold open\n0:48 Introducing Jared Friedman\n1:45 The viral YC codebase chart\n4:49 How YC built its internal software\n6:03 Inside Bookface\n12:43 Software tools for founders\n17:28 YC partners writing code\n20:57 YC as a customer\n24:38 AI avatars of YC partners\n36:37 GPU access\n43:19 StarCloud\n46:10 AI-native startup batches\n49:11 Faster pivots\n57:48 Agent Phone\n1:01:46 Hard tech\u2019s rise\n\nJared Friedman \u00b7 Y Combinator",
+  "duration_seconds": 4120,
+  "feed_id": "latent-space",
+  "feed_name": "Latent Space",
+  "feed_priority": 9,
+  "id": "c251afa078231430cce7",
+  "link": "https://latent.space/p/yc-ai",
+  "published": "2026-12-21T16:00:00+00:00",
+  "title": "How Y Combinator Reinvented Itself for AI \u2014 Jared Friedman | Forward Deployed",
+  "transcript_source": "publisher_transcript",
+  "transcript_source_url": "https://rss.beehiiv.com/podcasts/transcriptions/01a298ea-671e-797a-ab23-1e620f09fda3.vtt",
+  "transcript_urls": [
+    {
+      "rel": "",
+      "type": "text/vtt",
+      "url": "https://rss.beehiiv.com/podcasts/transcriptions/01a298ea-671e-797a-ab23-1e620f09fda3.vtt"
+    }
+  ],
+  "web_links": [
+    {
+      "text": "Watch the full conversation on YouTube.",
+      "url": "https://youtu.be/Jb9useQG_TE"
+    },
+    {
+      "text": "Jared Friedman",
+      "url": "https://x.com/snowmaker"
+    },
+    {
+      "text": "Y Combinator",
+      "url": "https://www.ycombinator.com/"
+    }
+  ]
+}

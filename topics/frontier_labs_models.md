@@ -857,3 +857,8 @@ Frontier labs, model capabilities, training methods, scaling, and model economic
 ## 2026-12-18 - [AI:AM: The Network Will Know You: Agent Frontiers, 6.3's Taste, Anthropic PR, Glass–Steagall for AI?](https://www.cognitiverevolution.ai/ai-am-the-network-will-know-you-agent-frontiers-6-3-s-taste-anthropic-pr-glass-steagall-for-ai/)
 
 - **Orbital Industries says its molecular simulation can show protein-folding events, but a roughly 100-nanosecond run samples too few events to estimate properties such as folding temperature reliably.** [1:03:26] Tim Duignan says the run requires millions of calculations yet yields only a handful of folding events, while thousands would be needed for convergence. The clip provides no independent validation or full-size protein result.
+
+<!-- episode:c251afa078231430cce7 -->
+## 2026-12-21 - [How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed](https://latent.space/p/yc-ai)
+
+- **Friedman estimates that about a dozen YC companies reached tens of millions of dollars in annual revenue within one or two years by selling data or reinforcement-learning environments to frontier labs.** [00:31:57] He gives the approximate company count and revenue scale, says lab demand remains strong, and explicitly says he does not know how durable the market will be. No company-level figures are provided.
