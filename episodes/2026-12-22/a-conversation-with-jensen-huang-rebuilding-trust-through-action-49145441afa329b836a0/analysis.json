@@ -1,0 +1,66 @@
+{
+  "changed_views": [
+    "NVIDIA's proposed ownership-and-rental model could make its compute assets a long-lived balance-sheet and recurring-revenue business in selected markets.",
+    "NVIDIA is describing export-control oversight and succession continuity as board-level operating changes, not just policy commitments."
+  ],
+  "entities": [
+    "NVIDIA",
+    "Jensen Huang",
+    "Nemotron",
+    "Mistral",
+    "Perplexity",
+    "Cognition",
+    "No Priors"
+  ],
+  "follow_ups": [
+    "Check NVIDIA filings and customer contracts for whether retained ownership is implemented, which assets qualify, and its effect on capital requirements and revenue recognition.",
+    "Verify the chief compliance officer's appointment, reporting line, and any published export-control or asset-tracking controls.",
+    "Compare Nemotron and partner post-trained models with independent domain benchmarks before accepting frontier claims."
+  ],
+  "relevance_score": 5,
+  "signals": [
+    {
+      "category": "companies_capital_allocation",
+      "claim": "Huang says NVIDIA plans to retain ownership and rent computing technology, rather than sell it, in parts of the supply chain where it has questions about downstream control.",
+      "confidence": "high",
+      "evidence": "He says trusted American and global partners would still buy chips, while NVIDIA would keep title in other cases to monitor physical and digital location throughout the asset's life. He expects longer monetization and a large recurring-revenue business, but gives no scope, terms, or financial forecast.",
+      "kind": "forecast",
+      "timestamp": "09:03"
+    },
+    {
+      "category": "policy_geopolitics_security",
+      "claim": "Huang says NVIDIA is establishing a chief compliance officer whose organization reports directly to the board and spans behavioral, national-security, and export-control compliance.",
+      "confidence": "high",
+      "evidence": "He describes the board-initiated function, says NVIDIA has hired a small team of intelligence-community veterans to share end-use concerns with the US government, and plans stronger physical and cyber security. He does not detail staffing or completed controls.",
+      "kind": "observation",
+      "timestamp": "13:07"
+    },
+    {
+      "category": "policy_geopolitics_security",
+      "claim": "Huang argues that most routine cybersecurity defense should run on near-frontier open or free models so defenders can deploy many models against one attacker without prohibitive cost.",
+      "confidence": "medium",
+      "evidence": "He estimates that 99% of company cybersecurity work ought to use open or free models in suitable harnesses, reserving expensive frontier models for some tasks. The percentage is his judgment, not a measured workload breakdown.",
+      "kind": "opinion",
+      "timestamp": "18:42"
+    },
+    {
+      "category": "frontier_labs_models",
+      "claim": "Huang says NVIDIA aims to keep Nemotron near the general-language frontier, then use partners' post-training to create stronger domain-specific models.",
+      "confidence": "medium",
+      "evidence": "He names Mistral, Perplexity, and Cognition as partners and describes NVIDIA supplying a base model that partners fine-tune or reinforcement-learn for their domains. He says NVIDIA seeks to be at the frontier in physical AI, robotics, and biology; these comparative claims are not benchmarked in the interview.",
+      "kind": "forecast",
+      "timestamp": "20:45"
+    },
+    {
+      "category": "companies_capital_allocation",
+      "claim": "Huang says NVIDIA and its board have designated an interim operating team to keep the business running if he leaves suddenly, while preserving a broad pool of possible future CEOs.",
+      "confidence": "high",
+      "evidence": "He identifies supply-chain leadership, sales, and the CFO as the operating core and says the succession plan remains under refinement. He opposes naming a single heir apparent because it could distort the roughly 60-person executive team.",
+      "kind": "observation",
+      "timestamp": "30:01"
+    }
+  ],
+  "skip_reason": "",
+  "summary": "In a No Priors interview after his reinstatement, NVIDIA CEO Jensen Huang describes a proposed shift from selling chips to retaining ownership and renting computing assets where downstream export-control risk warrants it. He also outlines a board-reporting compliance function, new intelligence-community hires, an open-model cybersecurity strategy, a partner-led Nemotron model strategy, and a newly designated interim operating team. These are executive statements of direction; implementation scale and economics are not provided.",
+  "why_it_matters": "Retained ownership would materially change NVIDIA's working capital, revenue recognition, customer financing, and ability to track hardware through its life. The governance and model comments indicate how the company aims to manage national-security obligations while expanding beyond chips. None of the projected recurring revenue or security benefits is quantified in this interview."
+}

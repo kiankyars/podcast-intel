@@ -862,3 +862,18 @@ Frontier labs, model capabilities, training methods, scaling, and model economic
 ## 2026-12-21 - [How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed](https://latent.space/p/yc-ai)
 
 - **Friedman estimates that about a dozen YC companies reached tens of millions of dollars in annual revenue within one or two years by selling data or reinforcement-learning environments to frontier labs.** [00:31:57] He gives the approximate company count and revenue scale, says lab demand remains strong, and explicitly says he does not know how durable the market will be. No company-level figures are provided.
+
+<!-- episode:49145441afa329b836a0 -->
+## 2026-12-22 - [A Conversation with Jensen Huang: Rebuilding Trust Through Action](https://www.youtube.com/watch?v=RW2ExRs1U3o)
+
+- **Huang says NVIDIA aims to keep Nemotron near the general-language frontier, then use partners' post-training to create stronger domain-specific models.** [20:45] He names Mistral, Perplexity, and Cognition as partners and describes NVIDIA supplying a base model that partners fine-tune or reinforcement-learn for their domains. He says NVIDIA seeks to be at the frontier in physical AI, robotics, and biology; these comparative claims are not benchmarked in the interview.
+
+<!-- episode:4b13557891e15a60ec72 -->
+## 2026-12-22 - [From Cage to Kradle: Multi-Agent Real-Time Evals & Raising Independent AIs w/ Kemal El Moujahid](https://www.cognitiverevolution.ai/from-cage-to-kradle-multi-agent-real-time-evals-raising-independent-ais-w-kemal-el-moujahid/)
+
+- **In Kradle's dynamic games, El Moujahid says Claude models often spend longer planning upfront, while Astra models update plans more frequently and react faster to other agents.** [24:53] He contrasts Claude's longer initial plans with Astra 6.2's repeated state updates; a narrated Kradle result says Fable survived a ten-minute hazardous-night challenge only 13% of the time after often thinking in the open. This is a result in Kradle's harness, not a general model ranking.
+
+<!-- episode:7811028aa3ff331015f7 -->
+## 2026-12-22 - [Why AI is creating a boom of new artists | Inside the next creator economy](https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new)
+
+- **Suno returns two songs per prompt to collect explicit or implicit user preferences that Brody says feed model improvement.** [00:20:34] Brody explains that the paired outputs give users a creative choice while generating comparative taste signals. He argues Suno's usage scale strengthens this loop, but gives no dataset size or independent model-quality comparison.

@@ -27,7 +27,7 @@
     },
     "01bef0cfbad09097fabe": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-21T16:56:52.034173+00:00"
+      "updated_at": "2026-12-22T16:59:42.660798+00:00"
     },
     "01c3d87bcabde7e7204a": {
       "analysis_path": "episodes/2026-06-15/freedom-250-recap-with-bo-nickal-the-hand-anthropic-was-dealt-fox-buys-roku-bo-nickal-gavi-01c3d87bcabde7e7204a/analysis.json",
@@ -1050,7 +1050,7 @@
     },
     "24fbb17322d3757837fa": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-21T16:56:52.027805+00:00"
+      "updated_at": "2026-12-22T16:59:42.632447+00:00"
     },
     "251c782d236be2666d84": {
       "status": "metadata_skipped",
@@ -1378,7 +1378,7 @@
     },
     "333a5f7d5ae8a67c9ff2": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-21T16:56:52.036552+00:00"
+      "updated_at": "2026-12-22T16:59:42.665220+00:00"
     },
     "3375dd124f57fef8e3f1": {
       "analysis_path": "episodes/2026-11-06/ramtin-naimi-the-state-of-venture-invest-like-the-best-ep-499-3375dd124f57fef8e3f1/analysis.json",
@@ -1454,7 +1454,7 @@
     },
     "35fd08da6de8b031c402": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-21T16:56:52.038748+00:00"
+      "updated_at": "2026-12-22T16:59:42.674147+00:00"
     },
     "36808c38af33bbb74359": {
       "status": "metadata_skipped",
@@ -1595,7 +1595,7 @@
     },
     "3bdc1a54d96397cd538e": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-21T16:56:52.026227+00:00"
+      "updated_at": "2026-12-22T16:59:42.625639+00:00"
     },
     "3cb0cb256e144a024dd6": {
       "analysis_path": "episodes/2026-07-09/meta-releases-muse-1-1-gpt-5-6-sol-reactions-new-robot-hand-alert-eric-seufert-bernt-b-rni-3cb0cb256e144a024dd6/analysis.json",
@@ -1990,6 +1990,23 @@
       "transcript_source_url": "https://share.transistor.fm/s/b41e5338/transcription.vtt",
       "updated_at": "2026-10-03T16:25:34.930044+00:00"
     },
+    "49145441afa329b836a0": {
+      "analysis_path": "episodes/2026-12-22/a-conversation-with-jensen-huang-rebuilding-trust-through-action-49145441afa329b836a0/analysis.json",
+      "error": "",
+      "feed_id": "no-priors",
+      "link": "https://www.youtube.com/watch?v=RW2ExRs1U3o",
+      "published": "2026-12-22T11:00:00+00:00",
+      "raw_transcript": "episodes/2026-12-22/a-conversation-with-jensen-huang-rebuilding-trust-through-action-49145441afa329b836a0/transcript.txt",
+      "relevance_score": 5,
+      "request_path": "episodes/2026-12-22/a-conversation-with-jensen-huang-rebuilding-trust-through-action-49145441afa329b836a0/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-22/a-conversation-with-jensen-huang-rebuilding-trust-through-action-49145441afa329b836a0/summary.md",
+      "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+      "transcript_path": "episodes/2026-12-22/a-conversation-with-jensen-huang-rebuilding-trust-through-action-49145441afa329b836a0/transcript.md",
+      "transcript_source": "youtube_captions",
+      "transcript_source_url": "https://www.youtube.com/watch?v=RW2ExRs1U3o",
+      "updated_at": "2026-12-22T17:02:45.499638+00:00"
+    },
     "4a4e8290944724c88b7b": {
       "analysis_path": "episodes/2026-11-14/ai-the-modern-enigma-nathan-s-keynote-at-it-revolution-s-enterprise-ai-summit-at-bletchley-4a4e8290944724c88b7b/analysis.json",
       "error": "",
@@ -2040,6 +2057,23 @@
       "transcript_source": "youtube_captions",
       "transcript_source_url": "https://www.youtube.com/watch?v=wX8nDtGIfYA",
       "updated_at": "2026-11-21T07:08:42.314729+00:00"
+    },
+    "4b13557891e15a60ec72": {
+      "analysis_path": "episodes/2026-12-22/from-cage-to-kradle-multi-agent-real-time-evals-raising-independent-ais-w-kemal-el-moujahi-4b13557891e15a60ec72/analysis.json",
+      "error": "",
+      "feed_id": "cognitive-revolution",
+      "link": "https://www.cognitiverevolution.ai/from-cage-to-kradle-multi-agent-real-time-evals-raising-independent-ais-w-kemal-el-moujahid/",
+      "published": "2026-12-22T14:04:45+00:00",
+      "raw_transcript": "episodes/2026-12-22/from-cage-to-kradle-multi-agent-real-time-evals-raising-independent-ais-w-kemal-el-moujahi-4b13557891e15a60ec72/transcript.txt",
+      "relevance_score": 4,
+      "request_path": "episodes/2026-12-22/from-cage-to-kradle-multi-agent-real-time-evals-raising-independent-ais-w-kemal-el-moujahi-4b13557891e15a60ec72/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-22/from-cage-to-kradle-multi-agent-real-time-evals-raising-independent-ais-w-kemal-el-moujahi-4b13557891e15a60ec72/summary.md",
+      "title": "From Cage to Kradle: Multi-Agent Real-Time Evals & Raising Independent AIs w/ Kemal El Moujahid",
+      "transcript_path": "episodes/2026-12-22/from-cage-to-kradle-multi-agent-real-time-evals-raising-independent-ais-w-kemal-el-moujahi-4b13557891e15a60ec72/transcript.md",
+      "transcript_source": "episode_page_transcript",
+      "transcript_source_url": "https://www.cognitiverevolution.ai/from-cage-to-kradle-multi-agent-real-time-evals-raising-independent-ais-w-kemal-el-moujahid/",
+      "updated_at": "2026-12-22T17:02:45.508152+00:00"
     },
     "4b21c404b5028d922d93": {
       "status": "metadata_skipped",
@@ -3191,6 +3225,23 @@
       "transcript_source_url": "https://www.latent.space/p/modal2026",
       "updated_at": "2026-07-11T07:40:56.303034+00:00"
     },
+    "7811028aa3ff331015f7": {
+      "analysis_path": "episodes/2026-12-22/why-ai-is-creating-a-boom-of-new-artists-inside-the-next-creator-economy-7811028aa3ff331015f7/analysis.json",
+      "error": "",
+      "feed_id": "lennys-podcast",
+      "link": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+      "published": "2026-12-22T13:31:57+00:00",
+      "raw_transcript": "episodes/2026-12-22/why-ai-is-creating-a-boom-of-new-artists-inside-the-next-creator-economy-7811028aa3ff331015f7/transcript.txt",
+      "relevance_score": 4,
+      "request_path": "episodes/2026-12-22/why-ai-is-creating-a-boom-of-new-artists-inside-the-next-creator-economy-7811028aa3ff331015f7/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-22/why-ai-is-creating-a-boom-of-new-artists-inside-the-next-creator-economy-7811028aa3ff331015f7/summary.md",
+      "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+      "transcript_path": "episodes/2026-12-22/why-ai-is-creating-a-boom-of-new-artists-inside-the-next-creator-economy-7811028aa3ff331015f7/transcript.md",
+      "transcript_source": "publisher_transcript",
+      "transcript_source_url": "https://api.substack.com/feed/podcast/transcript/228761111/258c8a9c93ef65095de39e96e1557804.vtt",
+      "updated_at": "2026-12-22T17:02:45.515751+00:00"
+    },
     "782abb187841be30f967": {
       "status": "metadata_skipped",
       "updated_at": "2026-06-18T15:00:46.272202+00:00"
@@ -3383,7 +3434,7 @@
     },
     "7d82a98d47d407dc92d3": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-21T16:56:52.031480+00:00"
+      "updated_at": "2026-12-22T16:59:42.651583+00:00"
     },
     "7dd80b52e14994e72ea3": {
       "status": "metadata_skipped",
@@ -3463,7 +3514,7 @@
     },
     "81d8330779a206fae30a": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-21T16:56:52.035422+00:00"
+      "updated_at": "2026-12-22T16:59:42.663723+00:00"
     },
     "821040ccd8cf95cf1ac9": {
       "status": "metadata_skipped",
@@ -4135,7 +4186,7 @@
     },
     "a0fb9b35ba159fb07115": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-21T16:56:52.039798+00:00"
+      "updated_at": "2026-12-22T16:59:42.678999+00:00"
     },
     "a18c11e4c6f8d808e927": {
       "analysis_path": "episodes/2026-06-21/building-the-most-ai-pilled-engineering-team-in-the-world-fiona-fung-manager-of-the-claude-a18c11e4c6f8d808e927/analysis.json",
@@ -4555,6 +4606,11 @@
       "transcript_source_url": "https://www.cognitiverevolution.ai/ai-am-the-network-will-know-you-agent-frontiers-6-3-s-taste-anthropic-pr-glass-steagall-for-ai/",
       "updated_at": "2026-12-19T17:07:31.455027+00:00"
     },
+    "ae03e8cc5cc6292115e5": {
+      "error": "Invest Like the Best / Jeremy Stern on Art, Culture, and Politics in the Shadow of AI - [Invest Like the Best, EP.506]: TranscriptUnavailable: no publisher transcript or YouTube captions found",
+      "status": "transcript_error",
+      "updated_at": "2026-12-22T17:00:20.017726+00:00"
+    },
     "ae1be3689eb95a8c6676": {
       "error": "Invest Like the Best / Walter Russell Mead - How America Keeps Winning - [Invest Like the Best, EP.490]: TranscriptUnavailable: no publisher transcript or YouTube captions found",
       "status": "transcript_error",
@@ -4647,7 +4703,7 @@
     },
     "af6d7545386cdb7c5df5": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-21T16:56:52.037680+00:00"
+      "updated_at": "2026-12-22T16:59:42.670398+00:00"
     },
     "af9b59b0e2625ae59ee4": {
       "analysis_path": "episodes/2026-10-02/ep-034-engrams-how-deepseek-offloads-kv-cache-to-dram-and-ssd-core-research-jordan-nanos-c-af9b59b0e2625ae59ee4/analysis.json",
@@ -4727,7 +4783,7 @@
     },
     "b28585afce849c302fc2": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-21T16:56:52.028932+00:00"
+      "updated_at": "2026-12-22T16:59:42.641884+00:00"
     },
     "b3635570050fd3dc37b9": {
       "status": "metadata_skipped",
@@ -6306,7 +6362,7 @@
     },
     "f0a9dde25d7661df14c4": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-21T16:56:52.030096+00:00"
+      "updated_at": "2026-12-22T16:59:42.648403+00:00"
     },
     "f1579f2f33f6c1164989": {
       "analysis_path": "episodes/2026-11-11/zach-reitano-building-ro-and-why-healthcare-should-be-50-of-gdp-invest-like-the-best-ep-50-f1579f2f33f6c1164989/analysis.json",
@@ -6500,7 +6556,7 @@
     },
     "f8eb74171c905c9d5ce0": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-21T16:56:52.032694+00:00"
+      "updated_at": "2026-12-22T16:59:42.659141+00:00"
     },
     "f9b0862f3eccf09711fd": {
       "analysis_path": "episodes/2026-06-02/github-s-plan-for-agents-kyle-daigle-github-f9b0862f3eccf09711fd/analysis.json",

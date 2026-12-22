@@ -960,3 +960,14 @@ Company strategy, unit economics, incentives, compensation, financing, and inves
 
 - **Friedman says some YC companies have reached about $10 million ARR with four-person teams and that enterprise-focused startups are hiring salespeople faster than engineers.** [00:52:31] He gives the four-person example at 52:31 and says he is seeing early teams with roughly two salespeople per engineer at 53:24. These are selected observations, not a measured YC-wide distribution.
 - **Friedman says hard-tech companies rose from about 5–10% of historical YC batches to more than 20% of the most recent batch.** [01:01:46] He states the approximate shares and points to more founder interest and greater venture funding for hard tech; he says the increase is not simply a retreat from software. Batch definitions and underlying counts are not supplied.
+
+<!-- episode:49145441afa329b836a0 -->
+## 2026-12-22 - [A Conversation with Jensen Huang: Rebuilding Trust Through Action](https://www.youtube.com/watch?v=RW2ExRs1U3o)
+
+- **Huang says NVIDIA plans to retain ownership and rent computing technology, rather than sell it, in parts of the supply chain where it has questions about downstream control.** [09:03] He says trusted American and global partners would still buy chips, while NVIDIA would keep title in other cases to monitor physical and digital location throughout the asset's life. He expects longer monetization and a large recurring-revenue business, but gives no scope, terms, or financial forecast.
+- **Huang says NVIDIA and its board have designated an interim operating team to keep the business running if he leaves suddenly, while preserving a broad pool of possible future CEOs.** [30:01] He identifies supply-chain leadership, sales, and the CFO as the operating core and says the succession plan remains under refinement. He opposes naming a single heir apparent because it could distort the roughly 60-person executive team.
+
+<!-- episode:7811028aa3ff331015f7 -->
+## 2026-12-22 - [Why AI is creating a boom of new artists | Inside the next creator economy](https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new)
+
+- **Brody says Suno partnered with Warner Music, BMG, and Believe, retrained its V6 music model with those partners, and began sharing V6 revenue with rights holders.** [00:11:16] He names the three partners and says the model was retrained for its fall V6 launch. He describes an opt-in process and artist royalty payouts but does not disclose license terms, royalty rates, payment totals, or which recordings were used.

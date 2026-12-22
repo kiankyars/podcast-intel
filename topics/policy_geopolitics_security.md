@@ -671,3 +671,14 @@ Export controls, national competition, regulation, defense, safety, and security
 ## 2026-12-18 - [AI:AM: The Network Will Know You: Agent Frontiers, 6.3's Taste, Anthropic PR, Glass–Steagall for AI?](https://www.cognitiverevolution.ai/ai-am-the-network-will-know-you-agent-frontiers-6-3-s-taste-anthropic-pr-glass-steagall-for-ai/)
 
 - **Deepgram says it has withheld voice cloning while waiting for stronger controls such as fingerprinting and watermarking.** [56:51] Stephenson states Deepgram has not allowed voice cloning to date and argues for technical detection and industry protocols. The clip does not establish whether those controls are now sufficient.
+
+<!-- episode:49145441afa329b836a0 -->
+## 2026-12-22 - [A Conversation with Jensen Huang: Rebuilding Trust Through Action](https://www.youtube.com/watch?v=RW2ExRs1U3o)
+
+- **Huang says NVIDIA is establishing a chief compliance officer whose organization reports directly to the board and spans behavioral, national-security, and export-control compliance.** [13:07] He describes the board-initiated function, says NVIDIA has hired a small team of intelligence-community veterans to share end-use concerns with the US government, and plans stronger physical and cyber security. He does not detail staffing or completed controls.
+- **Huang argues that most routine cybersecurity defense should run on near-frontier open or free models so defenders can deploy many models against one attacker without prohibitive cost.** [18:42] He estimates that 99% of company cybersecurity work ought to use open or free models in suitable harnesses, reserving expensive frontier models for some tasks. The percentage is his judgment, not a measured workload breakdown.
+
+<!-- episode:4b13557891e15a60ec72 -->
+## 2026-12-22 - [From Cage to Kradle: Multi-Agent Real-Time Evals & Raising Independent AIs w/ Kemal El Moujahid](https://www.cognitiverevolution.ai/from-cage-to-kradle-multi-agent-real-time-evals-raising-independent-ais-w-kemal-el-moujahid/)
+
+- **Kradle's four-agent resource-allocation game produced sharply different truth-telling rates, but its CEO cautions that game incentives and prompts do not establish a model's real-world trustworthiness.** [46:56] A Kradle narrator reports Grok 4.2 gave truthful information in 95% of runs and GPT 5.5 in 10%. El Moujahid notes that a game rewarding deception tests ability and incentives within that scenario, and that behavioral results move with prompt wording. Sample sizes are not stated in the interview.
