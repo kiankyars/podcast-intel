@@ -971,3 +971,8 @@ Company strategy, unit economics, incentives, compensation, financing, and inves
 ## 2026-12-22 - [Why AI is creating a boom of new artists | Inside the next creator economy](https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new)
 
 - **Brody says Suno partnered with Warner Music, BMG, and Believe, retrained its V6 music model with those partners, and began sharing V6 revenue with rights holders.** [00:11:16] He names the three partners and says the model was retrained for its fall V6 launch. He describes an opt-in process and artist royalty payouts but does not disclose license terms, royalty rates, payment totals, or which recordings were used.
+
+<!-- episode:d692421d816f683379e0 -->
+## 2026-12-22 - [Sergey Levine – Will we unlock general-purpose robotics in 2027?](https://www.dwarkesh.com/p/sergey-levine-2)
+
+- **Levine expects data from deployed robots to be the largest distinctive source of robotics training experience, creating a potential improvement loop for model providers with real-world access.** [00:11:08] He says robotics lacks the large public data reservoir available to language or image models, so experience gathered as robots operate could improve subsequent models. He explicitly says the ownership and sharing arrangement for that data is unsettled.
