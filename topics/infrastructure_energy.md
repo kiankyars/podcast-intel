@@ -373,3 +373,9 @@ Data centers, power, cooling, networking, capital expenditure, and physical cons
 ## 2026-12-21 - [How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed](https://latent.space/p/yc-ai)
 
 - **Friedman says Boom Supersonic is developing gas turbines for data centers as an earlier revenue source that could help fund its longer aircraft program.** [00:40:42] He describes adapting Boom's jet-engine work to power generation and says data-center sales could finance supersonic aircraft development; the episode provides no order book, turbine performance, or realized profit figures.
+
+<!-- episode:a94a115595cef6645e05 -->
+## 2026-12-24 - [2027 Outlook - 50 Gigawatts Is Now Consensus. What Happens Next? (Year-End Special: The Buildout) | Jeremie Eliahou Ontiveros, Reyk Knuhtsen, Jordan Nanos](https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/2027-Outlook---50-Gigawatts-Is-Now-Consensus--What-Happens-Next--Year-End-Special-The-Buildout--Jeremie-Eliahou-Ontiveros--Reyk-Knuhtsen--Jordan-Nanos-e3uvgmv)
+
+- **SemiAnalysis says data-center leasing, a leading indicator of capacity coming online roughly 18 months later, is beginning to soften for 2028 while planned supply is increasing.** [02:29] The analysts describe weaker new-infrastructure demand, supply growth led in part by SpaceX, and fading demand from some Chinese buyers outside China. Their forward-looking interpretation is not accompanied by lease counts or a full forecast table in the episode.
+- **SemiAnalysis now sees access to capital as a leading bottleneck for the data-center buildout and is expanding its tracking of lease backstops, permits, and power access.** [14:16] An analyst describes a planned lease tracker and improved data on lease contract size, power filings, and permits, saying capital-market conditions increasingly determine which announced projects proceed.

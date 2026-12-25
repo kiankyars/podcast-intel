@@ -27,7 +27,7 @@
     },
     "01bef0cfbad09097fabe": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-24T17:02:31.715965+00:00"
+      "updated_at": "2026-12-25T17:00:20.300732+00:00"
     },
     "01c3d87bcabde7e7204a": {
       "analysis_path": "episodes/2026-06-15/freedom-250-recap-with-bo-nickal-the-hand-anthropic-was-dealt-fox-buys-roku-bo-nickal-gavi-01c3d87bcabde7e7204a/analysis.json",
@@ -341,6 +341,23 @@
       "transcript_source": "rss_embedded_transcript",
       "transcript_source_url": "https://www.latent.space/p/aiuc",
       "updated_at": "2026-09-17T18:55:56.770744+00:00"
+    },
+    "0eab44656cad6dd99177": {
+      "analysis_path": "episodes/2026-12-24/the-death-of-human-code-review-greptile-ceo-daksh-gupta-0eab44656cad6dd99177/analysis.json",
+      "error": "",
+      "feed_id": "latent-space",
+      "link": "https://latent.space/p/greptile",
+      "published": "2026-12-24T19:22:22+00:00",
+      "raw_transcript": "episodes/2026-12-24/the-death-of-human-code-review-greptile-ceo-daksh-gupta-0eab44656cad6dd99177/transcript.txt",
+      "relevance_score": 5,
+      "request_path": "episodes/2026-12-24/the-death-of-human-code-review-greptile-ceo-daksh-gupta-0eab44656cad6dd99177/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-24/the-death-of-human-code-review-greptile-ceo-daksh-gupta-0eab44656cad6dd99177/summary.md",
+      "title": "The Death of Human Code Review? \u2014 Greptile CEO Daksh Gupta",
+      "transcript_path": "episodes/2026-12-24/the-death-of-human-code-review-greptile-ceo-daksh-gupta-0eab44656cad6dd99177/transcript.md",
+      "transcript_source": "publisher_transcript",
+      "transcript_source_url": "https://rss.beehiiv.com/podcasts/transcriptions/01a2a975-912c-7d6b-81a1-15fcc13107c0.vtt",
+      "updated_at": "2026-12-25T17:03:52.673388+00:00"
     },
     "102a9d198bacc5dcc087": {
       "analysis_path": "episodes/2026-07-16/tml-inkling-california-forever-tsmc-capex-david-baszucki-everett-randle-eric-glyman-jordan-102a9d198bacc5dcc087/analysis.json",
@@ -1050,7 +1067,7 @@
     },
     "24fbb17322d3757837fa": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-24T17:02:31.708266+00:00"
+      "updated_at": "2026-12-25T17:00:20.294346+00:00"
     },
     "251c782d236be2666d84": {
       "status": "metadata_skipped",
@@ -1378,7 +1395,7 @@
     },
     "333a5f7d5ae8a67c9ff2": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-24T17:02:31.718607+00:00"
+      "updated_at": "2026-12-25T17:00:20.304611+00:00"
     },
     "3375dd124f57fef8e3f1": {
       "analysis_path": "episodes/2026-11-06/ramtin-naimi-the-state-of-venture-invest-like-the-best-ep-499-3375dd124f57fef8e3f1/analysis.json",
@@ -1595,7 +1612,7 @@
     },
     "3bdc1a54d96397cd538e": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-24T17:02:31.706472+00:00"
+      "updated_at": "2026-12-25T17:00:20.292120+00:00"
     },
     "3cb0cb256e144a024dd6": {
       "analysis_path": "episodes/2026-07-09/meta-releases-muse-1-1-gpt-5-6-sol-reactions-new-robot-hand-alert-eric-seufert-bernt-b-rni-3cb0cb256e144a024dd6/analysis.json",
@@ -3434,7 +3451,7 @@
     },
     "7d82a98d47d407dc92d3": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-24T17:02:31.713170+00:00"
+      "updated_at": "2026-12-25T17:00:20.298451+00:00"
     },
     "7dd80b52e14994e72ea3": {
       "status": "metadata_skipped",
@@ -3514,7 +3531,7 @@
     },
     "81d8330779a206fae30a": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-24T17:02:31.717538+00:00"
+      "updated_at": "2026-12-25T17:00:20.303439+00:00"
     },
     "821040ccd8cf95cf1ac9": {
       "status": "metadata_skipped",
@@ -4505,6 +4522,23 @@
       "transcript_source_url": "https://colossus.com/episode/americas-next-energy-crisis/",
       "updated_at": "2026-07-21T16:08:02.428489+00:00"
     },
+    "a94a115595cef6645e05": {
+      "analysis_path": "episodes/2026-12-24/2027-outlook-50-gigawatts-is-now-consensus-what-happens-next-year-end-special-the-buildout-a94a115595cef6645e05/analysis.json",
+      "error": "",
+      "feed_id": "semianalysis-weekly",
+      "link": "https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/2027-Outlook---50-Gigawatts-Is-Now-Consensus--What-Happens-Next--Year-End-Special-The-Buildout--Jeremie-Eliahou-Ontiveros--Reyk-Knuhtsen--Jordan-Nanos-e3uvgmv",
+      "published": "2026-12-24T20:31:28+00:00",
+      "raw_transcript": "episodes/2026-12-24/2027-outlook-50-gigawatts-is-now-consensus-what-happens-next-year-end-special-the-buildout-a94a115595cef6645e05/transcript.txt",
+      "relevance_score": 4,
+      "request_path": "episodes/2026-12-24/2027-outlook-50-gigawatts-is-now-consensus-what-happens-next-year-end-special-the-buildout-a94a115595cef6645e05/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-24/2027-outlook-50-gigawatts-is-now-consensus-what-happens-next-year-end-special-the-buildout-a94a115595cef6645e05/summary.md",
+      "title": "2027 Outlook - 50 Gigawatts Is Now Consensus. What Happens Next? (Year-End Special: The Buildout) | Jeremie Eliahou Ontiveros, Reyk Knuhtsen, Jordan Nanos",
+      "transcript_path": "episodes/2026-12-24/2027-outlook-50-gigawatts-is-now-consensus-what-happens-next-year-end-special-the-buildout-a94a115595cef6645e05/transcript.md",
+      "transcript_source": "youtube_captions",
+      "transcript_source_url": "https://www.youtube.com/watch?v=ak0hRffAS_0",
+      "updated_at": "2026-12-25T17:03:52.681175+00:00"
+    },
     "a94b79f15e3939605456": {
       "status": "metadata_skipped",
       "updated_at": "2026-10-14T05:56:25.068155+00:00"
@@ -4783,7 +4817,7 @@
     },
     "b28585afce849c302fc2": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-24T17:02:31.709316+00:00"
+      "updated_at": "2026-12-25T17:00:20.295488+00:00"
     },
     "b3635570050fd3dc37b9": {
       "status": "metadata_skipped",
@@ -4872,6 +4906,23 @@
       "transcript_source": "publisher_transcript",
       "transcript_source_url": "https://share.transistor.fm/s/216b6b63/transcription.vtt",
       "updated_at": "2026-11-21T07:08:42.318679+00:00"
+    },
+    "ba4bd5ce330e223fc355": {
+      "analysis_path": "episodes/2026-12-24/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-i-ba4bd5ce330e223fc355/analysis.json",
+      "error": "",
+      "feed_id": "cognitive-revolution",
+      "link": "https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/",
+      "published": "2026-12-24T19:08:34+00:00",
+      "raw_transcript": "episodes/2026-12-24/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-i-ba4bd5ce330e223fc355/transcript.txt",
+      "relevance_score": 4,
+      "request_path": "episodes/2026-12-24/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-i-ba4bd5ce330e223fc355/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-24/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-i-ba4bd5ce330e223fc355/summary.md",
+      "title": "AI:AM: GPT-Ada the Discovery Machine, Anthropic's Slide Into RSI & Rep. Liccardo Wants Pacing Ideas",
+      "transcript_path": "episodes/2026-12-24/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-i-ba4bd5ce330e223fc355/transcript.md",
+      "transcript_source": "episode_page_transcript",
+      "transcript_source_url": "https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/",
+      "updated_at": "2026-12-25T17:03:52.687953+00:00"
     },
     "ba917c8a821940190eaf": {
       "analysis_path": "episodes/2026-10-19/you-can-see-everything-sparks-debate-17-gdp-growth-please-call-of-duty-campaign-review-kat-ba917c8a821940190eaf/analysis.json",
@@ -6379,7 +6430,7 @@
     },
     "f0a9dde25d7661df14c4": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-24T17:02:31.712096+00:00"
+      "updated_at": "2026-12-25T17:00:20.296607+00:00"
     },
     "f1579f2f33f6c1164989": {
       "analysis_path": "episodes/2026-11-11/zach-reitano-building-ro-and-why-healthcare-should-be-50-of-gdp-invest-like-the-best-ep-50-f1579f2f33f6c1164989/analysis.json",
@@ -6573,7 +6624,7 @@
     },
     "f8eb74171c905c9d5ce0": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-24T17:02:31.714384+00:00"
+      "updated_at": "2026-12-25T17:00:20.299608+00:00"
     },
     "f9b0862f3eccf09711fd": {
       "analysis_path": "episodes/2026-06-02/github-s-plan-for-agents-kyle-daigle-github-f9b0862f3eccf09711fd/analysis.json",

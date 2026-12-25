@@ -513,3 +513,8 @@ GPUs, accelerators, memory, networking, foundries, semiconductor equipment, and 
 ## 2026-12-21 - [How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed](https://latent.space/p/yc-ai)
 
 - **YC assembled a GPU cluster with Together AI and other partners, but Friedman says its available capacity booked out immediately and could not be opened to startups beyond YC.** [00:36:46] He describes the allocation program and says a YC partner is working to secure more capacity. No GPU count, contract terms, or utilization figures are disclosed.
+
+<!-- episode:a94a115595cef6645e05 -->
+## 2026-12-24 - [2027 Outlook - 50 Gigawatts Is Now Consensus. What Happens Next? (Year-End Special: The Buildout) | Jeremie Eliahou Ontiveros, Reyk Knuhtsen, Jordan Nanos](https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/2027-Outlook---50-Gigawatts-Is-Now-Consensus--What-Happens-Next--Year-End-Special-The-Buildout--Jeremie-Eliahou-Ontiveros--Reyk-Knuhtsen--Jordan-Nanos-e3uvgmv)
+
+- **One SemiAnalysis speaker predicts one-year H100/H200 GPU rental prices will be about 20% lower by end-2027, while the panel says pricing for large GB200 clusters may rise.** [25:22] The panel explicitly distinguishes older-generation one-year rentals from scarce large GB200 deployments and notes conflicting recent price signals. This is a contested forecast, not a current quoted price series.

@@ -1,0 +1,58 @@
+{
+  "changed_views": [
+    "Construction financing and lease quality may now discriminate among data-center developers as much as access to powered land.",
+    "GPU rental pricing should be tracked by generation, cluster scale, and contract term rather than as a single headline market."
+  ],
+  "entities": [
+    "SemiAnalysis",
+    "CoreWeave",
+    "SpaceX",
+    "NVIDIA",
+    "H100",
+    "H200",
+    "GB200"
+  ],
+  "follow_ups": [
+    "Compare SemiAnalysis's 2027\u201328 leasing indicators with disclosed signed megawatts, construction financing, and actual energized capacity.",
+    "Verify CoreWeave's contracted 2027 capacity and lease economics in filings before relying on the 3 GW estimate.",
+    "Track one-year H100/H200 rentals and large GB200 cluster pricing separately through 2027."
+  ],
+  "relevance_score": 4,
+  "signals": [
+    {
+      "category": "infrastructure_energy",
+      "claim": "SemiAnalysis says data-center leasing, a leading indicator of capacity coming online roughly 18 months later, is beginning to soften for 2028 while planned supply is increasing.",
+      "confidence": "medium",
+      "evidence": "The analysts describe weaker new-infrastructure demand, supply growth led in part by SpaceX, and fading demand from some Chinese buyers outside China. Their forward-looking interpretation is not accompanied by lease counts or a full forecast table in the episode.",
+      "kind": "inference",
+      "timestamp": "02:29"
+    },
+    {
+      "category": "companies_capital_allocation",
+      "claim": "SemiAnalysis expects 2027 financing pressure to separate neoclouds with contracted, funded capacity from developers holding powered land that still need construction capital.",
+      "confidence": "medium",
+      "evidence": "A speaker says unfunded projects lose their time-to-market advantage and predicts more asset sales and M&A. He contrasts them with CoreWeave, which he estimates has roughly 3 GW of 2027 capacity de-risked under longer contracts; the episode does not show supporting schedules.",
+      "kind": "forecast",
+      "timestamp": "20:54"
+    },
+    {
+      "category": "infrastructure_energy",
+      "claim": "SemiAnalysis now sees access to capital as a leading bottleneck for the data-center buildout and is expanding its tracking of lease backstops, permits, and power access.",
+      "confidence": "medium",
+      "evidence": "An analyst describes a planned lease tracker and improved data on lease contract size, power filings, and permits, saying capital-market conditions increasingly determine which announced projects proceed.",
+      "kind": "observation",
+      "timestamp": "14:16"
+    },
+    {
+      "category": "semiconductors_compute",
+      "claim": "One SemiAnalysis speaker predicts one-year H100/H200 GPU rental prices will be about 20% lower by end-2027, while the panel says pricing for large GB200 clusters may rise.",
+      "confidence": "low",
+      "evidence": "The panel explicitly distinguishes older-generation one-year rentals from scarce large GB200 deployments and notes conflicting recent price signals. This is a contested forecast, not a current quoted price series.",
+      "kind": "forecast",
+      "timestamp": "25:22"
+    }
+  ],
+  "skip_reason": "",
+  "summary": "SemiAnalysis analysts review data-center leasing and make qualified 2027\u201328 forecasts. They say new leasing and some non-US demand are softening even as planned supply grows, raising financing risk for developers that hold powered land without funded construction. They expect stronger operators with contracted capacity to diverge from weaker neoclouds, and debate GPU rental prices across hardware and contract tenors. The 50 GW headline is their forecast and impression of market consensus, not a measured buildout result.",
+  "why_it_matters": "The discussion shifts the diligence question from whether power can be found to whether projects have funded construction and durable tenants. It also cautions against treating GPU rentals as one market: large current-generation clusters and one-year older-generation contracts may move in different directions. The speakers cite their tracking work but do not present the underlying dataset in the podcast."
+}

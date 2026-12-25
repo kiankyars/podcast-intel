@@ -1174,3 +1174,8 @@ AI products, adoption, pricing, distribution, labor effects, and application-lay
 
 - **Levine expects many specialized robot forms, with a general intelligence layer separating model development from task-specific hardware design.** [00:13:26] He compares the prospective robot intelligence layer to an operating system that allows different hardware and applications to develop independently, and says he does not expect a single humanoid archetype to dominate.
 - **Levine considers robot assembly of some IKEA furniture within a year plausible, while fully cleaning an arbitrary Airbnb is much farther away.** [00:25:07] He says a known furniture domain is much narrower than an unpredictable home and qualifies the furniture forecast by whether the item is from a fixed set. He does not give a probability or demonstrate either task.
+
+<!-- episode:ba4bd5ce330e223fc355 -->
+## 2026-12-24 - [AI:AM: GPT-Ada the Discovery Machine, Anthropic's Slide Into RSI & Rep. Liccardo Wants Pacing Ideas](https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/)
+
+- **Emergent CEO Mukund Jha says current publicly available models are approaching sufficiency for many of his small-business customers' custom software needs, while enterprise deployment still requires process and data cleanup.** [42:46] He says several internal app-building benchmarks have saturated and describes a parking-service owner who built custom software; for enterprises he emphasizes unclear processes, scattered data, and the continuing role of implementation staff. This is a vendor's qualitative account without cohort metrics.

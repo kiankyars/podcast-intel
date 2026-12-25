@@ -976,3 +976,13 @@ Company strategy, unit economics, incentives, compensation, financing, and inves
 ## 2026-12-22 - [Sergey Levine – Will we unlock general-purpose robotics in 2027?](https://www.dwarkesh.com/p/sergey-levine-2)
 
 - **Levine expects data from deployed robots to be the largest distinctive source of robotics training experience, creating a potential improvement loop for model providers with real-world access.** [00:11:08] He says robotics lacks the large public data reservoir available to language or image models, so experience gathered as robots operate could improve subsequent models. He explicitly says the ownership and sharing arrangement for that data is unsettled.
+
+<!-- episode:0eab44656cad6dd99177 -->
+## 2026-12-24 - [The Death of Human Code Review? — Greptile CEO Daksh Gupta](https://latent.space/p/greptile)
+
+- **Gupta says Greptile is expanding code validation toward security checks and considering broader software-factory infrastructure rather than treating code review as a fixed product boundary.** [01:17:24] He says the company already catches some security issues and expects security to become a much larger focus, while enterprise coding-agent adoption also strains CI and other delivery infrastructure. These are strategic intentions, not completed product claims.
+
+<!-- episode:a94a115595cef6645e05 -->
+## 2026-12-24 - [2027 Outlook - 50 Gigawatts Is Now Consensus. What Happens Next? (Year-End Special: The Buildout) | Jeremie Eliahou Ontiveros, Reyk Knuhtsen, Jordan Nanos](https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/2027-Outlook---50-Gigawatts-Is-Now-Consensus--What-Happens-Next--Year-End-Special-The-Buildout--Jeremie-Eliahou-Ontiveros--Reyk-Knuhtsen--Jordan-Nanos-e3uvgmv)
+
+- **SemiAnalysis expects 2027 financing pressure to separate neoclouds with contracted, funded capacity from developers holding powered land that still need construction capital.** [20:54] A speaker says unfunded projects lose their time-to-market advantage and predicts more asset sales and M&A. He contrasts them with CoreWeave, which he estimates has roughly 3 GW of 2027 capacity de-risked under longer contracts; the episode does not show supporting schedules.
