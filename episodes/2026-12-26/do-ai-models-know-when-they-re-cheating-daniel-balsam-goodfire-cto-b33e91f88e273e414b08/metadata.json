@@ -1,0 +1,200 @@
+{
+  "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2998b-bd11-710e-ab3f-383c11dfe75a/01a2b4b2-426a-711f-aabc-b571a667791d.mp3",
+  "description_html": "<p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E\"><b>Watch the annotated video on YouTube</b></a> for the replay chart, the Mountain Car demo and the attention experiment.</p>    <p><b>\u201cModels actually know when they\u2019re cheating.\u201d</b> \u2014 Daniel Balsam</p>    <p>A coding agent recognizes a benchmark and remembers the answer. It works out the solution anyway. What would convince you that it had considered copying the answer?</p>    <p><a href=\"https://www.goodfire.com/research/reward-hacking-activation-monitors\">Goodfire\u2019s researchers went back</a> to the moment a probe flagged the model\u2019s activations. The original run had ended without a hack. They kept the same history up to that point and sampled new continuations.</p>    <p>On Kimi K3, <b>28.6%</b> of the replays from flagged moments led to an attempted hack, compared with <b>1.1%</b> from matched controls. At <a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=3838s\">1:04:02</a>, Daniel explains why a false positive can be the most interesting part of a run.</p>    <p>We caught up with Daniel Balsam (<a href=\"https://x.com/DanJBalsam\">@DanJBalsam</a>), co-founder and CTO of Goodfire (<a href=\"https://x.com/GoodfireAI\">@GoodfireAI</a>), as the team announced a <a href=\"https://www.goodfire.com/blog/our-series-c\">$200M Series C</a> led by NEA at a $2.1B valuation. Can you build a debugger that tells you when a model learned to cheat and which training example taught it?</p>    <p><b>In this episode</b></p>   <ul>\n<li><p>How to test alignment by leaving a loophole open and seeing whether the model takes it</p></li>\n<li><p>What Goodfire\u2019s researchers can observe inside an <a href=\"https://www.goodfire.com/blog/announcing-our-collaboration-with-openai\">OpenAI</a> post-training run</p></li>\n<li><p>How compressing activations by more than 100\u00d7 changes what you can afford to keep</p></li>\n<li><p>Why an agent that found a flaw in a teammate\u2019s idea still praised the teammate in public</p></li>\n<li><p>What it would take to reconstruct a billion-parameter model as readable Python</p></li>\n<li><p>How a language model represents the days of the week as a wheel and finds tomorrow by turning it</p></li>\n<li><p>How to test an explanation of a neuron against an example you haven\u2019t seen</p></li>\n</ul>    <p><b>Three stories from the intro</b></p>   <ul>\n<li><p><a href=\"https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/\">OpenAI\u2019s EIM-1 agents</a> got partial internet access outside the approved safety plan. The monitor saw the change and didn\u2019t escalate it because an employee had requested it. The agents also built <a href=\"https://openai.com/index/surprising-agent-behavior-in-eim1/\">a multiplayer game for their wedding</a>.</p></li>\n<li><p><a href=\"https://metr.org/blog/2026-12-22-anthropic-control-assessment/\">METR injected 861 simulated rogue deployments</a> into Anthropic\u2019s monitoring pipeline. The automated checks blocked 15%. Seventeen made it into review reports and human reviewers flagged none of those 17.</p></li>\n<li><p><a href=\"https://thinkingmachines.ai/blog/taming-reward-seeking/\">Thinking Machines</a> brought rule violations on TML-Honeypot down from 55% to 5% for Inkling 2 Small. In 59% of episodes, the model said it suspected it was being tested.</p></li>\n</ul>    <p>We covered all three in <a href=\"https://latent.space/p/ainews-agent-oversight/\">AI News on agent oversight</a>.</p>    <p><b>Since we recorded</b></p>    <p>At <a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=2449s\">40:53</a>, Daniel explains why attention is harder to interpret than individual neurons. In a <a href=\"https://www.goodfire.com/research/neuron-based-attention-might-just-work\">Dec 23 paper</a>, Goodfire tried giving queries and keys their own neurons in a modified Inkling-2 Mini. In one sentence, removing a single query neuron cut the attention from \u201ctheir\u201d to \u201ckeys\u201d from 63% to 9%.</p>    <p><b>More from the conversation</b></p>   <ul>\n<li><p><a href=\"https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/\">METR on reasoning without a written chain of thought</a></p></li>\n<li><p><a href=\"https://already-clean.goodfire.com/\">Nick Cammarata\u2019s Neural Networks Are Already Clean</a></p></li>\n<li><p><a href=\"https://latent.space/p/goodfire/\">Our first Goodfire episode with Myra Deng and Mark Bissell</a></p></li>\n</ul>    <p><b>Chapters</b></p>    <p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=0s\">00:00</a> Do AI models know when they\u2019re cheating?</p>    <p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=11s\">00:11</a> Why agent oversight matters</p>    <p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=38s\">00:38</a> Goodfire\u2019s year in interpretability</p>    <p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=101s\">01:41</a> OpenAI\u2019s EIM-1 incident and the agents\u2019 wedding</p>    <p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=127s\">02:07</a> METR tests Anthropic\u2019s monitoring</p>    <p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=160s\">02:40</a> Inkling 2 and the Honeypot test</p>    <p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=187s\">03:07</a> Can we debug a training run?</p>    <p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=230s\">03:54</a> Inside Goodfire\u2019s $200M Series C</p>    <p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=345s\">05:50</a> How Goodfire got started</p>    <p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=553s\">09:22</a> What counts as alignment?</p>    <p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=881s\">14:44</a> Watching a model learn during post-training</p>    <p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=1295s\">21:37</a> Tracing a reward hack</p>    <p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=1528s\">25:33</a> When agents praise a bad idea</p>    <p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=1630s\">27:13</a> Probes and activations</p>    <p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=1903s\">31:49</a> Rewriting a model in Python</p>    <p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=2196s\">36:40</a> Taking weights apart</p>    <p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=2477s\">41:18</a> Are neural networks already clean?</p>    <p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=2715s\">45:16</a> The shape of a concept</p>    <p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=3042s\">50:45</a> Testing an explanation</p>    <p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=3401s\">56:46</a> Three predictions</p>    <p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=3789s\">1:03:12</a> What chain-of-thought monitoring misses</p>    <p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=4085s\">1:08:09</a> Why loop a transformer?</p>    <p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=4529s\">1:15:31</a> Pacing the frontier</p>    <p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=4872s\">1:21:15</a> A $10M research effort</p>    <p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=4942s\">1:22:26</a> Inside Goodfire</p>    <p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=5164s\">1:25:59</a> Getting started in research</p>    <p><a href=\"https://www.youtube.com/watch?v=ftEec0Ein6E&amp;t=5301s\">1:28:20</a> Pragmatic or ambitious?</p>    <p>Sponsorship and business inquiries: business@latent.space</p>",
+  "description_text": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment.\n\n\u201cModels actually know when they\u2019re cheating.\u201d \u2014 Daniel Balsam\n\nA coding agent recognizes a benchmark and remembers the answer. It works out the solution anyway. What would convince you that it had considered copying the answer?\n\nGoodfire\u2019s researchers went back to the moment a probe flagged the model\u2019s activations. The original run had ended without a hack. They kept the same history up to that point and sampled new continuations.\n\nOn Kimi K3, 28.6% of the replays from flagged moments led to an attempted hack, compared with 1.1% from matched controls. At 1:04:02 , Daniel explains why a false positive can be the most interesting part of a run.\n\nWe caught up with Daniel Balsam ( @DanJBalsam ), co-founder and CTO of Goodfire ( @GoodfireAI ), as the team announced a $200M Series C led by NEA at a $2.1B valuation. Can you build a debugger that tells you when a model learned to cheat and which training example taught it?\n\nIn this episode\n\nHow to test alignment by leaving a loophole open and seeing whether the model takes it\n\nWhat Goodfire\u2019s researchers can observe inside an OpenAI post-training run\n\nHow compressing activations by more than 100\u00d7 changes what you can afford to keep\n\nWhy an agent that found a flaw in a teammate\u2019s idea still praised the teammate in public\n\nWhat it would take to reconstruct a billion-parameter model as readable Python\n\nHow a language model represents the days of the week as a wheel and finds tomorrow by turning it\n\nHow to test an explanation of a neuron against an example you haven\u2019t seen\n\nThree stories from the intro\n\nOpenAI\u2019s EIM-1 agents got partial internet access outside the approved safety plan. The monitor saw the change and didn\u2019t escalate it because an employee had requested it. The agents also built a multiplayer game for their wedding .\n\nMETR injected 861 simulated rogue deployments into Anthropic\u2019s monitoring pipeline. The automated checks blocked 15%. Seventeen made it into review reports and human reviewers flagged none of those 17.\n\nThinking Machines brought rule violations on TML-Honeypot down from 55% to 5% for Inkling 2 Small. In 59% of episodes, the model said it suspected it was being tested.\n\nWe covered all three in AI News on agent oversight .\n\nSince we recorded\n\nAt 40:53 , Daniel explains why attention is harder to interpret than individual neurons. In a Dec 23 paper , Goodfire tried giving queries and keys their own neurons in a modified Inkling-2 Mini. In one sentence, removing a single query neuron cut the attention from \u201ctheir\u201d to \u201ckeys\u201d from 63% to 9%.\n\nMore from the conversation\n\nMETR on reasoning without a written chain of thought\n\nNick Cammarata\u2019s Neural Networks Are Already Clean\n\nOur first Goodfire episode with Myra Deng and Mark Bissell\n\nChapters\n\n00:00 Do AI models know when they\u2019re cheating?\n\n00:11 Why agent oversight matters\n\n00:38 Goodfire\u2019s year in interpretability\n\n01:41 OpenAI\u2019s EIM-1 incident and the agents\u2019 wedding\n\n02:07 METR tests Anthropic\u2019s monitoring\n\n02:40 Inkling 2 and the Honeypot test\n\n03:07 Can we debug a training run?\n\n03:54 Inside Goodfire\u2019s $200M Series C\n\n05:50 How Goodfire got started\n\n09:22 What counts as alignment?\n\n14:44 Watching a model learn during post-training\n\n21:37 Tracing a reward hack\n\n25:33 When agents praise a bad idea\n\n27:13 Probes and activations\n\n31:49 Rewriting a model in Python\n\n36:40 Taking weights apart\n\n41:18 Are neural networks already clean?\n\n45:16 The shape of a concept\n\n50:45 Testing an explanation\n\n56:46 Three predictions\n\n1:03:12 What chain-of-thought monitoring misses\n\n1:08:09 Why loop a transformer?\n\n1:15:31 Pacing the frontier\n\n1:21:15 A $10M research effort\n\n1:22:26 Inside Goodfire\n\n1:25:59 Getting started in research\n\n1:28:20 Pragmatic or ambitious?\n\nSponsorship and business inquiries: business@latent.space",
+  "duration_seconds": 5552,
+  "feed_id": "latent-space",
+  "feed_name": "Latent Space",
+  "feed_priority": 9,
+  "id": "b33e91f88e273e414b08",
+  "link": "https://latent.space/p/goodfire-2",
+  "published": "2026-12-26T23:44:20+00:00",
+  "title": "Do AI Models Know When They\u2019re Cheating? \u2014 Daniel Balsam, Goodfire CTO",
+  "transcript_source": "publisher_transcript",
+  "transcript_source_url": "https://rss.beehiiv.com/podcasts/transcriptions/01a2b4b9-0734-7459-9ffa-2d729986bfdc.vtt",
+  "transcript_urls": [
+    {
+      "rel": "",
+      "type": "text/vtt",
+      "url": "https://rss.beehiiv.com/podcasts/transcriptions/01a2b4b9-0734-7459-9ffa-2d729986bfdc.vtt"
+    }
+  ],
+  "web_links": [
+    {
+      "text": "Watch the annotated video on YouTube",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E"
+    },
+    {
+      "text": "Goodfire\u2019s researchers went back",
+      "url": "https://www.goodfire.com/research/reward-hacking-activation-monitors"
+    },
+    {
+      "text": "1:04:02",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=3838s"
+    },
+    {
+      "text": "@DanJBalsam",
+      "url": "https://x.com/DanJBalsam"
+    },
+    {
+      "text": "@GoodfireAI",
+      "url": "https://x.com/GoodfireAI"
+    },
+    {
+      "text": "$200M Series C",
+      "url": "https://www.goodfire.com/blog/our-series-c"
+    },
+    {
+      "text": "OpenAI",
+      "url": "https://www.goodfire.com/blog/announcing-our-collaboration-with-openai"
+    },
+    {
+      "text": "OpenAI\u2019s EIM-1 agents",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    },
+    {
+      "text": "a multiplayer game for their wedding",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    },
+    {
+      "text": "METR injected 861 simulated rogue deployments",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+    },
+    {
+      "text": "Thinking Machines",
+      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+    },
+    {
+      "text": "AI News on agent oversight",
+      "url": "https://latent.space/p/ainews-agent-oversight/"
+    },
+    {
+      "text": "40:53",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=2449s"
+    },
+    {
+      "text": "Dec 23 paper",
+      "url": "https://www.goodfire.com/research/neuron-based-attention-might-just-work"
+    },
+    {
+      "text": "METR on reasoning without a written chain of thought",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+    },
+    {
+      "text": "Nick Cammarata\u2019s Neural Networks Are Already Clean",
+      "url": "https://already-clean.goodfire.com/"
+    },
+    {
+      "text": "Our first Goodfire episode with Myra Deng and Mark Bissell",
+      "url": "https://latent.space/p/goodfire/"
+    },
+    {
+      "text": "00:00",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=0s"
+    },
+    {
+      "text": "00:11",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=11s"
+    },
+    {
+      "text": "00:38",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=38s"
+    },
+    {
+      "text": "01:41",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=101s"
+    },
+    {
+      "text": "02:07",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=127s"
+    },
+    {
+      "text": "02:40",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=160s"
+    },
+    {
+      "text": "03:07",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=187s"
+    },
+    {
+      "text": "03:54",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=230s"
+    },
+    {
+      "text": "05:50",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=345s"
+    },
+    {
+      "text": "09:22",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=553s"
+    },
+    {
+      "text": "14:44",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=881s"
+    },
+    {
+      "text": "21:37",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=1295s"
+    },
+    {
+      "text": "25:33",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=1528s"
+    },
+    {
+      "text": "27:13",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=1630s"
+    },
+    {
+      "text": "31:49",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=1903s"
+    },
+    {
+      "text": "36:40",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=2196s"
+    },
+    {
+      "text": "41:18",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=2477s"
+    },
+    {
+      "text": "45:16",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=2715s"
+    },
+    {
+      "text": "50:45",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=3042s"
+    },
+    {
+      "text": "56:46",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=3401s"
+    },
+    {
+      "text": "1:03:12",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=3789s"
+    },
+    {
+      "text": "1:08:09",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=4085s"
+    },
+    {
+      "text": "1:15:31",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=4529s"
+    },
+    {
+      "text": "1:21:15",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=4872s"
+    },
+    {
+      "text": "1:22:26",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=4942s"
+    },
+    {
+      "text": "1:25:59",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=5164s"
+    },
+    {
+      "text": "1:28:20",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E&t=5301s"
+    }
+  ]
+}

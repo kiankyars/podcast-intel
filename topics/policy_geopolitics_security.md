@@ -688,3 +688,8 @@ Export controls, national competition, regulation, defense, safety, and security
 
 - **Axiom Math says it formally proved functional equivalence between a specified OpenSSL TLS 1.3 client build and a Lean specification, with a separate RSA-PSS security proof.** [18:17] Axiom CEO Karina Hong describes compiling C to WebAssembly and proving equivalence in Lean. Axiom's technical report limits the result to a fixed configuration and supported API, and excludes side channels and some runtime cases; the proof is not a blanket guarantee for all OpenSSL deployments.
 - **The new Model Governance Observatory plans to test whether frontier models follow their published behavior rules and to examine who writes those rules and can grant exceptions.** [55:15] Co-chair Kevin Frazier describes constitutional stress tests and says the observatory has trusted relationships with some labs. He argues that public model specs can be aspirational, so compliance and internal decision workflows need scrutiny; no audit results are given here.
+
+<!-- episode:b33e91f88e273e414b08 -->
+## 2026-12-26 - [Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO](https://latent.space/p/goodfire-2)
+
+- **Balsam says activation-probe flags that look like false positives can identify states with elevated risk of reward hacking on resampled continuations, even when the original rollout did not hack.** [01:04:03] He reports replaying from flagged states and seeing substantially more cheating than from matched controls, arguing that activations contain information absent from the written chain of thought; he does not give the replay rates aloud.

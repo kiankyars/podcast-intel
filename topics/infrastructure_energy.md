@@ -379,3 +379,8 @@ Data centers, power, cooling, networking, capital expenditure, and physical cons
 
 - **SemiAnalysis says data-center leasing, a leading indicator of capacity coming online roughly 18 months later, is beginning to soften for 2028 while planned supply is increasing.** [02:29] The analysts describe weaker new-infrastructure demand, supply growth led in part by SpaceX, and fading demand from some Chinese buyers outside China. Their forward-looking interpretation is not accompanied by lease counts or a full forecast table in the episode.
 - **SemiAnalysis now sees access to capital as a leading bottleneck for the data-center buildout and is expanding its tracking of lease backstops, permits, and power access.** [14:16] An analyst describes a planned lease tracker and improved data on lease contract size, power filings, and permits, saying capital-market conditions increasingly determine which announced projects proceed.
+
+<!-- episode:96cf39ab87bc400efc93 -->
+## 2026-12-27 - [2027 Outlook - Money Is the New Bottleneck. Who Pays for AI? (Year-End Special: The Customer View) | Clara Ee, Nick Doyle, Abhilash Jain, Jordan Nanos](https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/2027-Outlook---Money-Is-the-New-Bottleneck--Who-Pays-for-AI--Year-End-Special-The-Customer-View--Clara-Ee--Nick-Doyle--Abhilash-Jain--Jordan-Nanos-e3v03lm)
+
+- **Ee and Jain expect investors to measure system-level compute efficiency, with software and algorithmic throughput gains potentially exceeding hardware efficiency gains in 2027.** [32:19] They propose comparing throughput on the same hardware and model at the same interactivity level; Jain says software uplift could exceed hardware uplift but offers no measured estimate for 2027.

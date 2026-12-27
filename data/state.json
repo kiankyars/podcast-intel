@@ -27,7 +27,7 @@
     },
     "01bef0cfbad09097fabe": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-26T17:01:09.485920+00:00"
+      "updated_at": "2026-12-27T17:03:23.904284+00:00"
     },
     "01c3d87bcabde7e7204a": {
       "analysis_path": "episodes/2026-06-15/freedom-250-recap-with-bo-nickal-the-hand-anthropic-was-dealt-fox-buys-roku-bo-nickal-gavi-01c3d87bcabde7e7204a/analysis.json",
@@ -1067,7 +1067,7 @@
     },
     "24fbb17322d3757837fa": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-26T17:01:09.480536+00:00"
+      "updated_at": "2026-12-27T17:03:23.898255+00:00"
     },
     "251c782d236be2666d84": {
       "status": "metadata_skipped",
@@ -1612,7 +1612,7 @@
     },
     "3bdc1a54d96397cd538e": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-26T17:01:09.479320+00:00"
+      "updated_at": "2026-12-27T17:03:23.897012+00:00"
     },
     "3cb0cb256e144a024dd6": {
       "analysis_path": "episodes/2026-07-09/meta-releases-muse-1-1-gpt-5-6-sol-reactions-new-robot-hand-alert-eric-seufert-bernt-b-rni-3cb0cb256e144a024dd6/analysis.json",
@@ -3451,7 +3451,7 @@
     },
     "7d82a98d47d407dc92d3": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-26T17:01:09.483547+00:00"
+      "updated_at": "2026-12-27T17:03:23.901265+00:00"
     },
     "7dd80b52e14994e72ea3": {
       "status": "metadata_skipped",
@@ -3531,7 +3531,7 @@
     },
     "81d8330779a206fae30a": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-26T17:01:09.486982+00:00"
+      "updated_at": "2026-12-27T17:03:23.905583+00:00"
     },
     "821040ccd8cf95cf1ac9": {
       "status": "metadata_skipped",
@@ -3975,6 +3975,23 @@
     "959ed15a1fb0e88d91d9": {
       "status": "metadata_skipped",
       "updated_at": "2026-09-14T16:01:52.729005+00:00"
+    },
+    "96cf39ab87bc400efc93": {
+      "analysis_path": "episodes/2026-12-27/2027-outlook-money-is-the-new-bottleneck-who-pays-for-ai-year-end-special-the-customer-vie-96cf39ab87bc400efc93/analysis.json",
+      "error": "",
+      "feed_id": "semianalysis-weekly",
+      "link": "https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/2027-Outlook---Money-Is-the-New-Bottleneck--Who-Pays-for-AI--Year-End-Special-The-Customer-View--Clara-Ee--Nick-Doyle--Abhilash-Jain--Jordan-Nanos-e3v03lm",
+      "published": "2026-12-27T14:50:25+00:00",
+      "raw_transcript": "episodes/2026-12-27/2027-outlook-money-is-the-new-bottleneck-who-pays-for-ai-year-end-special-the-customer-vie-96cf39ab87bc400efc93/transcript.txt",
+      "relevance_score": 4,
+      "request_path": "episodes/2026-12-27/2027-outlook-money-is-the-new-bottleneck-who-pays-for-ai-year-end-special-the-customer-vie-96cf39ab87bc400efc93/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-27/2027-outlook-money-is-the-new-bottleneck-who-pays-for-ai-year-end-special-the-customer-vie-96cf39ab87bc400efc93/summary.md",
+      "title": "2027 Outlook - Money Is the New Bottleneck. Who Pays for AI? (Year-End Special: The Customer View) | Clara Ee, Nick Doyle, Abhilash Jain, Jordan Nanos",
+      "transcript_path": "episodes/2026-12-27/2027-outlook-money-is-the-new-bottleneck-who-pays-for-ai-year-end-special-the-customer-vie-96cf39ab87bc400efc93/transcript.md",
+      "transcript_source": "youtube_captions",
+      "transcript_source_url": "https://www.youtube.com/watch?v=rfLgMnNM0JY",
+      "updated_at": "2026-12-27T17:05:14.705760+00:00"
     },
     "97a3346678ba03fddb55": {
       "analysis_path": "episodes/2026-08-20/ep-026-pjm-s-12b-modeling-mistake-is-hitting-ratepayers-again-datacenter-energy-robert-bos-97a3346678ba03fddb55/analysis.json",
@@ -4817,7 +4834,24 @@
     },
     "b28585afce849c302fc2": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-26T17:01:09.481551+00:00"
+      "updated_at": "2026-12-27T17:03:23.899273+00:00"
+    },
+    "b33e91f88e273e414b08": {
+      "analysis_path": "episodes/2026-12-26/do-ai-models-know-when-they-re-cheating-daniel-balsam-goodfire-cto-b33e91f88e273e414b08/analysis.json",
+      "error": "",
+      "feed_id": "latent-space",
+      "link": "https://latent.space/p/goodfire-2",
+      "published": "2026-12-26T23:44:20+00:00",
+      "raw_transcript": "episodes/2026-12-26/do-ai-models-know-when-they-re-cheating-daniel-balsam-goodfire-cto-b33e91f88e273e414b08/transcript.txt",
+      "relevance_score": 5,
+      "request_path": "episodes/2026-12-26/do-ai-models-know-when-they-re-cheating-daniel-balsam-goodfire-cto-b33e91f88e273e414b08/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-26/do-ai-models-know-when-they-re-cheating-daniel-balsam-goodfire-cto-b33e91f88e273e414b08/summary.md",
+      "title": "Do AI Models Know When They\u2019re Cheating? \u2014 Daniel Balsam, Goodfire CTO",
+      "transcript_path": "episodes/2026-12-26/do-ai-models-know-when-they-re-cheating-daniel-balsam-goodfire-cto-b33e91f88e273e414b08/transcript.md",
+      "transcript_source": "publisher_transcript",
+      "transcript_source_url": "https://rss.beehiiv.com/podcasts/transcriptions/01a2b4b9-0734-7459-9ffa-2d729986bfdc.vtt",
+      "updated_at": "2026-12-27T17:05:14.712489+00:00"
     },
     "b3635570050fd3dc37b9": {
       "status": "metadata_skipped",
@@ -6430,7 +6464,7 @@
     },
     "f0a9dde25d7661df14c4": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-26T17:01:09.482564+00:00"
+      "updated_at": "2026-12-27T17:03:23.900278+00:00"
     },
     "f1579f2f33f6c1164989": {
       "analysis_path": "episodes/2026-11-11/zach-reitano-building-ro-and-why-healthcare-should-be-50-of-gdp-invest-like-the-best-ep-50-f1579f2f33f6c1164989/analysis.json",
@@ -6624,7 +6658,7 @@
     },
     "f8eb74171c905c9d5ce0": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-26T17:01:09.484519+00:00"
+      "updated_at": "2026-12-27T17:03:23.902674+00:00"
     },
     "f9b0862f3eccf09711fd": {
       "analysis_path": "episodes/2026-06-02/github-s-plan-for-agents-kyle-daigle-github-f9b0862f3eccf09711fd/analysis.json",

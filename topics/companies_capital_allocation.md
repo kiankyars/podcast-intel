@@ -986,3 +986,14 @@ Company strategy, unit economics, incentives, compensation, financing, and inves
 ## 2026-12-24 - [2027 Outlook - 50 Gigawatts Is Now Consensus. What Happens Next? (Year-End Special: The Buildout) | Jeremie Eliahou Ontiveros, Reyk Knuhtsen, Jordan Nanos](https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/2027-Outlook---50-Gigawatts-Is-Now-Consensus--What-Happens-Next--Year-End-Special-The-Buildout--Jeremie-Eliahou-Ontiveros--Reyk-Knuhtsen--Jordan-Nanos-e3uvgmv)
 
 - **SemiAnalysis expects 2027 financing pressure to separate neoclouds with contracted, funded capacity from developers holding powered land that still need construction capital.** [20:54] A speaker says unfunded projects lose their time-to-market advantage and predicts more asset sales and M&A. He contrasts them with CoreWeave, which he estimates has roughly 3 GW of 2027 capacity de-risked under longer contracts; the episode does not show supporting schedules.
+
+<!-- episode:96cf39ab87bc400efc93 -->
+## 2026-12-27 - [2027 Outlook - Money Is the New Bottleneck. Who Pays for AI? (Year-End Special: The Customer View) | Clara Ee, Nick Doyle, Abhilash Jain, Jordan Nanos](https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/2027-Outlook---Money-Is-the-New-Bottleneck--Who-Pays-for-AI--Year-End-Special-The-Customer-View--Clara-Ee--Nick-Doyle--Abhilash-Jain--Jordan-Nanos-e3v03lm)
+
+- **SemiAnalysis says AI infrastructure financing has become a more acute bottleneck than components as investors question customer demand and lab revenue.** [15:28] Nick Doyle says client questions shifted around June from the next supply bottleneck to demand, lab ARR, and who pays for the buildout; Abhilash Jain says a credit-market disruption reopened neocloud funding and offtake negotiations.
+- **Jain predicts at least four neocloud acquisitions or liquidations of roughly $500 million or more in 2027, while Jordan Nanos argues funded operators with profitable long-term contracts need not fail.** [25:53] The panel defines the on-air prediction to include GPU-asset liquidations; Nanos separately distinguishes inability to finance growth from insolvency on existing contracted capacity.
+
+<!-- episode:b33e91f88e273e414b08 -->
+## 2026-12-26 - [Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO](https://latent.space/p/goodfire-2)
+
+- **Balsam says Goodfire has announced a Series C led by NEA at a $2.1 billion valuation and is concentrating most company effort on interpretability for model safety and alignment.** [00:04:05] He confirms the Series C and valuation, says cumulative fundraising is close to half a billion dollars, and describes a strategic shift toward training-run assessments and applied safety work; the episode does not provide financing documents.
