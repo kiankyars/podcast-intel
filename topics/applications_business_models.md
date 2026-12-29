@@ -1179,3 +1179,8 @@ AI products, adoption, pricing, distribution, labor effects, and application-lay
 ## 2026-12-24 - [AI:AM: GPT-Ada the Discovery Machine, Anthropic's Slide Into RSI & Rep. Liccardo Wants Pacing Ideas](https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/)
 
 - **Emergent CEO Mukund Jha says current publicly available models are approaching sufficiency for many of his small-business customers' custom software needs, while enterprise deployment still requires process and data cleanup.** [42:46] He says several internal app-building benchmarks have saturated and describes a parking-service owner who built custom software; for enterprises he emphasizes unclear processes, scattered data, and the continuing role of implementation staff. This is a vendor's qualitative account without cohort metrics.
+
+<!-- episode:51c76d19216d5299e952 -->
+## 2026-12-29 - [Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]](https://colossus.com/episode/return-on-ideas/)
+
+- **Levchin says AI has reduced his first-prototype cycle from several months to potentially about a day, shifting founder work toward faster validation and redirection.** [00:24:54] He contrasts past three-to-six-month build-ups with a possible 24-hour prototype and says teams now get feedback fast enough to discard weak ideas almost immediately; this is an illustrative personal estimate.

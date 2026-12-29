@@ -997,3 +997,16 @@ Company strategy, unit economics, incentives, compensation, financing, and inves
 ## 2026-12-26 - [Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO](https://latent.space/p/goodfire-2)
 
 - **Balsam says Goodfire has announced a Series C led by NEA at a $2.1 billion valuation and is concentrating most company effort on interpretability for model safety and alignment.** [00:04:05] He confirms the Series C and valuation, says cumulative fundraising is close to half a billion dollars, and describes a strategic shift toward training-run assessments and applied safety work; the episode does not provide financing documents.
+
+<!-- episode:51c76d19216d5299e952 -->
+## 2026-12-29 - [Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]](https://colossus.com/episode/return-on-ideas/)
+
+- **Levchin says Affirm deliberately rejected late fees because they reward a lender when borrowers fail, despite those fees being highly profitable for traditional lenders.** [00:42:45] He calls a late fee effectively a 100% gross-margin add-on to an existing obligation and recounts a bank executive warning that a no-late-fee credit product would not work; the margin figure is his characterization, not audited unit economics.
+- **Levchin says Affirm serves a broad credit spectrum, with roughly half its users in prime or super-prime bands rather than being a lender of last resort.** [00:49:36] He pushes back on the idea that Affirm mainly serves underbanked borrowers, describing about half of consumers as prime or super-prime; the interview provides no dated portfolio table or definition of users.
+- **Levchin says Affirm's roughly dozen-person ZT1 incubator created the Affirm Card and now handles product bets too risky or distant for normal planning.** [00:55:24] He describes a volunteer and rotating team inside Affirm, names Affirm Card as an output, and says its experiments must stay linked to the core codebase and roadmap to avoid wasted work.
+- **Levchin says two presidents now own much of Affirm's day-to-day operating responsibility, giving him more time for ZT1 product work.** [01:02:03] He describes a narrow reporting structure through two presidents, continuing his own executive involvement while deliberately spending more time with the incubator.
+
+<!-- episode:9e8e1743d461747f0ea0 -->
+## 2026-12-29 - [Don't Trust, Verify: The Tech Needed for a US-China Pacing Treaty w/ Lucid Computing's Kristian Rönn](https://www.cognitiverevolution.ai/don-t-trust-verify-the-tech-needed-for-a-us-china-pacing-treaty-w-lucid-computing-s-kristian-ronn/)
+
+- **Rönn says Lucid has opened a multi-vendor Verifiable Studio and a red-team cluster with Sweden's RISE, inviting experts from ten other governments to test verification methods.** [1:32:48] He says the first cluster gives researchers access to AMD and Nvidia hardware, and the RISE collaboration will test adversarial robustness; early red-team results are expected in months, while a mature reference architecture has no firm date.

@@ -384,3 +384,8 @@ Data centers, power, cooling, networking, capital expenditure, and physical cons
 ## 2026-12-27 - [2027 Outlook - Money Is the New Bottleneck. Who Pays for AI? (Year-End Special: The Customer View) | Clara Ee, Nick Doyle, Abhilash Jain, Jordan Nanos](https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/2027-Outlook---Money-Is-the-New-Bottleneck--Who-Pays-for-AI--Year-End-Special-The-Customer-View--Clara-Ee--Nick-Doyle--Abhilash-Jain--Jordan-Nanos-e3v03lm)
 
 - **Ee and Jain expect investors to measure system-level compute efficiency, with software and algorithmic throughput gains potentially exceeding hardware efficiency gains in 2027.** [32:19] They propose comparing throughput on the same hardware and model at the same interactivity level; Jain says software uplift could exceed hardware uplift but offers no measured estimate for 2027.
+
+<!-- episode:9e8e1743d461747f0ea0 -->
+## 2026-12-29 - [Don't Trust, Verify: The Tech Needed for a US-China Pacing Treaty w/ Lucid Computing's Kristian Rönn](https://www.cognitiverevolution.ai/don-t-trust-verify-the-tech-needed-for-a-us-china-pacing-treaty-w-lucid-computing-s-kristian-ronn/)
+
+- **Lucid's proposed assurance node would combine independent proof checking with power, network, logging, and tamper-evidence signals inside a monitored data center.** [1:08:30] Rönn describes an independently caged server that could verify cryptographic proofs and collect telemetry and camera feeds; he says no single signal can secure the whole system.

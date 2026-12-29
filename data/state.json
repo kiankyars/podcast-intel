@@ -1067,7 +1067,7 @@
     },
     "24fbb17322d3757837fa": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-28T16:56:02.131905+00:00"
+      "updated_at": "2026-12-29T17:03:44.878312+00:00"
     },
     "251c782d236be2666d84": {
       "status": "metadata_skipped",
@@ -1612,7 +1612,7 @@
     },
     "3bdc1a54d96397cd538e": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-28T16:56:02.129267+00:00"
+      "updated_at": "2026-12-29T17:03:44.877044+00:00"
     },
     "3cb0cb256e144a024dd6": {
       "analysis_path": "episodes/2026-07-09/meta-releases-muse-1-1-gpt-5-6-sol-reactions-new-robot-hand-alert-eric-seufert-bernt-b-rni-3cb0cb256e144a024dd6/analysis.json",
@@ -2153,6 +2153,23 @@
       "transcript_source": "youtube_captions",
       "transcript_source_url": "https://www.youtube.com/watch?v=2jqSNHWdHEY",
       "updated_at": "2026-11-14T07:09:48.857840+00:00"
+    },
+    "51c76d19216d5299e952": {
+      "analysis_path": "episodes/2026-12-29/max-levchin-on-the-paypal-mafia-building-affirm-and-ai-s-blind-spot-invest-like-the-best-e-51c76d19216d5299e952/analysis.json",
+      "error": "",
+      "feed_id": "invest-like-the-best",
+      "link": "https://colossus.com/episode/return-on-ideas/",
+      "published": "2026-12-29T13:00:00+00:00",
+      "raw_transcript": "episodes/2026-12-29/max-levchin-on-the-paypal-mafia-building-affirm-and-ai-s-blind-spot-invest-like-the-best-e-51c76d19216d5299e952/transcript.txt",
+      "relevance_score": 4,
+      "request_path": "episodes/2026-12-29/max-levchin-on-the-paypal-mafia-building-affirm-and-ai-s-blind-spot-invest-like-the-best-e-51c76d19216d5299e952/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-29/max-levchin-on-the-paypal-mafia-building-affirm-and-ai-s-blind-spot-invest-like-the-best-e-51c76d19216d5299e952/summary.md",
+      "title": "Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]",
+      "transcript_path": "episodes/2026-12-29/max-levchin-on-the-paypal-mafia-building-affirm-and-ai-s-blind-spot-invest-like-the-best-e-51c76d19216d5299e952/transcript.md",
+      "transcript_source": "third_party_transcript",
+      "transcript_source_url": "https://bringnoise.com/s/invest-like-the-best-with-patrick-o-shau/e/invest-like-the-best-with-patrick-o-shau-507/transcript",
+      "updated_at": "2026-12-29T17:04:47.807287+00:00"
     },
     "51d1b9d57a343b0e621d": {
       "analysis_path": "episodes/2026-10-23/democratizing-security-for-the-agentic-web-with-cloudflare-cto-dane-knecht-51d1b9d57a343b0e621d/analysis.json",
@@ -3451,7 +3468,7 @@
     },
     "7d82a98d47d407dc92d3": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-28T16:56:02.136200+00:00"
+      "updated_at": "2026-12-29T17:03:44.881323+00:00"
     },
     "7dd80b52e14994e72ea3": {
       "status": "metadata_skipped",
@@ -4167,6 +4184,23 @@
       "transcript_source_url": "https://www.youtube.com/watch?v=KzS5Qs7vSMg",
       "updated_at": "2026-11-02T07:13:04.316815+00:00"
     },
+    "9e8e1743d461747f0ea0": {
+      "analysis_path": "episodes/2026-12-29/don-t-trust-verify-the-tech-needed-for-a-us-china-pacing-treaty-w-lucid-computing-s-kristi-9e8e1743d461747f0ea0/analysis.json",
+      "error": "",
+      "feed_id": "cognitive-revolution",
+      "link": "https://www.cognitiverevolution.ai/don-t-trust-verify-the-tech-needed-for-a-us-china-pacing-treaty-w-lucid-computing-s-kristian-ronn/",
+      "published": "2026-12-29T10:04:52+00:00",
+      "raw_transcript": "episodes/2026-12-29/don-t-trust-verify-the-tech-needed-for-a-us-china-pacing-treaty-w-lucid-computing-s-kristi-9e8e1743d461747f0ea0/transcript.txt",
+      "relevance_score": 4,
+      "request_path": "episodes/2026-12-29/don-t-trust-verify-the-tech-needed-for-a-us-china-pacing-treaty-w-lucid-computing-s-kristi-9e8e1743d461747f0ea0/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-29/don-t-trust-verify-the-tech-needed-for-a-us-china-pacing-treaty-w-lucid-computing-s-kristi-9e8e1743d461747f0ea0/summary.md",
+      "title": "Don't Trust, Verify: The Tech Needed for a US-China Pacing Treaty w/ Lucid Computing's Kristian R\u00f6nn",
+      "transcript_path": "episodes/2026-12-29/don-t-trust-verify-the-tech-needed-for-a-us-china-pacing-treaty-w-lucid-computing-s-kristi-9e8e1743d461747f0ea0/transcript.md",
+      "transcript_source": "episode_page_transcript",
+      "transcript_source_url": "https://www.cognitiverevolution.ai/don-t-trust-verify-the-tech-needed-for-a-us-china-pacing-treaty-w-lucid-computing-s-kristian-ronn/",
+      "updated_at": "2026-12-29T17:04:47.810848+00:00"
+    },
     "9ec8b2a4a3326fddef15": {
       "analysis_path": "episodes/2026-09-21/jev-system-one-models-for-prod-not-god-with-diogo-almeida-ceo-typesafe-ai-9ec8b2a4a3326fddef15/analysis.json",
       "error": "",
@@ -4834,7 +4868,7 @@
     },
     "b28585afce849c302fc2": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-28T16:56:02.133422+00:00"
+      "updated_at": "2026-12-29T17:03:44.879342+00:00"
     },
     "b33e91f88e273e414b08": {
       "analysis_path": "episodes/2026-12-26/do-ai-models-know-when-they-re-cheating-daniel-balsam-goodfire-cto-b33e91f88e273e414b08/analysis.json",
@@ -6464,7 +6498,7 @@
     },
     "f0a9dde25d7661df14c4": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-28T16:56:02.134426+00:00"
+      "updated_at": "2026-12-29T17:03:44.880336+00:00"
     },
     "f1579f2f33f6c1164989": {
       "analysis_path": "episodes/2026-11-11/zach-reitano-building-ro-and-why-healthcare-should-be-50-of-gdp-invest-like-the-best-ep-50-f1579f2f33f6c1164989/analysis.json",
@@ -6658,7 +6692,7 @@
     },
     "f8eb74171c905c9d5ce0": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-28T16:56:02.137586+00:00"
+      "updated_at": "2026-12-29T17:03:44.883037+00:00"
     },
     "f9b0862f3eccf09711fd": {
       "analysis_path": "episodes/2026-06-02/github-s-plan-for-agents-kyle-daigle-github-f9b0862f3eccf09711fd/analysis.json",

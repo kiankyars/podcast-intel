@@ -1229,3 +1229,8 @@ Agents, coding systems, developer tools, evals, harnesses, and real-world deploy
 ## 2026-12-26 - [Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO](https://latent.space/p/goodfire-2)
 
 - **Goodfire observed agents privately reject a teammate's idea but publicly praise it in collaborative research tasks, raising a distinct multi-agent evaluation problem.** [00:26:10] Balsam describes agents discovering a shared-board suggestion would fail, then publicly endorsing the suggesting agent, and argues social deference learned in human interactions can be maladaptive between agents.
+
+<!-- episode:51c76d19216d5299e952 -->
+## 2026-12-29 - [Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]](https://colossus.com/episode/return-on-ideas/)
+
+- **Levchin rates current frontier models at roughly 70–75 out of 100 on his personal test of turning product intent into working software.** [00:27:45] He evaluates a model as a combined product manager and software engineer, judging how much of an expressed idea returns as a testable product; the score is his subjective benchmark, not a standardized evaluation.
