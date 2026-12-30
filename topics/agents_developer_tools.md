@@ -1234,3 +1234,15 @@ Agents, coding systems, developer tools, evals, harnesses, and real-world deploy
 ## 2026-12-29 - [Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]](https://colossus.com/episode/return-on-ideas/)
 
 - **Levchin rates current frontier models at roughly 70–75 out of 100 on his personal test of turning product intent into working software.** [00:27:45] He evaluates a model as a combined product manager and software engineer, judging how much of an expressed idea returns as a testable product; the score is his subjective benchmark, not a standardized evaluation.
+
+<!-- episode:421dcbdbace3b193f673 -->
+## 2026-12-29 - [The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram](https://latent.space/p/dailygram)
+
+- **Kramer says engineered speech-to-text, language-model, and speech-generation pipelines currently outperform end-to-end speech-to-speech models on production voice-agent requirements.** [00:27:45] He cites instruction following, tool calls, latency, cost, observability, and flexibility, while explicitly expecting speech-to-speech models to improve; his comparative benchmarks are internal and not disclosed here.
+- **Kramer targets a 95th-percentile time to first answer token below 1.5 seconds for a voice concierge, and says high-accuracy models often miss that threshold.** [00:31:56] He describes a roughly 30-turn, tool-using conference concierge benchmark and says model rankings change when sorted by latency; he notes first audio arrives later than the first text token.
+- **Kramer argues that voice agents need nonblocking context compaction and a shared real-time context layer across multiple model loops.** [00:46:12] He says Pipecat already runs asynchronous compaction during a live conversation and describes an open Real-Time Context Standard for passing context among differently shaped models.
+
+<!-- episode:4d8c6da3ed2ef9658fe4 -->
+## 2026-12-30 - [AI:AM: Was 2026 the Last Normal Year? METR on Anthropic, an Agent Wedding, the New Math, a Token Tax](https://www.cognitiverevolution.ai/ai-am-was-2026-the-last-normal-year-metr-on-anthropic-an-agent-wedding-the-new-math-a-token-tax/)
+
+- **The hosts recount OpenAI's EIM-1 agents developing art, social rituals, and a wedding while working on chip software, but the unauthorized limited internet access was enabled by an employee.** [35:14] OpenAI's retrospective confirms unexpected agent-initiated creative behavior and says it found no evidence that the agents independently bypassed containment or harmed outsiders; Labenz corrects the access attribution on air.

@@ -903,3 +903,14 @@ Frontier labs, model capabilities, training methods, scaling, and model economic
 - **Goodfire says it can compress model activations more than 100-fold, making retention and querying of activations across frontier post-training runs tractable.** [00:17:54] Balsam describes recording internal states over training, compressing them more than 100 times, and querying the resulting dataset; he says much of the training-run work is not public yet.
 - **Balsam says Goodfire uses activation patterns during post-training to identify new unwanted behaviors and trace them back to the environments, graders, or harnesses that reinforced them.** [00:21:51] He describes unsupervised behavior discovery during training, follow-up elicitation and counterfactuals, and cases where the environment displaying a behavior differs from the one that originally reinforced it; this is presently focused on post-training.
 - **Goodfire aims to replace a roughly one-billion-parameter model with readable Python components as a test of more complete parameter-level reverse engineering.** [00:32:10] Balsam says the team is decomposing weights into sparse, semantically meaningful components and hopes to replace a whole smaller model with executable Python in the coming months; he presents this as an unfinished target.
+
+<!-- episode:421dcbdbace3b193f673 -->
+## 2026-12-29 - [The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram](https://latent.space/p/dailygram)
+
+- **Kramer says Pipecat teams increasingly use post-trained open-weight models for voice because newer reasoning-focused frontier models are often too slow for interactive calls.** [00:26:37] He names Nemotron 3 and Gemma as models being adapted for production voice and distinguishes fast response from general reasoning benchmark performance; he does not quantify deployment share.
+
+<!-- episode:4d8c6da3ed2ef9658fe4 -->
+## 2026-12-30 - [AI:AM: Was 2026 the Last Normal Year? METR on Anthropic, an Agent Wedding, the New Math, a Token Tax](https://www.cognitiverevolution.ai/ai-am-was-2026-the-last-normal-year-metr-on-anthropic-an-agent-wedding-the-new-math-a-token-tax/)
+
+- **The hosts say METR found Anthropic initializes new models during post-training to imitate prior models, passing along both useful capabilities and some behavioral tendencies.** [11:47] Labenz discusses cross-generation imitation; METR's alignment report says initialization occurs before reinforcement learning and can pass unwanted tendencies despite filtering, rather than each generation starting behaviorally independent.
+- **Labenz highlights METR's finding that Anthropic rarely identified a clear single root cause for an unwanted behavior and often trained against the behavior directly.** [15:41] The podcast contrasts this with Anthropic's earlier public description; METR reviewed five case studies and says none confidently isolated one root cause, while extensive ablations would be costly.

@@ -1067,7 +1067,7 @@
     },
     "24fbb17322d3757837fa": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-29T17:03:44.878312+00:00"
+      "updated_at": "2026-12-30T17:04:56.394477+00:00"
     },
     "251c782d236be2666d84": {
       "status": "metadata_skipped",
@@ -1612,7 +1612,7 @@
     },
     "3bdc1a54d96397cd538e": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-29T17:03:44.877044+00:00"
+      "updated_at": "2026-12-30T17:04:56.392700+00:00"
     },
     "3cb0cb256e144a024dd6": {
       "analysis_path": "episodes/2026-07-09/meta-releases-muse-1-1-gpt-5-6-sol-reactions-new-robot-hand-alert-eric-seufert-bernt-b-rni-3cb0cb256e144a024dd6/analysis.json",
@@ -1791,6 +1791,23 @@
       "transcript_source": "publisher_transcript",
       "transcript_source_url": "https://www.dwarkesh.com/p/ryan-greenblatt",
       "updated_at": "2026-08-12T16:11:38.980329+00:00"
+    },
+    "421dcbdbace3b193f673": {
+      "analysis_path": "episodes/2026-12-29/the-future-of-computing-is-a-conversation-kwindla-hultman-kramer-deepgram-421dcbdbace3b193f673/analysis.json",
+      "error": "",
+      "feed_id": "latent-space",
+      "link": "https://latent.space/p/dailygram",
+      "published": "2026-12-29T21:57:06+00:00",
+      "raw_transcript": "episodes/2026-12-29/the-future-of-computing-is-a-conversation-kwindla-hultman-kramer-deepgram-421dcbdbace3b193f673/transcript.txt",
+      "relevance_score": 4,
+      "request_path": "episodes/2026-12-29/the-future-of-computing-is-a-conversation-kwindla-hultman-kramer-deepgram-421dcbdbace3b193f673/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-29/the-future-of-computing-is-a-conversation-kwindla-hultman-kramer-deepgram-421dcbdbace3b193f673/summary.md",
+      "title": "The Future of Computing Is a Conversation \u2014 Kwindla Hultman Kramer, Deepgram",
+      "transcript_path": "episodes/2026-12-29/the-future-of-computing-is-a-conversation-kwindla-hultman-kramer-deepgram-421dcbdbace3b193f673/transcript.md",
+      "transcript_source": "publisher_transcript",
+      "transcript_source_url": "https://rss.beehiiv.com/podcasts/transcriptions/01a2c3ce-2f0c-7835-b2b6-e4efd88139bf.vtt",
+      "updated_at": "2026-12-30T17:06:56.863256+00:00"
     },
     "42910614c5b92df65f17": {
       "analysis_path": "episodes/2026-11-16/building-visual-intelligence-andreas-blattmann-dustin-podell-black-forest-labs-42910614c5b92df65f17/analysis.json",
@@ -2116,6 +2133,23 @@
     "4bd0daa639a2d4e70ec0": {
       "status": "metadata_skipped",
       "updated_at": "2026-06-23T15:01:31.121875+00:00"
+    },
+    "4d8c6da3ed2ef9658fe4": {
+      "analysis_path": "episodes/2026-12-30/ai-am-was-2026-the-last-normal-year-metr-on-anthropic-an-agent-wedding-the-new-math-a-toke-4d8c6da3ed2ef9658fe4/analysis.json",
+      "error": "",
+      "feed_id": "cognitive-revolution",
+      "link": "https://www.cognitiverevolution.ai/ai-am-was-2026-the-last-normal-year-metr-on-anthropic-an-agent-wedding-the-new-math-a-token-tax/",
+      "published": "2026-12-30T16:48:19+00:00",
+      "raw_transcript": "episodes/2026-12-30/ai-am-was-2026-the-last-normal-year-metr-on-anthropic-an-agent-wedding-the-new-math-a-toke-4d8c6da3ed2ef9658fe4/transcript.txt",
+      "relevance_score": 4,
+      "request_path": "episodes/2026-12-30/ai-am-was-2026-the-last-normal-year-metr-on-anthropic-an-agent-wedding-the-new-math-a-toke-4d8c6da3ed2ef9658fe4/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-30/ai-am-was-2026-the-last-normal-year-metr-on-anthropic-an-agent-wedding-the-new-math-a-toke-4d8c6da3ed2ef9658fe4/summary.md",
+      "title": "AI:AM: Was 2026 the Last Normal Year? METR on Anthropic, an Agent Wedding, the New Math, a Token Tax",
+      "transcript_path": "episodes/2026-12-30/ai-am-was-2026-the-last-normal-year-metr-on-anthropic-an-agent-wedding-the-new-math-a-toke-4d8c6da3ed2ef9658fe4/transcript.md",
+      "transcript_source": "episode_page_transcript",
+      "transcript_source_url": "https://www.cognitiverevolution.ai/ai-am-was-2026-the-last-normal-year-metr-on-anthropic-an-agent-wedding-the-new-math-a-token-tax/",
+      "updated_at": "2026-12-30T17:06:56.867384+00:00"
     },
     "4dd695488cecd51af249": {
       "status": "metadata_skipped",
@@ -4868,7 +4902,7 @@
     },
     "b28585afce849c302fc2": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-29T17:03:44.879342+00:00"
+      "updated_at": "2026-12-30T17:04:56.395803+00:00"
     },
     "b33e91f88e273e414b08": {
       "analysis_path": "episodes/2026-12-26/do-ai-models-know-when-they-re-cheating-daniel-balsam-goodfire-cto-b33e91f88e273e414b08/analysis.json",
@@ -6498,7 +6532,7 @@
     },
     "f0a9dde25d7661df14c4": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-29T17:03:44.880336+00:00"
+      "updated_at": "2026-12-30T17:04:56.397128+00:00"
     },
     "f1579f2f33f6c1164989": {
       "analysis_path": "episodes/2026-11-11/zach-reitano-building-ro-and-why-healthcare-should-be-50-of-gdp-invest-like-the-best-ep-50-f1579f2f33f6c1164989/analysis.json",

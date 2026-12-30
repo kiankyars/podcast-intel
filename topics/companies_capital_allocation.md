@@ -1010,3 +1010,8 @@ Company strategy, unit economics, incentives, compensation, financing, and inves
 ## 2026-12-29 - [Don't Trust, Verify: The Tech Needed for a US-China Pacing Treaty w/ Lucid Computing's Kristian Rönn](https://www.cognitiverevolution.ai/don-t-trust-verify-the-tech-needed-for-a-us-china-pacing-treaty-w-lucid-computing-s-kristian-ronn/)
 
 - **Rönn says Lucid has opened a multi-vendor Verifiable Studio and a red-team cluster with Sweden's RISE, inviting experts from ten other governments to test verification methods.** [1:32:48] He says the first cluster gives researchers access to AMD and Nvidia hardware, and the RISE collaboration will test adversarial robustness; early red-team results are expected in months, while a mature reference architecture has no firm date.
+
+<!-- episode:421dcbdbace3b193f673 -->
+## 2026-12-29 - [The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram](https://latent.space/p/dailygram)
+
+- **Kramer says Pipecat is moving to an independent foundation with a steering committee that includes Deepgram competitors as Deepgram acquires Daily.** [01:13:18] He describes transparent merge rules, community governance, and standards work; Daily and Deepgram announced the acquisition and foundation in October, so this is not a newly announced December deal.

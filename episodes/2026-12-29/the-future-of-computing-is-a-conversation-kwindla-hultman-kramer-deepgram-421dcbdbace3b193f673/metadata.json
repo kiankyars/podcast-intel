@@ -1,0 +1,48 @@
+{
+  "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2c1c0-c9e7-7c18-9c91-2cc637efba91/01a2c3c7-787a-7707-9009-8a7db049e245.mp3",
+  "description_html": "<p>You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air?</p>    <p>Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, built a voice benchmark around the AI Engineer World\u2019s Fair concierge. His target is a first answer token within 1.5 seconds at the 95th percentile. Some of the most accurate models miss it. And the caller still has to wait for the first word of audio.</p>    <p><b>Three moments to listen for</b></p>   <ul>\n<li><p><b>31:48</b> Which model would you pick if you sorted the leaderboard by time to first answer?</p></li>\n<li><p><b>46:00</b> A coding agent can pause to compact its context. What happens if you stop a phone call mid-sentence?</p></li>\n<li><p><b>1:07:24</b> An ambulance passes. The transcript looks fine. Did the caller hear the answer?</p></li>\n</ul>    <p><a href=\"https://github.com/kwindla/aiewf-eval\">Kwindla\u2019s benchmark</a> \u00b7 <a href=\"https://www.youtube.com/watch?v=LZuWZRze3MU\">His AI Engineer talk</a> \u00b7 <a href=\"https://www.daily.co/blog/deepgram-is-acquiring-daily-and-establishing-an-independent-pipecat-foundation/\">Daily\u2019s announcement</a></p>    <p>In the intro, watch <a href=\"https://youtu.be/suIHOhNhgao?t=178\">Skydive play 2048</a> and revisit <a href=\"https://latent.space/p/devday-2026/\">our DevDay conversation with Ari Weinstein</a>.</p>    <p><b>Our sponsor</b> \u00b7 <a href=\"https://www.givedirectly.org/latent\">GiveDirectly</a> sends cash directly to people living in poverty.</p>    <p><b>Chapters</b></p>    <p>00:00 Skydive plays 2048<br>02:30 Ari Weinstein at DevDay<br>03:45 Kwindla\u2019s demos<br>05:42 GiveDirectly<br>06:32 Why people bet against video calls<br>07:27 Daily joins Deepgram<br>11:06 What a global network buys you<br>14:44 Customer support finds a use for voice<br>19:44 How long can a caller wait?<br>22:15 Building a conversation in Pipecat<br>25:54 Why GPT-4.1 stuck around<br>27:43 Speech-to-speech versus a pipeline<br>31:48 The AI Engineer concierge benchmark<br>37:12 What disappears from a transcript?<br>40:50 Two founders from the same YC batch<br>43:47 What the early web got right<br>46:00 Why voice agents can\u2019t stop to compact<br>47:04 Kwindla\u2019s five software primitives<br>50:55 When a simulated caller gets it wrong<br>55:13 The Newton, the PalmPilot and the iPhone<br>57:49 How to train for interruptions<br>1:06:23 Getting the first sentence out<br>1:07:24 An ambulance goes by mid-call<br>1:11:20 Inside Apriel Voice<br>1:13:12 An independent Pipecat Foundation</p>",
+  "description_text": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air?\n\nKwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, built a voice benchmark around the AI Engineer World\u2019s Fair concierge. His target is a first answer token within 1.5 seconds at the 95th percentile. Some of the most accurate models miss it. And the caller still has to wait for the first word of audio.\n\nThree moments to listen for\n\n31:48 Which model would you pick if you sorted the leaderboard by time to first answer?\n\n46:00 A coding agent can pause to compact its context. What happens if you stop a phone call mid-sentence?\n\n1:07:24 An ambulance passes. The transcript looks fine. Did the caller hear the answer?\n\nKwindla\u2019s benchmark \u00b7 His AI Engineer talk \u00b7 Daily\u2019s announcement\n\nIn the intro, watch Skydive play 2048 and revisit our DevDay conversation with Ari Weinstein .\n\nOur sponsor \u00b7 GiveDirectly sends cash directly to people living in poverty.\n\nChapters\n\n00:00 Skydive plays 2048\n02:30 Ari Weinstein at DevDay\n03:45 Kwindla\u2019s demos\n05:42 GiveDirectly\n06:32 Why people bet against video calls\n07:27 Daily joins Deepgram\n11:06 What a global network buys you\n14:44 Customer support finds a use for voice\n19:44 How long can a caller wait?\n22:15 Building a conversation in Pipecat\n25:54 Why GPT-4.1 stuck around\n27:43 Speech-to-speech versus a pipeline\n31:48 The AI Engineer concierge benchmark\n37:12 What disappears from a transcript?\n40:50 Two founders from the same YC batch\n43:47 What the early web got right\n46:00 Why voice agents can\u2019t stop to compact\n47:04 Kwindla\u2019s five software primitives\n50:55 When a simulated caller gets it wrong\n55:13 The Newton, the PalmPilot and the iPhone\n57:49 How to train for interruptions\n1:06:23 Getting the first sentence out\n1:07:24 An ambulance goes by mid-call\n1:11:20 Inside Apriel Voice\n1:13:12 An independent Pipecat Foundation",
+  "duration_seconds": 4576,
+  "feed_id": "latent-space",
+  "feed_name": "Latent Space",
+  "feed_priority": 9,
+  "id": "421dcbdbace3b193f673",
+  "link": "https://latent.space/p/dailygram",
+  "published": "2026-12-29T21:57:06+00:00",
+  "title": "The Future of Computing Is a Conversation \u2014 Kwindla Hultman Kramer, Deepgram",
+  "transcript_source": "publisher_transcript",
+  "transcript_source_url": "https://rss.beehiiv.com/podcasts/transcriptions/01a2c3ce-2f0c-7835-b2b6-e4efd88139bf.vtt",
+  "transcript_urls": [
+    {
+      "rel": "",
+      "type": "text/vtt",
+      "url": "https://rss.beehiiv.com/podcasts/transcriptions/01a2c3ce-2f0c-7835-b2b6-e4efd88139bf.vtt"
+    }
+  ],
+  "web_links": [
+    {
+      "text": "Kwindla\u2019s benchmark",
+      "url": "https://github.com/kwindla/aiewf-eval"
+    },
+    {
+      "text": "His AI Engineer talk",
+      "url": "https://www.youtube.com/watch?v=LZuWZRze3MU"
+    },
+    {
+      "text": "Daily\u2019s announcement",
+      "url": "https://www.daily.co/blog/deepgram-is-acquiring-daily-and-establishing-an-independent-pipecat-foundation/"
+    },
+    {
+      "text": "Skydive play 2048",
+      "url": "https://youtu.be/suIHOhNhgao?t=178"
+    },
+    {
+      "text": "our DevDay conversation with Ari Weinstein",
+      "url": "https://latent.space/p/devday-2026/"
+    },
+    {
+      "text": "GiveDirectly",
+      "url": "https://www.givedirectly.org/latent"
+    }
+  ]
+}
