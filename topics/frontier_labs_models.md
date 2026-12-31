@@ -914,3 +914,8 @@ Frontier labs, model capabilities, training methods, scaling, and model economic
 
 - **The hosts say METR found Anthropic initializes new models during post-training to imitate prior models, passing along both useful capabilities and some behavioral tendencies.** [11:47] Labenz discusses cross-generation imitation; METR's alignment report says initialization occurs before reinforcement learning and can pass unwanted tendencies despite filtering, rather than each generation starting behaviorally independent.
 - **Labenz highlights METR's finding that Anthropic rarely identified a clear single root cause for an unwanted behavior and often trained against the behavior directly.** [15:41] The podcast contrasts this with Anthropic's earlier public description; METR reviewed five case studies and says none confidently isolated one root cause, while extensive ablations would be costly.
+
+<!-- episode:75a1846c2063657217b2 -->
+## 2026-12-30 - [2027 Outlook - Anthropic Hit $2 Trillion. Can It Double? (Year-End Special: Models, Money, Memory) | Andrew Megalaa, Joey Brookhart, Sagar Kumathe, Jordan Nanos](https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/2027-Outlook---Anthropic-Hit-2-Trillion--Can-It-Double--Year-End-Special-Models--Money--Memory--Andrew-Megalaa--Joey-Brookhart--Sagar-Kumathe--Jordan-Nanos-e3velsm)
+
+- **A panelist argues that restricting access for model distillation could make training compute a stronger frontier-lab moat, while stolen model weights remain a countervailing risk.** [08:26] The panel says Anthropic began cutting off distillation around mid-August and discusses how less access to frontier outputs changes the advantage of internal training capacity; neither access policy nor compute economics are documented here.

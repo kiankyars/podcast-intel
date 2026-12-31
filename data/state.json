@@ -503,6 +503,23 @@
       "transcript_source_url": "https://www.cognitiverevolution.ai/a-world-model-of-life-biohub-s-alex-rives-on-virtual-cells-measurement-the-1-8b-data-push/",
       "updated_at": "2026-10-21T06:07:28.997014+00:00"
     },
+    "14362424c4a70699537e": {
+      "analysis_path": "episodes/2026-12-30/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure-14362424c4a70699537e/analysis.json",
+      "error": "",
+      "feed_id": "latent-space",
+      "link": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_ai_agents_are_transforming_healthcare_dhruv_parthasarathy_commure",
+      "published": "2026-12-30T22:38:12+00:00",
+      "raw_transcript": "episodes/2026-12-30/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure-14362424c4a70699537e/transcript.txt",
+      "relevance_score": 5,
+      "request_path": "episodes/2026-12-30/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure-14362424c4a70699537e/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-30/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure-14362424c4a70699537e/summary.md",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "transcript_path": "episodes/2026-12-30/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure-14362424c4a70699537e/transcript.md",
+      "transcript_source": "publisher_transcript",
+      "transcript_source_url": "https://rss.beehiiv.com/podcasts/transcriptions/01a2c8c4-17ab-7947-8460-6ac3f1d749a0.vtt",
+      "updated_at": "2026-12-31T17:02:20.028297+00:00"
+    },
     "14569a81115ecd803781": {
       "status": "metadata_skipped",
       "updated_at": "2026-11-03T07:03:11.693481+00:00"
@@ -1067,7 +1084,7 @@
     },
     "24fbb17322d3757837fa": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-30T17:04:56.394477+00:00"
+      "updated_at": "2026-12-31T16:59:07.568770+00:00"
     },
     "251c782d236be2666d84": {
       "status": "metadata_skipped",
@@ -1612,7 +1629,7 @@
     },
     "3bdc1a54d96397cd538e": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-30T17:04:56.392700+00:00"
+      "updated_at": "2026-12-31T16:59:07.567232+00:00"
     },
     "3cb0cb256e144a024dd6": {
       "analysis_path": "episodes/2026-07-09/meta-releases-muse-1-1-gpt-5-6-sol-reactions-new-robot-hand-alert-eric-seufert-bernt-b-rni-3cb0cb256e144a024dd6/analysis.json",
@@ -3220,6 +3237,23 @@
       "transcript_source": "publisher_transcript",
       "transcript_source_url": "https://share.transistor.fm/s/b4fe5e02/transcription.vtt",
       "updated_at": "2026-09-09T18:18:24.513581+00:00"
+    },
+    "75a1846c2063657217b2": {
+      "analysis_path": "episodes/2026-12-30/2027-outlook-anthropic-hit-2-trillion-can-it-double-year-end-special-models-money-memory-a-75a1846c2063657217b2/analysis.json",
+      "error": "",
+      "feed_id": "semianalysis-weekly",
+      "link": "https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/2027-Outlook---Anthropic-Hit-2-Trillion--Can-It-Double--Year-End-Special-Models--Money--Memory--Andrew-Megalaa--Joey-Brookhart--Sagar-Kumathe--Jordan-Nanos-e3velsm",
+      "published": "2026-12-30T20:15:01+00:00",
+      "raw_transcript": "episodes/2026-12-30/2027-outlook-anthropic-hit-2-trillion-can-it-double-year-end-special-models-money-memory-a-75a1846c2063657217b2/transcript.txt",
+      "relevance_score": 4,
+      "request_path": "episodes/2026-12-30/2027-outlook-anthropic-hit-2-trillion-can-it-double-year-end-special-models-money-memory-a-75a1846c2063657217b2/analysis_request.md",
+      "status": "processed",
+      "summary_path": "episodes/2026-12-30/2027-outlook-anthropic-hit-2-trillion-can-it-double-year-end-special-models-money-memory-a-75a1846c2063657217b2/summary.md",
+      "title": "2027 Outlook - Anthropic Hit $2 Trillion. Can It Double? (Year-End Special: Models, Money, Memory) | Andrew Megalaa, Joey Brookhart, Sagar Kumathe, Jordan Nanos",
+      "transcript_path": "episodes/2026-12-30/2027-outlook-anthropic-hit-2-trillion-can-it-double-year-end-special-models-money-memory-a-75a1846c2063657217b2/transcript.md",
+      "transcript_source": "youtube_captions",
+      "transcript_source_url": "https://www.youtube.com/watch?v=WWa8ItzqNO8",
+      "updated_at": "2026-12-31T17:02:20.036879+00:00"
     },
     "75cf2ba206705a6a39eb": {
       "analysis_path": "episodes/2026-07-09/travel-through-the-lens-of-ai-with-with-booking-com-ceo-glenn-fogel-75cf2ba206705a6a39eb/analysis.json",
@@ -4902,7 +4936,7 @@
     },
     "b28585afce849c302fc2": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-30T17:04:56.395803+00:00"
+      "updated_at": "2026-12-31T16:59:07.570420+00:00"
     },
     "b33e91f88e273e414b08": {
       "analysis_path": "episodes/2026-12-26/do-ai-models-know-when-they-re-cheating-daniel-balsam-goodfire-cto-b33e91f88e273e414b08/analysis.json",
@@ -6532,7 +6566,7 @@
     },
     "f0a9dde25d7661df14c4": {
       "status": "metadata_skipped",
-      "updated_at": "2026-12-30T17:04:56.397128+00:00"
+      "updated_at": "2026-12-31T16:59:07.571734+00:00"
     },
     "f1579f2f33f6c1164989": {
       "analysis_path": "episodes/2026-11-11/zach-reitano-building-ro-and-why-healthcare-should-be-50-of-gdp-invest-like-the-best-ep-50-f1579f2f33f6c1164989/analysis.json",

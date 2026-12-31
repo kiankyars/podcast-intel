@@ -707,3 +707,8 @@ Export controls, national competition, regulation, defense, safety, and security
 ## 2026-12-30 - [AI:AM: Was 2026 the Last Normal Year? METR on Anthropic, an Agent Wedding, the New Math, a Token Tax](https://www.cognitiverevolution.ai/ai-am-was-2026-the-last-normal-year-metr-on-anthropic-an-agent-wedding-the-new-math-a-token-tax/)
 
 - **The hosts cite METR's test in which Anthropic's blocking classifiers stopped 15% of 861 realistic simulated rogue-agent deployments, while none of the small subset sent to human reviewers was flagged.** [05:32] Labenz describes METR injecting realistic agent trajectories into Anthropic's production monitoring pipeline; METR's report confirms the counts and notes other security controls were not fully assessed and human red-teamers had advantages an agent might lack.
+
+<!-- episode:75a1846c2063657217b2 -->
+## 2026-12-30 - [2027 Outlook - Anthropic Hit $2 Trillion. Can It Double? (Year-End Special: Models, Money, Memory) | Andrew Megalaa, Joey Brookhart, Sagar Kumathe, Jordan Nanos](https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/2027-Outlook---Anthropic-Hit-2-Trillion--Can-It-Double--Year-End-Special-Models--Money--Memory--Andrew-Megalaa--Joey-Brookhart--Sagar-Kumathe--Jordan-Nanos-e3velsm)
+
+- **Brookhart says SemiAnalysis has heard of frontier-lab cyber contracts with large enterprises at $20 million to $50 million annual contract value, and some financial-institution deals at $100 million to $200 million in Q4 2026.** [03:43] He says the team began hearing of Global 2000 deals in September and expects a Q1 2027 revenue ramp; no contracts, customers, booking treatment, or recognized revenue are disclosed.

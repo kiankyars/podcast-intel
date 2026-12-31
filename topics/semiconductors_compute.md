@@ -530,3 +530,9 @@ GPUs, accelerators, memory, networking, foundries, semiconductor equipment, and 
 ## 2026-12-29 - [The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram](https://latent.space/p/dailygram)
 
 - **Kramer says local voice agents can improve perceived response time by scheduling memory bandwidth and GPU work around the first sentence of speech, with voice generation sometimes moved to CPU.** [01:05:03] In his local demo he prioritizes prefill for the first spoken sentence, runs a speech model on CPU to free GPU bandwidth, and treats later text tokens as less urgent because speech consumes them slowly.
+
+<!-- episode:75a1846c2063657217b2 -->
+## 2026-12-30 - [2027 Outlook - Anthropic Hit $2 Trillion. Can It Double? (Year-End Special: Models, Money, Memory) | Andrew Megalaa, Joey Brookhart, Sagar Kumathe, Jordan Nanos](https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/2027-Outlook---Anthropic-Hit-2-Trillion--Can-It-Double--Year-End-Special-Models--Money--Memory--Andrew-Megalaa--Joey-Brookhart--Sagar-Kumathe--Jordan-Nanos-e3velsm)
+
+- **Kumathe forecasts server CPU growth staying strong into 2028 even if accelerator growth slows, and thinks AMD could exceed a stated target of more than 100% server CPU revenue growth in 2027 and grow over 50% in 2028.** [29:16] He links CPU demand to general-purpose cloud work and agent harnesses; the episode does not substantiate the AMD target or quantify incremental CPU demand from agents.
+- **Kumathe forecasts DRAM gross margins above 85% at the end of 2027 after another panelist challenges his initial above-80% forecast.** [35:00] He gives on-air estimates for commodity and mobile/PC DRAM margins and says pricing would remain high; the transcript mixes product categories and does not define the blended margin denominator.

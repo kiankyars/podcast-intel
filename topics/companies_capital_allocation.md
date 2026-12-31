@@ -1015,3 +1015,13 @@ Company strategy, unit economics, incentives, compensation, financing, and inves
 ## 2026-12-29 - [The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram](https://latent.space/p/dailygram)
 
 - **Kramer says Pipecat is moving to an independent foundation with a steering committee that includes Deepgram competitors as Deepgram acquires Daily.** [01:13:18] He describes transparent merge rules, community governance, and standards work; Daily and Deepgram announced the acquisition and foundation in October, so this is not a newly announced December deal.
+
+<!-- episode:14362424c4a70699537e -->
+## 2026-12-30 - [How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_ai_agents_are_transforming_healthcare_dhruv_parthasarathy_commure)
+
+- **Parthasarathy says Summa Health uses Commure for ambient documentation and some coding, while Epic integration and internal approvals still slow deployment.** [01:12:37] He describes Summa as a faster-moving customer but says it faces the same Epic and organizational hurdles as other health systems; no comparative rollout metrics are given.
+
+<!-- episode:75a1846c2063657217b2 -->
+## 2026-12-30 - [2027 Outlook - Anthropic Hit $2 Trillion. Can It Double? (Year-End Special: Models, Money, Memory) | Andrew Megalaa, Joey Brookhart, Sagar Kumathe, Jordan Nanos](https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/2027-Outlook---Anthropic-Hit-2-Trillion--Can-It-Double--Year-End-Special-Models--Money--Memory--Andrew-Megalaa--Joey-Brookhart--Sagar-Kumathe--Jordan-Nanos-e3velsm)
+
+- **Brookhart forecasts industry net new ARR in Q1 2027 at 20% to 30% above Q2 2026, driven partly by enterprise and cybersecurity budgets.** [21:48] He contrasts expected enterprise uptake with AI-native customers moving to open models and some large buyers insourcing; the baseline and company mix are not specified.
