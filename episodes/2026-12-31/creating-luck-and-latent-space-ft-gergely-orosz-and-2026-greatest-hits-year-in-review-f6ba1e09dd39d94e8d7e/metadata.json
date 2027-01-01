@@ -1,0 +1,468 @@
+{
+  "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2ce05-ad66-75b9-b1f7-30f7b7935193/01a2ce83-694b-7001-baa9-6ed2652ac275.mp3",
+  "description_html": "<p>I spent a year tweeting about JavaScript, TypeScript and React. Crickets.</p>    <p>Then I watched JSConf Iceland from home, wrote up Dan Abramov\u2019s React Suspense demo and Dan shared it. Was that luck?</p>    <p><a href=\"https://x.com/GergelyOrosz\">Gergely Orosz (@GergelyOrosz)</a> turns the tables on me. Could I do it again with a job title, a conference and a $40K domain?</p>    <p><a href=\"https://www.youtube.com/watch?v=yqnEXp6Zsi0\"><b>Watch the full episode</b></a> or jump to <a href=\"https://youtu.be/yqnEXp6Zsi0?t=1133\">the 2026 recap</a>.</p>    <p><b>Show notes \u00b7 Creating luck</b></p>    <p><a href=\"https://youtu.be/yqnEXp6Zsi0?t=0\">00:00</a> Our 2026 finale<br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=107\">01:47</a> Thanks to our sponsor <a href=\"https://www.givedirectly.org/latent\">GiveDirectly</a>. <a href=\"https://www.givedirectly.org/legacy-giving/\">Juliano and the $116 he set aside for his father\u2019s tombstone</a><br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=171\">02:51</a>\u00a0<a href=\"https://youtu.be/iz4N7v1awbY\">The full Pragmatic Engineer interview</a><br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=185\">03:05</a>\u00a0<a href=\"https://learninpublic.org/\">The Coding Career Handbook</a>, <a href=\"https://thetechresume.com/\">The Tech Resume Inside Out</a> and a rubber duck<br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=213\">03:33</a>\u00a0<a href=\"https://swyx.io/learn-in-public\">Learn in Public</a> and the <a href=\"https://github.com/typescript-cheatsheets/react\">React TypeScript Cheatsheets</a><br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=255\">04:15</a>\u00a0<a href=\"https://swyx.io/luck\">How to Create Luck</a><br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=303\">05:03</a> Four kinds of luck, from blind to magnetic<br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=404\">06:44</a>\u00a0<a href=\"https://sw-yx.js.org/2018/03/01/that-react-suspense-demo\">My React Suspense write-up</a> and <a href=\"https://swyx.io/puwtpd\">Pick Up What They Put Down</a></p>    <p><b>How a job gets a name</b></p>    <p>We planned a demo night for 15\u201320 people. Two hundred signed up. What would they put on their r\u00e9sum\u00e9s?</p>    <p><a href=\"https://youtu.be/yqnEXp6Zsi0?t=474\">07:54</a> Betting $40K on <a href=\"https://ai.engineer\">ai.engineer</a><br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=567\">09:27</a> The hackathon and <a href=\"https://latent.space/p/demo-day-2023/\">our call for demos</a><br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=645\">10:45</a>\u00a0<a href=\"https://latent.space/p/ai-engineer/\">The Rise of the AI Engineer</a> with input from Sarah Guo and Alessio<br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=804\">13:24</a> I borrowed the title from Maxime Beauchemin\u2019s <a href=\"https://www.freecodecamp.org/news/the-rise-of-the-data-engineer-91be18f1e603/\">The Rise of the Data Engineer</a><br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=911\">15:11</a> Can you make a field happen? <a href=\"https://ai.engineer/summit/2023\">Our first Summit</a><br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=966\">16:06</a> What we stole from <a href=\"https://gdcvault.com/play/1020338/The-Last-of-Us-Human\">game developers at GDC</a><br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=1051\">17:31</a> Looking outside tech</p>    <p><b>2026 in Latent Space</b></p>    <p>50 episodes in 2023, 57 in 2024, 82 in 2025 and <b>134 in 2026</b>. If you listened to all 153 hours, you spent over six days with us. I\u2019m sorry and you\u2019re welcome.</p>    <p><a href=\"https://youtu.be/yqnEXp6Zsi0?t=1133\">18:53</a> Back in the studio<br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=1162\">19:22</a> One of you watched <a href=\"https://x.com/Matkinson1864/status/2128977558503108899\">168 videos</a>!<br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=1250\">20:50</a> YouTube, audio and 251 editions of AINews<br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=1298\">21:38</a>\u00a0<a href=\"https://x.com/swyx/status/2119824420059697455\">How many brain cells does this podcast take?</a></p>    <p><b>What you watched</b></p>    <p><a href=\"https://youtu.be/yqnEXp6Zsi0?t=1343\">22:23</a>\u00a0<a href=\"https://youtu.be/3uSI8q_RN-o\">Sean Lie on Cerebras</a> and <a href=\"https://youtu.be/cFx9Z3ZXca0\">Diogo Almeida on Jev\u2019s System One models</a><br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=1427\">23:47</a>\u00a0<a href=\"https://youtu.be/eDFXtSg3zB8\">Richard Socher</a>, <a href=\"https://youtu.be/YHiqVRxGViM\">Periodic Labs</a>, <a href=\"https://youtu.be/dCX4PE2HxMs\">OpenRouter with Anjney Midha</a> and <a href=\"https://youtu.be/fpAthTtha8c?t=1634\">Mark Chen flamb\u00e9ing shrimp</a>. Plus <a href=\"https://youtu.be/IZAlq-V19U8\">Claude Code</a> and <a href=\"https://youtu.be/wyM8cSv85hk?t=772\">Grok Bot in a meeting</a>.<br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=1459\">24:19</a> From <a href=\"https://arxiv.org/abs/2304.03442\">Smallville</a> to <a href=\"https://youtu.be/KpOW9Pk4BUs\">Simile</a> with Joon Sung Park<br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=1525\">25:25</a> How we pick guests and <a href=\"https://swyx.io/portfolio#disclosure\">disclose investments</a><br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=1591\">26:31</a> The YouTube advice we ignored. <a href=\"https://youtu.be/S2xHZPH5Sng\">Veritasium on clickbait</a></p>    <p><b>What you listened to</b></p>    <p><a href=\"https://youtu.be/yqnEXp6Zsi0?t=1696\">28:16</a> Your top downloads included <a href=\"https://youtu.be/knx2wrILP1M\">Marc Andreessen on browsers</a>, <a href=\"https://youtu.be/UmCZBwsibgs\">drones with Noah Smith</a>, <a href=\"https://youtu.be/CeOXx-XTYek\">harness engineering at OpenAI</a>, <a href=\"https://youtu.be/ZpZ7lFoWaT8?t=48\">Claude Cowork</a>, <a href=\"https://youtu.be/RrkGoX3Cw7o\">Shopify</a>, <a href=\"https://youtu.be/F_1oDPWxpFQ?t=13\">Jeff Dean</a>, <a href=\"https://youtu.be/ATt7QJgt-2k\">Notion</a> and <a href=\"https://youtu.be/9d899Ram9Bs?t=153\">vibe physics</a>.</p>    <p><b>What you read</b></p>    <p><a href=\"https://youtu.be/yqnEXp6Zsi0?t=1802\">30:02</a> Our most-read essay was <a href=\"https://latent.space/p/reviews-dead/\">How to Kill the Code Review</a>. By December we were asking <a href=\"https://youtu.be/5AC_gIAjrtg?t=2721\">Atlassian</a> and <a href=\"https://youtu.be/-qR0XiuQCDo?t=46\">Greptile</a> what humans still review.</p>    <p>The rest of the top five<br>\u2022 <a href=\"https://latent.space/p/ainews-why-openai-should-build-slack/\">Why OpenAI Should Build Slack</a><br>\u2022 <a href=\"https://latent.space/p/adversarial-reasoning/\">Experts Have World Models. LLMs Have Word Models.</a><br>\u2022 <a href=\"https://latent.space/p/ainews-the-claude-code-source-leak/\">The Claude Code Source Leak</a><br>\u2022 <a href=\"https://latent.space/p/ainews-anthropics-agent-autonomy/\">Anthropic\u2019s Agent Autonomy study</a></p>    <p><b>The people behind the mic</b></p>    <p><a href=\"https://youtu.be/yqnEXp6Zsi0?t=1943\">32:23</a> Thank you, Alessio. <a href=\"https://x.com/FanaHOVA/status/1628864545069629440\">Our launch tweet</a> and <a href=\"https://latent.space/p/practical-ai-trends/\">our first studio</a><br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=2036\">33:56</a> Thank you, Allen. <a href=\"https://youtu.be/UwnqWAYOjPU?t=2013\">In-Context Cooking with Dylan Patel</a><br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=2140\">35:40</a> Vibhu, Brandon, RJ and <a href=\"https://latent.space/p/paperclub/\">Paper Club</a><br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=2168\">36:08</a> Three of <a href=\"https://x.com/jhuber/status/2138186067048333376\">Jeff Huber\u2019s top ten</a> were ours! <a href=\"https://youtu.be/NufiHZfMwaw?t=990\">What AlphaFold missed</a>, <a href=\"https://youtu.be/YHiqVRxGViM?t=3630\">Periodic Labs on discovery</a> and <a href=\"https://youtu.be/2AP6Cdi0Csk?t=35\">a GPU for biology</a>.<br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=2268\">37:48</a> From <a href=\"https://youtu.be/KSCCKCz2x04\">Heather Kulik</a> and <a href=\"https://youtu.be/V7_Ec2WFAWs\">Max Welling</a> outdoors at NeurIPS to <a href=\"https://latent.space/p/biohub/\">Priscilla Chan and Mark Zuckerberg at Biohub</a><br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=2426\">40:26</a> Forward Deployed with Basil Chatha. <a href=\"https://youtu.be/KpqDOP3YoTo\">Inside Ode</a><br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=2483\">41:23</a> Why we still build things<br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=2597\">43:17</a> Alejandro, <a href=\"https://x.com/adlinzainal/status/2133747549349794015\">Adlin\u2019s story</a> and how we pay for the studio<br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=2678\">44:38</a> Why I\u2019ll never sell Latent Space</p>    <p><b>Making the show and looking ahead</b></p>    <p><a href=\"https://youtu.be/yqnEXp6Zsi0?t=2711\">45:11</a> What a finger snap tells <a href=\"https://github.com/swyxio/skills/tree/main/annotated-video-production\">our AI video editor</a> to cut<br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=2798\">46:38</a> Teaching <a href=\"https://smol.ai/\">Smol</a> to find footage. Did we pull off <a href=\"https://latent.space/p/2026/\">Scaling without Slop</a>?<br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=2903\">48:23</a> Learning just in time in 2027<br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=3029\">50:29</a> Your reviews. Do we talk like insiders?<br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=3130\">52:10</a>\u00a0<a href=\"https://x.com/ivanleomk/status/2114044599379612089\">Ivan Leo at 4am on Discord</a> and <a href=\"https://x.com/JoeChoiGreene/status/1931063176663331126\">Joe Choi-Greene\u2019s LlamaIndex search</a><br><a href=\"https://youtu.be/yqnEXp6Zsi0?t=3215\">53:35</a>\u00a0<a href=\"https://x.com/karpathy/status/2135423469009678683\">Andrej Karpathy\u2019s post</a> and <a href=\"https://x.com/swyx/status/2135626762247885180\">my wish for 2027</a>, somewhere between Twitter and Anthropic Slack</p>    <p><b>Which episode changed something you built this year?</b>\u00a0<a href=\"https://youtu.be/yqnEXp6Zsi0\">Comment on YouTube</a>, share the video and <a href=\"https://podcasts.apple.com/podcast/id1674008350\">review us on Apple Podcasts</a>.</p>    <p>Happy New Year!<br>swyx</p>",
+  "description_text": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets.\n\nThen I watched JSConf Iceland from home, wrote up Dan Abramov\u2019s React Suspense demo and Dan shared it. Was that luck?\n\nGergely Orosz (@GergelyOrosz) turns the tables on me. Could I do it again with a job title, a conference and a $40K domain?\n\nWatch the full episode or jump to the 2026 recap .\n\nShow notes \u00b7 Creating luck\n\n00:00 Our 2026 finale\n01:47 Thanks to our sponsor GiveDirectly . Juliano and the $116 he set aside for his father\u2019s tombstone\n02:51 The full Pragmatic Engineer interview\n03:05 The Coding Career Handbook , The Tech Resume Inside Out and a rubber duck\n03:33 Learn in Public and the React TypeScript Cheatsheets\n04:15 How to Create Luck\n05:03 Four kinds of luck, from blind to magnetic\n06:44 My React Suspense write-up and Pick Up What They Put Down\n\nHow a job gets a name\n\nWe planned a demo night for 15\u201320 people. Two hundred signed up. What would they put on their r\u00e9sum\u00e9s?\n\n07:54 Betting $40K on ai.engineer\n09:27 The hackathon and our call for demos\n10:45 The Rise of the AI Engineer with input from Sarah Guo and Alessio\n13:24 I borrowed the title from Maxime Beauchemin\u2019s The Rise of the Data Engineer\n15:11 Can you make a field happen? Our first Summit\n16:06 What we stole from game developers at GDC\n17:31 Looking outside tech\n\n2026 in Latent Space\n\n50 episodes in 2023, 57 in 2024, 82 in 2025 and 134 in 2026 . If you listened to all 153 hours, you spent over six days with us. I\u2019m sorry and you\u2019re welcome.\n\n18:53 Back in the studio\n19:22 One of you watched 168 videos !\n20:50 YouTube, audio and 251 editions of AINews\n21:38 How many brain cells does this podcast take?\n\nWhat you watched\n\n22:23 Sean Lie on Cerebras and Diogo Almeida on Jev\u2019s System One models\n23:47 Richard Socher , Periodic Labs , OpenRouter with Anjney Midha and Mark Chen flamb\u00e9ing shrimp . Plus Claude Code and Grok Bot in a meeting .\n24:19 From Smallville to Simile with Joon Sung Park\n25:25 How we pick guests and disclose investments\n26:31 The YouTube advice we ignored. Veritasium on clickbait\n\nWhat you listened to\n\n28:16 Your top downloads included Marc Andreessen on browsers , drones with Noah Smith , harness engineering at OpenAI , Claude Cowork , Shopify , Jeff Dean , Notion and vibe physics .\n\nWhat you read\n\n30:02 Our most-read essay was How to Kill the Code Review . By December we were asking Atlassian and Greptile what humans still review.\n\nThe rest of the top five\n\u2022 Why OpenAI Should Build Slack\n\u2022 Experts Have World Models. LLMs Have Word Models.\n\u2022 The Claude Code Source Leak\n\u2022 Anthropic\u2019s Agent Autonomy study\n\nThe people behind the mic\n\n32:23 Thank you, Alessio. Our launch tweet and our first studio\n33:56 Thank you, Allen. In-Context Cooking with Dylan Patel\n35:40 Vibhu, Brandon, RJ and Paper Club\n36:08 Three of Jeff Huber\u2019s top ten were ours! What AlphaFold missed , Periodic Labs on discovery and a GPU for biology .\n37:48 From Heather Kulik and Max Welling outdoors at NeurIPS to Priscilla Chan and Mark Zuckerberg at Biohub\n40:26 Forward Deployed with Basil Chatha. Inside Ode\n41:23 Why we still build things\n43:17 Alejandro, Adlin\u2019s story and how we pay for the studio\n44:38 Why I\u2019ll never sell Latent Space\n\nMaking the show and looking ahead\n\n45:11 What a finger snap tells our AI video editor to cut\n46:38 Teaching Smol to find footage. Did we pull off Scaling without Slop ?\n48:23 Learning just in time in 2027\n50:29 Your reviews. Do we talk like insiders?\n52:10 Ivan Leo at 4am on Discord and Joe Choi-Greene\u2019s LlamaIndex search\n53:35 Andrej Karpathy\u2019s post and my wish for 2027 , somewhere between Twitter and Anthropic Slack\n\nWhich episode changed something you built this year? Comment on YouTube , share the video and review us on Apple Podcasts .\n\nHappy New Year!\nswyx",
+  "duration_seconds": 3351,
+  "feed_id": "latent-space",
+  "feed_name": "Latent Space",
+  "feed_priority": 9,
+  "id": "f6ba1e09dd39d94e8d7e",
+  "link": "https://latent.space/p/2026-recap",
+  "published": "2026-12-31T21:37:40+00:00",
+  "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+  "transcript_source": "publisher_transcript",
+  "transcript_source_url": "https://rss.beehiiv.com/podcasts/transcriptions/01a2ce88-71a7-7a0a-8bda-ef340a6cc089.vtt",
+  "transcript_urls": [
+    {
+      "rel": "",
+      "type": "text/vtt",
+      "url": "https://rss.beehiiv.com/podcasts/transcriptions/01a2ce88-71a7-7a0a-8bda-ef340a6cc089.vtt"
+    }
+  ],
+  "web_links": [
+    {
+      "text": "Gergely Orosz (@GergelyOrosz)",
+      "url": "https://x.com/GergelyOrosz"
+    },
+    {
+      "text": "Watch the full episode",
+      "url": "https://www.youtube.com/watch?v=yqnEXp6Zsi0"
+    },
+    {
+      "text": "the 2026 recap",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=1133"
+    },
+    {
+      "text": "00:00",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=0"
+    },
+    {
+      "text": "01:47",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=107"
+    },
+    {
+      "text": "GiveDirectly",
+      "url": "https://www.givedirectly.org/latent"
+    },
+    {
+      "text": "Juliano and the $116 he set aside for his father\u2019s tombstone",
+      "url": "https://www.givedirectly.org/legacy-giving/"
+    },
+    {
+      "text": "02:51",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=171"
+    },
+    {
+      "text": "The full Pragmatic Engineer interview",
+      "url": "https://youtu.be/iz4N7v1awbY"
+    },
+    {
+      "text": "03:05",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=185"
+    },
+    {
+      "text": "The Coding Career Handbook",
+      "url": "https://learninpublic.org/"
+    },
+    {
+      "text": "The Tech Resume Inside Out",
+      "url": "https://thetechresume.com/"
+    },
+    {
+      "text": "03:33",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=213"
+    },
+    {
+      "text": "Learn in Public",
+      "url": "https://swyx.io/learn-in-public"
+    },
+    {
+      "text": "React TypeScript Cheatsheets",
+      "url": "https://github.com/typescript-cheatsheets/react"
+    },
+    {
+      "text": "04:15",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=255"
+    },
+    {
+      "text": "How to Create Luck",
+      "url": "https://swyx.io/luck"
+    },
+    {
+      "text": "05:03",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=303"
+    },
+    {
+      "text": "06:44",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=404"
+    },
+    {
+      "text": "My React Suspense write-up",
+      "url": "https://sw-yx.js.org/2018/03/01/that-react-suspense-demo"
+    },
+    {
+      "text": "Pick Up What They Put Down",
+      "url": "https://swyx.io/puwtpd"
+    },
+    {
+      "text": "07:54",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=474"
+    },
+    {
+      "text": "ai.engineer",
+      "url": "https://ai.engineer"
+    },
+    {
+      "text": "09:27",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=567"
+    },
+    {
+      "text": "our call for demos",
+      "url": "https://latent.space/p/demo-day-2023/"
+    },
+    {
+      "text": "10:45",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=645"
+    },
+    {
+      "text": "The Rise of the AI Engineer",
+      "url": "https://latent.space/p/ai-engineer/"
+    },
+    {
+      "text": "13:24",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=804"
+    },
+    {
+      "text": "The Rise of the Data Engineer",
+      "url": "https://www.freecodecamp.org/news/the-rise-of-the-data-engineer-91be18f1e603/"
+    },
+    {
+      "text": "15:11",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=911"
+    },
+    {
+      "text": "Our first Summit",
+      "url": "https://ai.engineer/summit/2023"
+    },
+    {
+      "text": "16:06",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=966"
+    },
+    {
+      "text": "game developers at GDC",
+      "url": "https://gdcvault.com/play/1020338/The-Last-of-Us-Human"
+    },
+    {
+      "text": "17:31",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=1051"
+    },
+    {
+      "text": "18:53",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=1133"
+    },
+    {
+      "text": "19:22",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=1162"
+    },
+    {
+      "text": "168 videos",
+      "url": "https://x.com/Matkinson1864/status/2128977558503108899"
+    },
+    {
+      "text": "20:50",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=1250"
+    },
+    {
+      "text": "21:38",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=1298"
+    },
+    {
+      "text": "How many brain cells does this podcast take?",
+      "url": "https://x.com/swyx/status/2119824420059697455"
+    },
+    {
+      "text": "22:23",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=1343"
+    },
+    {
+      "text": "Sean Lie on Cerebras",
+      "url": "https://youtu.be/3uSI8q_RN-o"
+    },
+    {
+      "text": "Diogo Almeida on Jev\u2019s System One models",
+      "url": "https://youtu.be/cFx9Z3ZXca0"
+    },
+    {
+      "text": "23:47",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=1427"
+    },
+    {
+      "text": "Richard Socher",
+      "url": "https://youtu.be/eDFXtSg3zB8"
+    },
+    {
+      "text": "Periodic Labs",
+      "url": "https://youtu.be/YHiqVRxGViM"
+    },
+    {
+      "text": "OpenRouter with Anjney Midha",
+      "url": "https://youtu.be/dCX4PE2HxMs"
+    },
+    {
+      "text": "Mark Chen flamb\u00e9ing shrimp",
+      "url": "https://youtu.be/fpAthTtha8c?t=1634"
+    },
+    {
+      "text": "Claude Code",
+      "url": "https://youtu.be/IZAlq-V19U8"
+    },
+    {
+      "text": "Grok Bot in a meeting",
+      "url": "https://youtu.be/wyM8cSv85hk?t=772"
+    },
+    {
+      "text": "24:19",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=1459"
+    },
+    {
+      "text": "Smallville",
+      "url": "https://arxiv.org/abs/2304.03442"
+    },
+    {
+      "text": "Simile",
+      "url": "https://youtu.be/KpOW9Pk4BUs"
+    },
+    {
+      "text": "25:25",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=1525"
+    },
+    {
+      "text": "disclose investments",
+      "url": "https://swyx.io/portfolio#disclosure"
+    },
+    {
+      "text": "26:31",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=1591"
+    },
+    {
+      "text": "Veritasium on clickbait",
+      "url": "https://youtu.be/S2xHZPH5Sng"
+    },
+    {
+      "text": "28:16",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=1696"
+    },
+    {
+      "text": "Marc Andreessen on browsers",
+      "url": "https://youtu.be/knx2wrILP1M"
+    },
+    {
+      "text": "drones with Noah Smith",
+      "url": "https://youtu.be/UmCZBwsibgs"
+    },
+    {
+      "text": "harness engineering at OpenAI",
+      "url": "https://youtu.be/CeOXx-XTYek"
+    },
+    {
+      "text": "Claude Cowork",
+      "url": "https://youtu.be/ZpZ7lFoWaT8?t=48"
+    },
+    {
+      "text": "Shopify",
+      "url": "https://youtu.be/RrkGoX3Cw7o"
+    },
+    {
+      "text": "Jeff Dean",
+      "url": "https://youtu.be/F_1oDPWxpFQ?t=13"
+    },
+    {
+      "text": "Notion",
+      "url": "https://youtu.be/ATt7QJgt-2k"
+    },
+    {
+      "text": "vibe physics",
+      "url": "https://youtu.be/9d899Ram9Bs?t=153"
+    },
+    {
+      "text": "30:02",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=1802"
+    },
+    {
+      "text": "How to Kill the Code Review",
+      "url": "https://latent.space/p/reviews-dead/"
+    },
+    {
+      "text": "Atlassian",
+      "url": "https://youtu.be/5AC_gIAjrtg?t=2721"
+    },
+    {
+      "text": "Greptile",
+      "url": "https://youtu.be/-qR0XiuQCDo?t=46"
+    },
+    {
+      "text": "Why OpenAI Should Build Slack",
+      "url": "https://latent.space/p/ainews-why-openai-should-build-slack/"
+    },
+    {
+      "text": "Experts Have World Models. LLMs Have Word Models.",
+      "url": "https://latent.space/p/adversarial-reasoning/"
+    },
+    {
+      "text": "The Claude Code Source Leak",
+      "url": "https://latent.space/p/ainews-the-claude-code-source-leak/"
+    },
+    {
+      "text": "Anthropic\u2019s Agent Autonomy study",
+      "url": "https://latent.space/p/ainews-anthropics-agent-autonomy/"
+    },
+    {
+      "text": "32:23",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=1943"
+    },
+    {
+      "text": "Our launch tweet",
+      "url": "https://x.com/FanaHOVA/status/1628864545069629440"
+    },
+    {
+      "text": "our first studio",
+      "url": "https://latent.space/p/practical-ai-trends/"
+    },
+    {
+      "text": "33:56",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=2036"
+    },
+    {
+      "text": "In-Context Cooking with Dylan Patel",
+      "url": "https://youtu.be/UwnqWAYOjPU?t=2013"
+    },
+    {
+      "text": "35:40",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=2140"
+    },
+    {
+      "text": "Paper Club",
+      "url": "https://latent.space/p/paperclub/"
+    },
+    {
+      "text": "36:08",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=2168"
+    },
+    {
+      "text": "Jeff Huber\u2019s top ten",
+      "url": "https://x.com/jhuber/status/2138186067048333376"
+    },
+    {
+      "text": "What AlphaFold missed",
+      "url": "https://youtu.be/NufiHZfMwaw?t=990"
+    },
+    {
+      "text": "Periodic Labs on discovery",
+      "url": "https://youtu.be/YHiqVRxGViM?t=3630"
+    },
+    {
+      "text": "a GPU for biology",
+      "url": "https://youtu.be/2AP6Cdi0Csk?t=35"
+    },
+    {
+      "text": "37:48",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=2268"
+    },
+    {
+      "text": "Heather Kulik",
+      "url": "https://youtu.be/KSCCKCz2x04"
+    },
+    {
+      "text": "Max Welling",
+      "url": "https://youtu.be/V7_Ec2WFAWs"
+    },
+    {
+      "text": "Priscilla Chan and Mark Zuckerberg at Biohub",
+      "url": "https://latent.space/p/biohub/"
+    },
+    {
+      "text": "40:26",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=2426"
+    },
+    {
+      "text": "Inside Ode",
+      "url": "https://youtu.be/KpqDOP3YoTo"
+    },
+    {
+      "text": "41:23",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=2483"
+    },
+    {
+      "text": "43:17",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=2597"
+    },
+    {
+      "text": "Adlin\u2019s story",
+      "url": "https://x.com/adlinzainal/status/2133747549349794015"
+    },
+    {
+      "text": "44:38",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=2678"
+    },
+    {
+      "text": "45:11",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=2711"
+    },
+    {
+      "text": "our AI video editor",
+      "url": "https://github.com/swyxio/skills/tree/main/annotated-video-production"
+    },
+    {
+      "text": "46:38",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=2798"
+    },
+    {
+      "text": "Smol",
+      "url": "https://smol.ai/"
+    },
+    {
+      "text": "Scaling without Slop",
+      "url": "https://latent.space/p/2026/"
+    },
+    {
+      "text": "48:23",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=2903"
+    },
+    {
+      "text": "50:29",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=3029"
+    },
+    {
+      "text": "52:10",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=3130"
+    },
+    {
+      "text": "Ivan Leo at 4am on Discord",
+      "url": "https://x.com/ivanleomk/status/2114044599379612089"
+    },
+    {
+      "text": "Joe Choi-Greene\u2019s LlamaIndex search",
+      "url": "https://x.com/JoeChoiGreene/status/1931063176663331126"
+    },
+    {
+      "text": "53:35",
+      "url": "https://youtu.be/yqnEXp6Zsi0?t=3215"
+    },
+    {
+      "text": "Andrej Karpathy\u2019s post",
+      "url": "https://x.com/karpathy/status/2135423469009678683"
+    },
+    {
+      "text": "my wish for 2027",
+      "url": "https://x.com/swyx/status/2135626762247885180"
+    },
+    {
+      "text": "Comment on YouTube",
+      "url": "https://youtu.be/yqnEXp6Zsi0"
+    },
+    {
+      "text": "review us on Apple Podcasts",
+      "url": "https://podcasts.apple.com/podcast/id1674008350"
+    }
+  ]
+}

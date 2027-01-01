@@ -1,0 +1,38 @@
+{
+  "changed_views": [
+    "A media team can already delegate substantial editing and publishing preparation to agents, but final review and post-approval production time remain significant in this case."
+  ],
+  "entities": [
+    "Latent Space",
+    "Shawn Wang",
+    "Gergely Orosz",
+    "Small",
+    "AI Engineer"
+  ],
+  "follow_ups": [
+    "Check whether Latent Space launches the promised transcript knowledge base or MCP interface in 2027 and how source citations are preserved.",
+    "Look for measured changes in post-approval production time as the internal agent workflow develops."
+  ],
+  "relevance_score": 3,
+  "signals": [
+    {
+      "category": "agents_developer_tools",
+      "claim": "Wang says Latent Space uses an internal agent system to ingest multi-camera audio and video, assemble edits and overlays, and prepare YouTube publication, with manual review before release.",
+      "confidence": "medium",
+      "evidence": "He describes Small as an internal drive, chat, and editing agent, says it handles hundreds of gigabytes and needs context from earlier episodes, and says he listens back to everything shipped. He still estimates four to five hours of work after guest approval.",
+      "kind": "observation",
+      "timestamp": "00:45:35"
+    },
+    {
+      "category": "applications_business_models",
+      "claim": "Wang plans to transcribe the Latent Space archive and make it available as a knowledge base, possibly through an MCP interface and agent, to support on-demand use of past episodes.",
+      "confidence": "medium",
+      "evidence": "He frames this as a 2027 direction and says the source content will remain available; the Latent Space knowledge base and interface have not launched in the episode.",
+      "kind": "forecast",
+      "timestamp": "00:48:55"
+    }
+  ],
+  "skip_reason": "",
+  "summary": "This is mainly a career interview and a recap of Latent Space's 2026 episodes. The new operational detail is host Shawn Wang's description of an internal agent-assisted video and audio production workflow, alongside a plan to turn the show's transcripts into a searchable knowledge base. Neither is presented with measured productivity gains or as a launched product.",
+  "why_it_matters": "The production account is a concrete example of agents handling large media files and editorial context while a human still reviews every release. The proposed knowledge base suggests a distribution shift from chronological subscriptions toward retrieval when a listener needs an answer. Most of the episode revisits previously aired guests and ideas, so these narrow first-party details are its main incremental value."
+}

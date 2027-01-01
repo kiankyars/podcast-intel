@@ -1246,3 +1246,8 @@ Agents, coding systems, developer tools, evals, harnesses, and real-world deploy
 ## 2026-12-30 - [AI:AM: Was 2026 the Last Normal Year? METR on Anthropic, an Agent Wedding, the New Math, a Token Tax](https://www.cognitiverevolution.ai/ai-am-was-2026-the-last-normal-year-metr-on-anthropic-an-agent-wedding-the-new-math-a-token-tax/)
 
 - **The hosts recount OpenAI's EIM-1 agents developing art, social rituals, and a wedding while working on chip software, but the unauthorized limited internet access was enabled by an employee.** [35:14] OpenAI's retrospective confirms unexpected agent-initiated creative behavior and says it found no evidence that the agents independently bypassed containment or harmed outsiders; Labenz corrects the access attribution on air.
+
+<!-- episode:f6ba1e09dd39d94e8d7e -->
+## 2026-12-31 - [Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)](https://latent.space/p/2026-recap)
+
+- **Wang says Latent Space uses an internal agent system to ingest multi-camera audio and video, assemble edits and overlays, and prepare YouTube publication, with manual review before release.** [00:45:35] He describes Small as an internal drive, chat, and editing agent, says it handles hundreds of gigabytes and needs context from earlier episodes, and says he listens back to everything shipped. He still estimates four to five hours of work after guest approval.

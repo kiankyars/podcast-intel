@@ -1193,3 +1193,8 @@ AI products, adoption, pricing, distribution, labor effects, and application-lay
 - **Parthasarathy says billing automation is mainly allowing customers to grow without hiring scarce specialist billers and to redeploy staff, rather than simply eliminating entire billing departments.** [01:02:24] He reports higher billing-team productivity, internal transfers toward front-desk and growth work, and lower overall billing-team spending, without quantifying the customer cohort or savings.
 - **Parthasarathy sees present healthcare buying cycles in call centers, AI-native billing, and referral management, and expects demand to shift toward integrated EHR platforms.** [01:10:15] He identifies current demand categories, then predicts buyers will tire of managing many point solutions and seek more control through their system of record.
 - **Parthasarathy believes standalone ambient-scribe startups have limited remaining room as EHR vendors and broad platforms absorb the feature.** [00:46:43] He calls scribing an earlier well-scoped entry point and points to pre-visit preparation and post-visit work as remaining areas; this is a competitor's market view.
+
+<!-- episode:f6ba1e09dd39d94e8d7e -->
+## 2026-12-31 - [Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)](https://latent.space/p/2026-recap)
+
+- **Wang plans to transcribe the Latent Space archive and make it available as a knowledge base, possibly through an MCP interface and agent, to support on-demand use of past episodes.** [00:48:55] He frames this as a 2027 direction and says the source content will remain available; the Latent Space knowledge base and interface have not launched in the episode.
